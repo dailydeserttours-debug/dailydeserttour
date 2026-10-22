@@ -1015,6 +1015,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Entry requirements depend entirely on your nationality and change over time — here's how to figure out what you actually need before booking flights.",
     date: "2026-09-13",
+    updated: "2026-10-22",
     image: "/images/tours/12-days-grand-tour-from-casablanca/hero.jpg",
     content: [
       {
@@ -1038,7 +1039,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Else Should You Check Before Booking Your Trip?",
         body: [
-          "Regardless of your nationality, your passport should be valid for at least six months beyond your departure date from Morocco, with at least one blank page for entry stamps — border officials can deny boarding or entry over passport validity alone, independent of visa status. It's also worth having proof of onward travel and, in some cases, accommodation details ready, since these are occasionally requested even for visa-free entry. Because requirements shift and vary so much by country, the reliable move is to check your nearest Moroccan embassy or consulate's official guidance, or the [official Morocco tourism portal](https://www.visitmorocco.com), a few months before you travel — and if anything is unclear, [ask us when you inquire](/contact) and we'll point you toward the right resource for your nationality.",
+          "Regardless of your nationality, sources differ on exactly how long your passport must stay valid, so treat six months from your date of entry as a safe planning minimum, with at least one blank page for entry stamps — border officials can deny boarding or entry over passport validity alone, independent of visa status. It's also worth having proof of onward travel and, in some cases, accommodation details ready, since these are occasionally requested even for visa-free entry. Because requirements shift and vary so much by country, the reliable move is to check your nearest Moroccan embassy or consulate's official guidance, or the [official Morocco tourism portal](https://www.visitmorocco.com), a few months before you travel — and if anything is unclear, [ask us when you inquire](/contact) and we'll point you toward the right resource for your nationality.",
         ],
       },
     ],
@@ -1055,7 +1056,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "What passport validity does Morocco require?",
-        answer: "As a general rule, your passport should be valid for at least six months past your departure date, with at least one blank page available.",
+        answer: "Sources differ on the exact minimum, so the safe planning rule is a passport valid for at least six months from your entry date with at least one blank page — confirm against official guidance for your nationality.",
       },
     ],
   },
@@ -1116,12 +1117,13 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Morocco is one of North Africa's most visited countries for solo women — here's an honest look at what to plan for, and what's genuinely not a concern.",
     date: "2026-09-21",
+    updated: "2026-10-22",
     image: "/images/tours/10-days-grand-tour-from-marrakech/hero.jpg",
     content: [
       {
         heading: "Is Morocco Safe for Solo Female Travelers?",
         body: [
-          "Yes, with ordinary precautions — Morocco is consistently among the more visited countries in Africa for solo travelers, including women, and it isn't a physically dangerous place to travel. The real friction points for most solo women aren't safety threats so much as unwanted attention and persistent touts in busy medinas — manageable, but worth planning for rather than being surprised by on the ground. Most solo travelers who go in with realistic expectations and a few basic habits, rather than treating every interaction as suspicious, come away describing the trip as easier than they'd braced for. Talking to other travelers who've made the trip recently is a good way to calibrate expectations before you go, since secondhand horror stories tend to travel further than routine, uneventful trips.",
+          "Yes, with ordinary precautions — Morocco is consistently among the more visited countries in Africa for solo travelers, including women, and it isn't a physically dangerous place to travel. The real friction points for most solo women aren't safety threats so much as unwanted attention and persistent touts in busy medinas — manageable, but worth planning for rather than being surprised by on the ground. Most solo travelers who go in with realistic expectations and a few basic habits, rather than treating every interaction as suspicious, come away describing the trip as easier than they'd braced for. Talking to other travelers who've made the trip recently is a good way to calibrate expectations before you go, since secondhand horror stories tend to travel further than routine, uneventful trips. For current official advice, check your own government's travel guidance — for example [Canada's Morocco advisory](https://travel.gc.ca/destinations/morocco) — which also flags regional cautions.",
         ],
       },
       {

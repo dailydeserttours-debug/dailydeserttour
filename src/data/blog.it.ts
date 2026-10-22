@@ -983,6 +983,7 @@ export const blogPostsIt: BlogPost[] = [
     excerpt:
       "I requisiti d'ingresso dipendono interamente dalla tua nazionalità e cambiano nel tempo — ecco come scoprire di cosa hai davvero bisogno prima di prenotare i voli.",
     date: "2026-09-13",
+    updated: "2026-10-22",
     image: "/images/tours/12-days-grand-tour-from-casablanca/hero.jpg",
     content: [
       {
@@ -1006,7 +1007,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Cos'Altro Dovresti Controllare Prima di Prenotare il Tuo Viaggio?",
         body: [
-          "Indipendentemente dalla tua nazionalità, il tuo passaporto dovrebbe essere valido per almeno sei mesi oltre la data di partenza dal Marocco, con almeno una pagina vuota per i timbri d'ingresso — i funzionari di frontiera possono negare l'imbarco o l'ingresso solo per la validità del passaporto, indipendentemente dallo stato del visto. Vale anche la pena avere pronta la prova di un viaggio di proseguimento e, in alcuni casi, i dettagli dell'alloggio, dato che a volte vengono richiesti anche per l'ingresso senza visto. Poiché i requisiti cambiano e variano così tanto da paese a paese, la mossa più affidabile è controllare le indicazioni ufficiali dell'ambasciata o del consolato marocchino più vicino, o il [portale ufficiale del turismo marocchino](https://www.visitmorocco.com), qualche mese prima di partire — e se qualcosa non è chiaro, [chiedicelo quando ci contatti](/it/contact) e ti indirizzeremo verso la risorsa giusta per la tua nazionalità.",
+          "Indipendentemente dalla tua nazionalità, le fonti non concordano sulla durata minima esatta di validità del passaporto, quindi considera sei mesi dalla data di ingresso come un minimo prudente per la pianificazione, con almeno una pagina vuota per i timbri d'ingresso — i funzionari di frontiera possono negare l'imbarco o l'ingresso solo per la validità del passaporto, indipendentemente dallo stato del visto. Vale anche la pena avere pronta la prova di un viaggio di proseguimento e, in alcuni casi, i dettagli dell'alloggio, dato che a volte vengono richiesti anche per l'ingresso senza visto. Poiché i requisiti cambiano e variano così tanto da paese a paese, la mossa più affidabile è controllare le indicazioni ufficiali dell'ambasciata o del consolato marocchino più vicino, o il [portale ufficiale del turismo marocchino](https://www.visitmorocco.com), qualche mese prima di partire — e se qualcosa non è chiaro, [chiedicelo quando ci contatti](/it/contact) e ti indirizzeremo verso la risorsa giusta per la tua nazionalità.",
         ],
       },
     ],
@@ -1023,7 +1024,7 @@ export const blogPostsIt: BlogPost[] = [
       },
       {
         question: "Quale validità del passaporto richiede il Marocco?",
-        answer: "Come regola generale, il passaporto dovrebbe essere valido per almeno sei mesi oltre la data di partenza, con almeno una pagina vuota disponibile.",
+        answer: "Le fonti non concordano sul minimo esatto, quindi la regola prudente è un passaporto valido per almeno sei mesi dalla data di ingresso con almeno una pagina vuota — verifica le indicazioni ufficiali per la tua nazionalità.",
       },
     ],
   },
@@ -1084,12 +1085,13 @@ export const blogPostsIt: BlogPost[] = [
     excerpt:
       "Il Marocco è uno dei paesi più visitati del Nord Africa dalle donne che viaggiano da sole — ecco uno sguardo onesto su cosa pianificare, e cosa davvero non è un problema.",
     date: "2026-09-21",
+    updated: "2026-10-22",
     image: "/images/tours/10-days-grand-tour-from-marrakech/hero.jpg",
     content: [
       {
         heading: "Il Marocco È Sicuro per le Viaggiatrici Sole?",
         body: [
-          "Sì, con le precauzioni ordinarie — il Marocco è costantemente tra i paesi più visitati dell'Africa dai viaggiatori solitari, comprese le donne, e non è un luogo fisicamente pericoloso in cui viaggiare. I veri punti di attrito per la maggior parte delle donne sole non sono tanto minacce alla sicurezza quanto attenzioni indesiderate e venditori insistenti nelle medine più trafficate — gestibili, ma da pianificare in anticipo piuttosto che scoprirli sul posto con sorpresa. La maggior parte delle viaggiatrici sole che partono con aspettative realistiche e qualche abitudine di base, invece di trattare ogni interazione come sospetta, descrivono poi il viaggio come più semplice di quanto si aspettassero. Parlare con altri viaggiatori che hanno fatto il viaggio di recente è un buon modo per calibrare le aspettative prima di partire, dato che le storie dell'orrore di seconda mano tendono a circolare più dei viaggi di routine senza intoppi.",
+          "Sì, con le precauzioni ordinarie — il Marocco è costantemente tra i paesi più visitati dell'Africa dai viaggiatori solitari, comprese le donne, e non è un luogo fisicamente pericoloso in cui viaggiare. I veri punti di attrito per la maggior parte delle donne sole non sono tanto minacce alla sicurezza quanto attenzioni indesiderate e venditori insistenti nelle medine più trafficate — gestibili, ma da pianificare in anticipo piuttosto che scoprirli sul posto con sorpresa. La maggior parte delle viaggiatrici sole che partono con aspettative realistiche e qualche abitudine di base, invece di trattare ogni interazione come sospetta, descrivono poi il viaggio come più semplice di quanto si aspettassero. Parlare con altri viaggiatori che hanno fatto il viaggio di recente è un buon modo per calibrare le aspettative prima di partire, dato che le storie dell'orrore di seconda mano tendono a circolare più dei viaggi di routine senza intoppi. Per le indicazioni ufficiali aggiornate, consulta le raccomandazioni di viaggio del tuo governo — ad esempio [l'avviso del Canada sul Marocco](https://travel.gc.ca/destinations/morocco) — che segnalano anche le cautele regionali.",
         ],
       },
       {
