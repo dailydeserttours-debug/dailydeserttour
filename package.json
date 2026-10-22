@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "validate:tours": "node --experimental-strip-types --no-warnings scripts/validate-tours.mts"
+    "validate:tours": "node --experimental-strip-types --no-warnings scripts/validate-tours.mts",
     "check:build-output": "node scripts/check-jsonld.mjs && node scripts/check-links.mjs"
   },
   "dependencies": {
