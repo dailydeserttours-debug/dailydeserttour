@@ -112,6 +112,7 @@ export function ContactFormIt() {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
+          _honey: String(new FormData(e.currentTarget).get("_honey") ?? ""),
           _subject: `Nuova richiesta dal sito da ${values.firstName} ${values.lastName}`,
           Nome: values.firstName,
           Cognome: values.lastName,
@@ -154,6 +155,7 @@ export function ContactFormIt() {
 
   return (
     <form onSubmit={handleSubmit} noValidate className="space-y-5 rounded-2xl border border-sand-200 bg-white p-6 sm:p-8">
+      <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
       <h2 className="font-display text-2xl font-semibold text-night-800">Invia una Richiesta</h2>
 
       {/* Honeypot — hidden from real visitors, left blank; bots that autofill every field trip it. */}

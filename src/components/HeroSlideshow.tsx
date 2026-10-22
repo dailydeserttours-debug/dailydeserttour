@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Pause, Play } from "lucide-react";
 import { useEffect, useState, useSyncExternalStore } from "react";
 
 interface Chapter {
@@ -35,6 +35,9 @@ function getReducedMotionServerSnapshot() {
 
 export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
   const [index, setIndex] = useState(0);
+  // WCAG 2.2.2: auto-advancing content must be pausable. Hover/focus also hold the current chapter.
+  const [userPaused, setUserPaused] = useState(false);
+  const [interacting, setInteracting] = useState(false);
   const reducedMotion = useSyncExternalStore(
     subscribeReducedMotion,
     getReducedMotionSnapshot,
@@ -42,15 +45,20 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
   );
 
   useEffect(() => {
-    if (reducedMotion || chapters.length <= 1) return;
+    if (reducedMotion || userPaused || interacting || chapters.length <= 1) return;
     const id = setInterval(() => setIndex((i) => (i + 1) % chapters.length), CHAPTER_DURATION_MS);
     return () => clearInterval(id);
-  }, [reducedMotion, chapters.length]);
+  }, [reducedMotion, userPaused, interacting, chapters.length]);
 
   const active = chapters[index];
 
   return (
-    <section className="relative isolate flex min-h-[88svh] items-center overflow-hidden bg-night-900" style={{ minHeight: "680px" }}>
+    <section className="relative isolate flex min-h-[88svh] items-center overflow-hidden bg-night-900" style={{ minHeight: "680px" }}
+      onMouseEnter={() => setInteracting(true)}
+      onMouseLeave={() => setInteracting(false)}
+      onFocus={() => setInteracting(true)}
+      onBlur={() => setInteracting(false)}
+    >
       {/* Photography */}
       {chapters.map((chapter, i) => (
         <div
@@ -107,6 +115,14 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
           <span className="text-xs tabular-nums tracking-widest text-sand-300/70">
             {String(index + 1).padStart(2, "0")} / {String(chapters.length).padStart(2, "0")}
           </span>
+          <button
+            type="button"
+            onClick={() => setUserPaused((p) => !p)}
+            aria-label={userPaused ? "Resume slideshow" : "Pause slideshow"}
+            className="flex h-8 w-8 items-center justify-center rounded-full border border-white/30 text-white hover:border-white/60"
+          >
+            {userPaused ? <Play className="h-3.5 w-3.5" /> : <Pause className="h-3.5 w-3.5" />}
+          </button>
           <div className="flex flex-1 gap-2">
             {chapters.map((chapter, i) => (
               <button
@@ -115,10 +131,14 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
                 onClick={() => setIndex(i)}
                 aria-label={`Show the ${chapter.kicker} chapter`}
                 aria-current={i === index}
-                className={`h-px max-w-16 flex-1 transition-colors duration-300 ${
-                  i === index ? "bg-white" : "bg-white/25 hover:bg-white/50"
-                }`}
-              />
+                className="group flex h-8 max-w-16 flex-1 items-center"
+              >
+                <span
+                  className={`h-px w-full transition-colors duration-300 ${
+                    i === index ? "bg-white" : "bg-white/25 group-hover:bg-white/50"
+                  }`}
+                />
+              </button>
             ))}
           </div>
         </div>

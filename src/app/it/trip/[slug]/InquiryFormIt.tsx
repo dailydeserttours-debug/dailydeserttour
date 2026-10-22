@@ -24,6 +24,7 @@ export function InquiryFormIt({ tripName }: { tripName: string }) {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
+          _honey: data._honey ?? "",
           _subject: `Nuova richiesta di viaggio: ${data.trip || "Generale"} — ${data.subject || ""}`,
           Viaggio: data.trip || "Non specificato",
           Nome: data.name,
@@ -58,6 +59,7 @@ export function InquiryFormIt({ tripName }: { tripName: string }) {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-3 rounded-2xl border border-sand-200 bg-white p-5">
+      <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
       <input type="hidden" name="trip" value={tripName} />
       <div>
         <label className={labelClass}>Viaggio</label>
