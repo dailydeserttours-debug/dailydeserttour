@@ -98,11 +98,8 @@ export default async function ItTourDetailPage({
       itemListElement: tour.itinerary.map((day) => ({
         "@type": "ListItem",
         position: day.day,
-        item: {
-          "@type": "TouristAttraction",
-          name: day.title,
-          description: day.description,
-        },
+        name: day.title,
+        description: day.description,
       })),
     },
   };

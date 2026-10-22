@@ -26,7 +26,8 @@ export function organizationSchema() {
       opens: spec.opens,
       closes: spec.closes,
     })),
-    sameAs: socialLinks.map((link) => link.href),
+    // Entity profiles only — the Google short link is a redirect, not a profile URL.
+    sameAs: socialLinks.filter((link) => link.name !== "Google").map((link) => link.href),
   };
 }
 

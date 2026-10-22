@@ -86,6 +86,7 @@ export default async function TourDetailPage({
   const tripSchema = {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
+    inLanguage: "en",
     name: tour.title,
     description: tour.summary,
     image: `${siteConfig.url}/images/tours/${tour.slug}/hero.jpg`,
@@ -97,11 +98,8 @@ export default async function TourDetailPage({
       itemListElement: tour.itinerary.map((day) => ({
         "@type": "ListItem",
         position: day.day,
-        item: {
-          "@type": "TouristAttraction",
-          name: day.title,
-          description: day.description,
-        },
+        name: day.title,
+        description: day.description,
       })),
     },
   };
