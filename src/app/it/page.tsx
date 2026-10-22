@@ -7,12 +7,13 @@ import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { FaqSection } from "@/components/FaqSection";
 import { toursIt, getFeaturedToursIt, destinationsIt } from "@/data/tours.it";
 import { getRecentBlogPostsIt } from "@/data/blog.it";
-import { featureListIt, heroChaptersIt, processStepsIt, reviewsIt, homeFaqsIt } from "@/data/site.it";
+import { featureListIt, heroChaptersIt, processStepsIt, homeFaqsIt } from "@/data/site.it";
+import { socialLinks } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Tour del Deserto del Marocco | Viaggi Privati nel Sahara",
   description:
-    "Tour privati in Marocco e nel Sahara da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate e Agadir — trekking in cammello, campi nel deserto, antiche kasbah e itinerari su misura con una guida-autista locale.",
+    "Tour privati in Marocco e nel Sahara da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia — trekking in cammello, campi nel deserto, antiche kasbah e itinerari su misura con una guida-autista locale.",
   alternates: { canonical: "/it", languages: { en: "/", it: "/it" } },
 };
 
@@ -153,7 +154,7 @@ export default function ItHomePage() {
         </div>
       </section>
 
-      {/* Trust / testimonials */}
+      {/* Trust: links to genuine third-party profiles only */}
       <section className="bg-night-800 py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 text-terracotta-400">
@@ -161,50 +162,26 @@ export default function ItHomePage() {
             <p className="text-sm font-medium">La fiducia dei viaggiatori</p>
           </div>
           <h2 className="mt-3 max-w-xl font-display text-3xl font-semibold text-white sm:text-4xl">
-            Un&rsquo;agenzia a conduzione familiare, oltre mille clienti felici
+            Un&rsquo;agenzia a conduzione familiare con sede a Fès
           </h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-3">
-            {[
-              "I nostri ospiti ci dicono spesso che il campo nel deserto e le guide sono il momento più bello dell'intero viaggio in Marocco.",
-              "Famiglie e viaggiatori singoli apprezzano entrambi la flessibilità degli itinerari — niente sembra un tour in pullman prestabilito.",
-              "Molti viaggiatori tornano per scoprire un'altra regione del Marocco dopo il loro primo viaggio nel Sahara con noi.",
-            ].map((quote, i) => (
-              <figure key={i} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <blockquote className="text-sm leading-relaxed text-sand-100/90">
-                  &ldquo;{quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-4 text-xs text-sand-300">
-                  Testimonianza illustrativa, scritta per riflettere i commenti più comuni degli ospiti — non una recensione verificata
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Reviews */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <Kicker>Recensioni</Kicker>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-night-800 sm:text-4xl">
-              Cosa ci raccontano i viaggiatori dopo il viaggio
-            </h2>
-          </div>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {reviewsIt.map((review) => (
-              <div key={review.trip} className="border-t border-sand-300 pt-5">
-                <blockquote className="text-sm leading-relaxed text-night-700">
-                  &ldquo;{review.quote}&rdquo;
-                </blockquote>
-                <p className="mt-3 text-xs text-night-500">{review.trip}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-10 text-xs text-night-400">
-            Testimonianza illustrativa, scritta per riflettere i commenti più comuni degli ospiti — non proveniente da
-            una piattaforma di recensioni live.
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-sand-100/90">
+            Non riportiamo qui citazioni che non possiamo collegare a un ospite reale. Leggi cosa hanno scritto di noi i viaggiatori su piattaforme indipendenti, poi chiedici quello che vuoi.
           </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            {socialLinks
+              .filter((link) => ["Tripadvisor", "Google", "Facebook"].includes(link.name))
+              .map((link) => (
+                <a
+                  key={link.name}
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:border-terracotta-400 hover:text-terracotta-300"
+                >
+                  Leggi le recensioni su {link.name}
+                </a>
+              ))}
+          </div>
         </div>
       </section>
 

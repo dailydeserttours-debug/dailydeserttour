@@ -35,7 +35,12 @@ export const contactInfo = {
 
 // Only list profiles that are real — a link to a bare, generic homepage is worse than no
 // link at all, since it implies a verified presence that doesn't exist.
-export const socialLinks = [{ name: "Instagram", href: "https://www.instagram.com/daily_desert_tours/" }];
+export const socialLinks = [
+  { name: "Instagram", href: "https://www.instagram.com/daily_desert_tours/" },
+  { name: "Facebook", href: "https://www.facebook.com/share/19HJxGFHsa/?mibextid=wwXIfr" },
+  { name: "Tripadvisor", href: "https://www.tripadvisor.com/Attraction_Review-g293732-d26517273-Reviews-Daily_Desert_Tours-Casablanca_Casablanca_Settat.html" },
+  { name: "Google", href: "https://share.google/fVNB9xh2STGWahtqw" },
+];
 
 export const navLinks = [
   { key: "home", href: "/" },
@@ -129,37 +134,6 @@ export const heroChapters = [
   },
 ];
 
-// Illustrative, composited guest feedback — not attributed to named individuals.
-// Swap in a real reviews feed (Google Business Profile / TripAdvisor) once connected.
-export const reviews = [
-  {
-    trip: "5-Day Merzouga Loop",
-    quote: "The camel trek at sunset and the night in the desert camp were worth the whole trip on their own.",
-  },
-  {
-    trip: "8-Day Grand Tour",
-    quote:
-      "Our guide adjusted the itinerary on day two so we could spend longer in Fes — that flexibility made the trip.",
-  },
-  {
-    trip: "3-Day Desert Tour",
-    quote: "Everything was arranged before we landed. We just had to show up and enjoy it.",
-  },
-  {
-    trip: "Family trip, 6 days",
-    quote:
-      "Traveling with two kids, we worried about the long drives. The stops were paced well and the driver was patient the whole way.",
-  },
-  {
-    trip: "Solo traveler, 4 days",
-    quote: "Booked with two weeks' notice and they still built a private route around our dates.",
-  },
-  {
-    trip: "Repeat travelers",
-    quote: "We came back a year later to see the north after loving the south on our first trip.",
-  },
-];
-
 export const homeFaqs = [
   {
     question: "Are your tours private or group tours?",
@@ -189,7 +163,7 @@ export const homeFaqs = [
   {
     question: "Which cities can I start my tour from?",
     answer:
-      "We run private tours departing from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, and Agadir — pick whichever is closest to where you land.",
+      "We run private tours departing from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir, and Errachidia — pick whichever is closest to where you land.",
   },
 ];
 

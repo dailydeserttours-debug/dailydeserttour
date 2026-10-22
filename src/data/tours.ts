@@ -956,7 +956,7 @@ export const tours: Tour[] = [
   },
   {
     slug: "3-days-desert-tour-from-fes-to-merzouga",
-    title: "3 Days Desert Tour from Fes to Merzouga",
+    title: "3-Day Desert Tour from Fes to Marrakech via Merzouga",
     departureCity: "Fes",
     days: 3,
     nights: 2,
@@ -1173,7 +1173,6 @@ export const tours: Tour[] = [
       "Unlisted services or activities",
       "Emergency expenses",
     ],
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Morocco",
   },
   {
     slug: "the-ultimate-moroccan-adventure-sea-mountains-deserts-in-10-days",
@@ -1223,7 +1222,6 @@ export const tours: Tour[] = [
       "Services not mentioned or promised",
       "Emergency expenses",
     ],
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Morocco",
   },
   {
     slug: "immerse-yourself-in-morocco-9-days-of-history-culture-and-adventure",
@@ -1272,7 +1270,6 @@ export const tours: Tour[] = [
       "Services not mentioned or promised by the agency",
       "Emergency expenses",
     ],
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Morocco",
   },
   {
     slug: "10-day-morocco-desert-adventure-from-marrakech-to-casablanca",
@@ -1352,7 +1349,6 @@ export const tours: Tour[] = [
     ],
     included: standardIncluded(),
     excluded: genericExcluded,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Morocco",
   },
 ];
 

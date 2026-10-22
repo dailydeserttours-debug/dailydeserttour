@@ -76,37 +76,6 @@ export const heroChaptersIt = [
   },
 ];
 
-// Testimonianze illustrative e composite — non attribuite a persone specifiche.
-// Da sostituire con un feed di recensioni reali (Google Business Profile / TripAdvisor) una volta collegato.
-export const reviewsIt = [
-  {
-    trip: "Anello di Merzouga, 5 giorni",
-    quote: "Il trekking in cammello al tramonto e la notte nel campo nel deserto da soli valevano l'intero viaggio.",
-  },
-  {
-    trip: "Grand Tour, 8 giorni",
-    quote:
-      "La nostra guida ha modificato l'itinerario il secondo giorno per farci restare più a lungo a Fes — quella flessibilità ha fatto la differenza.",
-  },
-  {
-    trip: "Tour nel deserto, 3 giorni",
-    quote: "Tutto era organizzato prima ancora di atterrare. Dovevamo solo presentarci e goderci il viaggio.",
-  },
-  {
-    trip: "Viaggio in famiglia, 6 giorni",
-    quote:
-      "Viaggiando con due bambini temevamo i lunghi trasferimenti. Le tappe erano ben distribuite e l'autista è stato paziente per tutto il tragitto.",
-  },
-  {
-    trip: "Viaggiatore solo, 4 giorni",
-    quote: "Prenotato con due settimane di anticipo e hanno comunque costruito un percorso privato sulle nostre date.",
-  },
-  {
-    trip: "Viaggiatori di ritorno",
-    quote: "Siamo tornati un anno dopo per vedere il nord, dopo esserci innamorati del sud al nostro primo viaggio.",
-  },
-];
-
 export const homeFaqsIt = [
   {
     question: "I vostri tour sono privati o di gruppo?",
@@ -136,7 +105,7 @@ export const homeFaqsIt = [
   {
     question: "Da quali città posso iniziare il mio tour?",
     answer:
-      "Organizziamo tour privati con partenza da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate e Agadir — scegli quella più vicina a dove atterri.",
+      "Organizziamo tour privati con partenza da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia — scegli quella più vicina a dove atterri.",
   },
 ];
 

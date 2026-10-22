@@ -1,15 +1,18 @@
 import Link from "next/link";
-import { MessageCircle, Mail, ArrowRight } from "lucide-react";
+import type { ComponentType } from "react";
+import { MessageCircle, Mail, ArrowRight, Star, MapPin } from "lucide-react";
 import { FacebookIcon, TwitterIcon, InstagramIcon, PinterestIcon } from "@/components/SocialIcons";
 import { contactInfo, socialLinks, footerLinks, siteConfig } from "@/data/site";
 import { destinations, getFeaturedTours } from "@/data/tours";
 import { uiText, localizeHref, type Locale } from "@/data/i18n";
 
-const socialIcons: Record<string, typeof FacebookIcon> = {
+const socialIcons: Record<string, ComponentType<{ className?: string }>> = {
   Facebook: FacebookIcon,
   Twitter: TwitterIcon,
   Instagram: InstagramIcon,
   Pinterest: PinterestIcon,
+  Tripadvisor: MapPin,
+  Google: Star,
 };
 
 const topDestinations = destinations;
