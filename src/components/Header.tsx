@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, Languages } from "lucide-react";
 import { navLinks } from "@/data/site";
@@ -19,6 +19,13 @@ function otherLocalePath(pathname: string, lang: Locale): string {
 export function Header({ lang = "en" }: { lang?: Locale }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
   const t = uiText[lang];
   const home = localizeHref("/", lang);
   const contactHref = localizeHref("/contact", lang);

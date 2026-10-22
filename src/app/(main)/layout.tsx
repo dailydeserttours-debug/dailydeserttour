@@ -6,8 +6,11 @@ import { ScrollToTopButton } from "@/components/ScrollToTopButton";
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-night-800 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">
+        Skip to main content
+      </a>
       <Header lang="en" />
-      <main className="flex-1">{children}</main>
+      <main id="main" tabIndex={-1} className="flex-1 focus:outline-none">{children}</main>
       <Footer lang="en" />
       <WhatsAppButton lang="en" />
       <ScrollToTopButton lang="en" />

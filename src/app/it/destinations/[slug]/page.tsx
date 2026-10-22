@@ -83,7 +83,7 @@ export default async function ItDestinationDetailPage({
         <div className="absolute inset-0">
           <Image
             src={`/images/tours/${destination.heroSlug}/hero.jpg`}
-            alt={destination.city}
+            alt=""
             fill
             preload
             quality={90}

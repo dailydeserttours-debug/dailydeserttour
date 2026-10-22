@@ -114,7 +114,7 @@ export default async function ItBlogPostPage({
         <h1 className="mt-2 font-display text-3xl font-semibold text-night-800 sm:text-4xl">{post.title}</h1>
 
         <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden rounded-2xl">
-          <Image src={post.image} alt={post.title} fill quality={90} sizes="100vw" className="object-cover" />
+          <Image src={post.image} alt="" fill quality={90} sizes="100vw" className="object-cover" />
         </div>
 
         <div className="mt-8 space-y-8">

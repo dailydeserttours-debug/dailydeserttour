@@ -112,7 +112,7 @@ export default async function TourDetailPage({
         <div className="absolute inset-0">
           <Image
             src={`/images/tours/${tour.slug}/hero.jpg`}
-            alt={tour.title}
+            alt=""
             fill
             preload
             quality={90}
@@ -261,7 +261,7 @@ export default async function TourDetailPage({
                   <div className="relative aspect-[4/3] w-full overflow-hidden">
                     <Image
                       src={`/images/tours/${relatedTour.slug}/hero.jpg`}
-                      alt={relatedTour.title}
+                      alt=""
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                       className="object-cover transition-transform duration-300 group-hover:scale-105"
