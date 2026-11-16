@@ -35,8 +35,10 @@ export async function generateMetadata({
   if (!tour) return {};
   const description = metaDescription(tour);
   const image = `/images/tours/${tour.slug}/hero.jpg`;
+  // Drop the " | brand" suffix when the tour name alone is already near the ~60-char display limit.
+  const seoTitle = tour.title.length > 40 ? { absolute: tour.title } : tour.title;
   return {
-    title: tour.title,
+    title: seoTitle,
     description,
     alternates: {
       canonical: `/it/trip/${tour.slug}`,

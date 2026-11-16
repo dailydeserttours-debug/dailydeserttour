@@ -156,7 +156,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Can You See in a 3–4 Day Morocco Tour?",
         body: [
-          "Three to four days is enough for the classic postcard experience: a short desert loop from [Marrakech](/trip/3-days-desert-tour-from-marrakech-to-merzouga) or [Fes](/trip/3-days-desert-tour-from-fes-to-merzouga) to Merzouga hits the High Atlas Mountains, a [UNESCO kasbah](https://whc.unesco.org/en/list/444/) or two, and a camel trek into the Erg Chebbi dunes for sunset, all without needing to add extra travel days for a second city. Expect long driving days on either end — six to eight hours is normal for the legs into and out of the desert — with the middle day reserved for the dunes themselves, the camel trek, and the overnight camp. It's the tightest format that still includes a genuine desert camp night rather than just a day trip toward the Sahara.",
+          "Three to four days is enough for the classic postcard experience: a short desert loop from [Marrakech](/trip/3-days-desert-tour-from-marrakech-to-merzouga) or [Fes](/trip/3-days-desert-tour-from-fes-to-marrakech) to Merzouga hits the High Atlas Mountains, a [UNESCO kasbah](https://whc.unesco.org/en/list/444/) or two, and a camel trek into the Erg Chebbi dunes for sunset, all without needing to add extra travel days for a second city. Expect long driving days on either end — six to eight hours is normal for the legs into and out of the desert — with the middle day reserved for the dunes themselves, the camel trek, and the overnight camp. It's the tightest format that still includes a genuine desert camp night rather than just a day trip toward the Sahara.",
         ],
       },
       {

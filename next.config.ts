@@ -30,6 +30,18 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
 
+      // Slug renamed to match the tour's actual route (Fes -> Marrakech via Merzouga).
+      {
+        source: "/trip/3-days-desert-tour-from-fes-to-merzouga",
+        destination: "/trip/3-days-desert-tour-from-fes-to-marrakech",
+        permanent: true,
+      },
+      {
+        source: "/it/trip/3-days-desert-tour-from-fes-to-merzouga",
+        destination: "/it/trip/3-days-desert-tour-from-fes-to-marrakech",
+        permanent: true,
+      },
+
       // Legacy page slugs.
       { source: "/terms-and-conditions", destination: "/terms", permanent: true },
       { source: "/terms-and-conditions-2", destination: "/terms", permanent: true },

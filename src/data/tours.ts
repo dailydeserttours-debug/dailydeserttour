@@ -955,7 +955,7 @@ export const tours: Tour[] = [
     meetingPoint: "Marrakech",
   },
   {
-    slug: "3-days-desert-tour-from-fes-to-merzouga",
+    slug: "3-days-desert-tour-from-fes-to-marrakech",
     title: "3-Day Desert Tour from Fes to Marrakech via Merzouga",
     departureCity: "Fes",
     days: 3,
