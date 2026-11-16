@@ -715,7 +715,7 @@ export const toursIt: Tour[] = [
     ],
     included: standardIncludedIt(),
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "6-days-tour-from-fes",
@@ -750,7 +750,7 @@ export const toursIt: Tour[] = [
       "Tutte le visite guidate indicate nell'itinerario",
     ],
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "7-days-tour-from-fes",
@@ -785,7 +785,7 @@ export const toursIt: Tour[] = [
     ],
     included: standardIncludedIt(),
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "4-days-tour-from-fes-to-marrakech",
@@ -819,7 +819,7 @@ export const toursIt: Tour[] = [
       "Visite guidate ai siti culturali",
     ],
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "5-days-tour-from-fes-to-marrakech",
@@ -853,7 +853,7 @@ export const toursIt: Tour[] = [
       "Trasporto per tutta la durata del viaggio",
     ],
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "10-days-grand-tour-from-marrakech",
@@ -961,7 +961,7 @@ export const toursIt: Tour[] = [
       "Esperienze di trekking in cammello",
     ],
     excluded: genericExcludedIt,
-    meetingPoint: "N 05, Derb Skallia, Douh, Fès 30000, Marocco",
+    meetingPoint: "Il tuo hotel o riad a Fes",
   },
   {
     slug: "8-days-tour-from-marrakech",

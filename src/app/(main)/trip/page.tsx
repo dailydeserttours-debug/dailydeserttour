@@ -5,9 +5,9 @@ import { tours, departureCities } from "@/data/tours";
 import { tripFaqs } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Morocco Tours & Sahara Desert Itineraries (3–12 Days)",
+  title: "Morocco & Sahara Desert Tours (3–12 Days)",
   description:
-    "Browse every Daily Desert Tours itinerary — private 3 to 12 day Morocco and Sahara desert tours from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir, and Errachidia, each customizable to your dates.",
+    "Private 3–12 day Morocco and Sahara desert tours from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir and Errachidia, customizable to your dates.",
   alternates: { canonical: "/trip", languages: { en: "/trip", it: "/it/trip" } },
 };
 

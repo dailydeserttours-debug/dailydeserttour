@@ -211,7 +211,7 @@ export default async function TourDetailPage({
             <div className="flex items-start gap-3 rounded-2xl border border-sand-200 bg-sand-50 p-5">
               <Navigation className="mt-0.5 h-5 w-5 shrink-0 text-terracotta-600" />
               <div>
-                <p className="text-sm font-semibold text-night-800">Meeting Point</p>
+                <p className="text-sm font-semibold text-night-800">Pickup</p>
                 <p className="mt-1 text-sm text-night-600">{tour.meetingPoint}</p>
               </div>
             </div>
