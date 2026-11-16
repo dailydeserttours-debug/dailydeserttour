@@ -40,6 +40,7 @@ export function TripExplorer({
         <div className="relative flex-1">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-night-400" />
           <input
+            aria-label={t.searchPlaceholder}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t.searchPlaceholder}
@@ -47,6 +48,7 @@ export function TripExplorer({
           />
         </div>
         <select
+          aria-label={lang === "it" ? "Città di partenza" : "Departure city"}
           value={city}
           onChange={(e) => setCity(e.target.value)}
           className="rounded-lg border border-sand-300 bg-sand-50 px-3 py-2.5 text-sm text-night-800 focus:border-terracotta-500 focus:outline-none focus:ring-2 focus:ring-terracotta-500/20"
@@ -57,6 +59,7 @@ export function TripExplorer({
           ))}
         </select>
         <select
+          aria-label={lang === "it" ? "Durata" : "Duration"}
           value={durationIndex}
           onChange={(e) => setDurationIndex(Number(e.target.value))}
           className="rounded-lg border border-sand-300 bg-sand-50 px-3 py-2.5 text-sm text-night-800 focus:border-terracotta-500 focus:outline-none focus:ring-2 focus:ring-terracotta-500/20"

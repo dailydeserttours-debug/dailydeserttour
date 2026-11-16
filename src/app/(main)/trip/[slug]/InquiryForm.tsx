@@ -62,8 +62,8 @@ export function InquiryForm({ tripName }: { tripName: string }) {
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
       <input type="hidden" name="trip" value={tripName} />
       <div>
-        <label className={labelClass}>Trip</label>
-        <input value={tripName} disabled className={`${inputClass} bg-sand-50 text-night-500`} />
+        <label htmlFor="inq-trip" className={labelClass}>Trip</label>
+        <input id="inq-trip" value={tripName} disabled className={`${inputClass} bg-sand-50 text-night-500`} />
       </div>
       <div className="grid grid-cols-2 gap-3">
         <div>

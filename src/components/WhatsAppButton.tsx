@@ -4,6 +4,7 @@ import { uiText, type Locale } from "@/data/i18n";
 
 export function WhatsAppButton({ lang = "en" }: { lang?: Locale }) {
   return (
+    <aside aria-label={uiText[lang].whatsapp.chatWithUs}>
     <a
       href={contactInfo.whatsappHref}
       target="_blank"
@@ -13,5 +14,6 @@ export function WhatsAppButton({ lang = "en" }: { lang?: Locale }) {
     >
       <MessageCircle className="h-7 w-7" fill="white" strokeWidth={0} />
     </a>
+    </aside>
   );
 }

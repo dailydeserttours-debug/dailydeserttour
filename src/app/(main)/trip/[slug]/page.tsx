@@ -220,7 +220,7 @@ export default async function TourDetailPage({
           <FaqSection faqs={faqs} />
         </div>
 
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <div className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <InquiryForm tripName={tour.title} />
           <div className="rounded-2xl border border-sand-200 bg-white p-5 text-sm text-night-600">
             <p className="font-semibold text-night-800">Prefer to talk it through?</p>
@@ -236,7 +236,7 @@ export default async function TourDetailPage({
               .
             </p>
           </div>
-        </aside>
+        </div>
       </section>
 
       {related.length > 0 && (
