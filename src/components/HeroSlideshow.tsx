@@ -38,11 +38,24 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
   // WCAG 2.2.2: auto-advancing content must be pausable. Hover/focus also hold the current chapter.
   const [userPaused, setUserPaused] = useState(false);
   const [interacting, setInteracting] = useState(false);
+  // Only the first slide's image loads up front; the rest wait until the page has finished loading
+  // so they don't compete with the LCP image for bandwidth.
+  const [loadRest, setLoadRest] = useState(false);
   const reducedMotion = useSyncExternalStore(
     subscribeReducedMotion,
     getReducedMotionSnapshot,
     getReducedMotionServerSnapshot,
   );
+
+  useEffect(() => {
+    if (document.readyState === "complete") {
+      const t = setTimeout(() => setLoadRest(true), 0);
+      return () => clearTimeout(t);
+    }
+    const onLoad = () => setLoadRest(true);
+    window.addEventListener("load", onLoad);
+    return () => window.removeEventListener("load", onLoad);
+  }, []);
 
   useEffect(() => {
     if (reducedMotion || userPaused || interacting || chapters.length <= 1) return;
@@ -68,6 +81,7 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
             i === index ? "opacity-100" : "opacity-0"
           }`}
         >
+          {(i === 0 || loadRest || i === index) && (
           <Image
             src={chapter.image}
             alt={chapter.alt}
@@ -79,6 +93,7 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
               !reducedMotion && i === index ? "animate-[kenburns_9s_ease-out_forwards]" : ""
             }`}
           />
+          )}
         </div>
       ))}
 
