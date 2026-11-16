@@ -137,10 +137,12 @@ export function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center gap-3 rounded-2xl border border-sand-200 bg-white p-10 text-center">
+      <div role="status" className="flex flex-col items-center gap-3 rounded-2xl border border-sand-200 bg-white p-10 text-center">
         <CheckCircle2 className="h-10 w-10 text-terracotta-600" />
-        <p className="font-display text-lg font-semibold text-night-800">Message sent!</p>
-        <p className="text-sm text-night-600">Thanks for reaching out — we usually reply the same day.</p>
+        <p className="font-display text-lg font-semibold text-night-800">Message submitted</p>
+        <p className="text-sm text-night-600">
+          Thanks for reaching out. We&rsquo;ll reply by email — if you don&rsquo;t hear from us, message us on WhatsApp.
+        </p>
         <button
           type="button"
           onClick={() => setStatus("idle")}

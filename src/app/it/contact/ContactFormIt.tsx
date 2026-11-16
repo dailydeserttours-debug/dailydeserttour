@@ -137,10 +137,12 @@ export function ContactFormIt() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center gap-3 rounded-2xl border border-sand-200 bg-white p-10 text-center">
+      <div role="status" className="flex flex-col items-center gap-3 rounded-2xl border border-sand-200 bg-white p-10 text-center">
         <CheckCircle2 className="h-10 w-10 text-terracotta-600" />
-        <p className="font-display text-lg font-semibold text-night-800">Messaggio inviato!</p>
-        <p className="text-sm text-night-600">Grazie per averci contattato — di solito rispondiamo lo stesso giorno.</p>
+        <p className="font-display text-lg font-semibold text-night-800">Messaggio inviato</p>
+        <p className="text-sm text-night-600">
+          Grazie per averci contattato. Ti risponderemo via email — se non ricevi risposta, scrivici su WhatsApp.
+        </p>
         <button
           type="button"
           onClick={() => setStatus("idle")}

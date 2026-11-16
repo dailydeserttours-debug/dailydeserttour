@@ -49,9 +49,9 @@ export function InquiryFormIt({ tripName }: { tripName: string }) {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center gap-2 rounded-2xl border border-sand-200 bg-white p-8 text-center">
+      <div role="status" className="flex flex-col items-center gap-2 rounded-2xl border border-sand-200 bg-white p-8 text-center">
         <CheckCircle2 className="h-9 w-9 text-terracotta-600" />
-        <p className="font-display text-base font-semibold text-night-800">Richiesta inviata!</p>
+        <p className="font-display text-base font-semibold text-night-800">Richiesta inviata</p>
         <p className="text-sm text-night-600">Ti risponderemo a breve con disponibilità e prezzi.</p>
       </div>
     );
