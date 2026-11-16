@@ -41,6 +41,7 @@ export function Header({ lang = "en" }: { lang?: Locale }) {
             alt="Daily Desert Tours"
             width={1600}
             height={206}
+            sizes="(min-width: 640px) 280px, 250px"
             preload
             className="h-8 w-auto sm:h-9"
           />
