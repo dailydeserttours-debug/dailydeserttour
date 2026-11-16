@@ -13,7 +13,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run start` — serve the production build
 - `npm run lint` — ESLint (flat config via `eslint.config.mjs`, `eslint-config-next` core-web-vitals + typescript rulesets)
 
-There is no test suite and no separate typecheck script configured — TypeScript is checked as part of `next build`.
+- `npm run validate:tours` — data sanity checks over EN + IT tours (duplicate slugs, itinerary day count/numbering, nights vs days, title/route consistency). Errors fail the run; warnings are for human review. Run after editing `tours.ts` / `tours.it.ts`.
+- `npm run check:build-output` — **requires a prior `npm run build`**; scans `.next/server/app/**/*.html` for invalid/duplicate JSON-LD, broken internal `[label](/path)` links in the data files, and SEO metadata problems (duplicate titles/descriptions, canonical, single H1, hreflang pairs). Runs `scripts/check-jsonld.mjs`, `check-links.mjs`, `check-seo.mjs`.
+
+There is no unit test suite and no separate typecheck script — TypeScript is checked as part of `next build`; the scripts above are the only automated checks.
 
 ## Architecture
 
