@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "validate:tours": "node --experimental-strip-types --no-warnings scripts/validate-tours.mts",
-    "check:build-output": "node scripts/check-jsonld.mjs && node scripts/check-links.mjs && node scripts/check-seo.mjs"
+    "check:build-output": "node scripts/check-jsonld.mjs && node scripts/check-schema.mjs && node scripts/check-links.mjs && node scripts/check-seo.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
