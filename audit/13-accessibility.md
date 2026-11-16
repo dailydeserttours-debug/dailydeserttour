@@ -26,3 +26,8 @@ Run against `next start` on localhost at mobile 390x844 and desktop 1366x800. 25
 
 ## Not covered
 Screen reader (NVDA/VoiceOver) testing, full WCAG contrast measurement over photos, an axe-core run, and the Italian pages. Pages other than those listed were not opened in the browser.
+
+## Update: axe-core run
+axe-core 4.10 (wcag2a/aa, wcag21a/aa, wcag22aa, best-practice) on 20 pages (EN and IT: home, trip list, tour pages, destinations, blog list and post, about, contact, terms, 404) at mobile and desktop widths.
+First run found 4 issue types, all fixed: unnamed city/duration selects on /trip (critical), unlabelled "Trip" field on tour pages (critical), WhatsApp button outside any landmark, sidebar `<aside>` nested inside `<main>`. Re-run: 0 violations on all 20 pages x 2 viewports. Italian pages: html lang="it" correct, no horizontal scroll.
+Still not done: screen reader (NVDA/VoiceOver) testing; contrast over rotating photos is only checked by axe where it can compute it.

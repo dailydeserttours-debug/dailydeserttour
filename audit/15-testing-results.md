@@ -8,3 +8,8 @@
 - Schema validator: 0 errors across 690 JSON-LD blocks (07-geo-aeo-schema.md). Added to `npm run check:build-output`.
 - After the accessibility fixes: lint pass, build pass, check:build-output pass (jsonld, schema, links 74/0 broken, seo 144 files 0 issues), validate:tours 0 errors 0 warnings.
 - Still not run: screen reader, axe-core, Italian pages in the browser, form submission end to end.
+
+## Final run (branch HEAD)
+lint pass; build pass; `npm audit` 0 vulnerabilities after patching Next.js 16.4.4 -> 16.4.6 (advisory GHSA-mfr8-8qww-v76h, which affects `use cache` via `unstable_cache`; this site uses neither); check:build-output pass (jsonld, schema, links, seo); validate:tours 0/0; axe 0 violations x 40 page-views; Playwright 23/25 (2 expected, see 13); live crawl 140/140 sitemap URLs 200.
+Note: one `next build` attempt failed with a SecurityFatalError about the Next.js advisory while a local server was running; the next attempt and all later builds passed (it was flaky). The patched version builds cleanly.
+Preview: https://dailydeserttour-33x13c0k6-daily-desert-tours.vercel.app (protected; 200/308/404 spot checks pass).

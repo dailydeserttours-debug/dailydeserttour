@@ -19,3 +19,6 @@ Data: `02-url-inventory.csv` (142 prerendered pages).
 | Orphans | every tour is reachable from its city page and /trip (derived data); not crawl-tested | NOT FULLY VERIFIED |
 | HTTPS / www / trailing slash / X-Robots-Tag on the live site | live crawl not run | NEEDS ACCESS |
 | Slug issue | `3-days-desert-tour-from-fes-to-merzouga` vs title "to Marrakech via Merzouga" | OWNER APPROVAL REQUIRED |
+
+## Update: live-site crawl (read-only, 2026-11-16)
+http and apex domain -> 308 to https://www (HTTPS + www enforced); /trip/ (trailing slash) -> 308; unknown URL -> 404; /terms-and-conditions -> 308. Live sitemap lists 140 URLs; all 140 return 200 with no redirects in the sample. robots.txt: allow all + sitemap. The live site still runs the old code: old Fes slug 200, new slug 404 until this branch is deployed.
