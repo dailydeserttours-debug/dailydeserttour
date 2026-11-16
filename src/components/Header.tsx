@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, Languages } from "lucide-react";
 import { navLinks } from "@/data/site";
@@ -18,11 +18,16 @@ function otherLocalePath(pathname: string, lang: Locale): string {
 
 export function Header({ lang = "en" }: { lang?: Locale }) {
   const [open, setOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      menuButtonRef.current?.focus();
+    };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [open]);
@@ -82,18 +87,20 @@ export function Header({ lang = "en" }: { lang?: Locale }) {
         </div>
 
         <button
+          ref={menuButtonRef}
           type="button"
           onClick={() => setOpen((v) => !v)}
           className="inline-flex items-center justify-center rounded-md p-2 text-night-800 lg:hidden"
           aria-label={open ? t.header.closeMenu : t.header.openMenu}
           aria-expanded={open}
+          aria-controls="mobile-menu"
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
 
       {open && (
-        <div className="border-t border-sand-200 bg-sand-50 px-4 pb-6 pt-2 lg:hidden">
+        <div id="mobile-menu" className="border-t border-sand-200 bg-sand-50 px-4 pb-6 pt-2 lg:hidden">
           <nav className="flex flex-col gap-1">
             {navLinks.map((link) => {
               const href = localizeHref(link.href, lang);

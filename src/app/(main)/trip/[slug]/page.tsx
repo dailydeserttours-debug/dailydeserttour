@@ -248,7 +248,7 @@ export default async function TourDetailPage({
               </h2>
               <Link
                 href={`/destinations/${tour.departureCity.toLowerCase().replace(/\s+/g, "-")}`}
-                className="text-sm font-semibold text-terracotta-600 hover:text-terracotta-700"
+                className="inline-block py-1.5 text-sm font-semibold text-terracotta-600 hover:text-terracotta-700"
               >
                 All {tour.departureCity} tours &amp; info
               </Link>
@@ -289,7 +289,7 @@ export default async function TourDetailPage({
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <h2 className="font-display text-2xl font-semibold text-night-800">From the blog</h2>
-              <Link href="/blog" className="text-sm font-semibold text-terracotta-600 hover:text-terracotta-700">
+              <Link href="/blog" className="inline-block py-1.5 text-sm font-semibold text-terracotta-600 hover:text-terracotta-700">
                 All articles
               </Link>
             </div>

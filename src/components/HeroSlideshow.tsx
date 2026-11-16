@@ -104,7 +104,7 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
       {/* Content */}
       <div className="relative mx-auto w-full max-w-7xl px-4 py-20 text-center sm:px-6 lg:px-8">
         <div key={active.id} className={reducedMotion ? "" : "animate-[fadein_700ms_ease-out]"}>
-          <p className="text-xs font-medium uppercase tracking-[0.25em] text-sand-200/75">{active.location}</p>
+          <p className="text-xs font-medium uppercase tracking-[0.25em] text-sand-100/95">{active.location}</p>
 
           <div className="mx-auto mt-6 max-w-2xl">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-terracotta-400">{active.kicker}</p>
@@ -127,7 +127,7 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
 
         {/* Chapter navigator */}
         <div className="mx-auto mt-14 flex max-w-2xl items-center gap-4">
-          <span className="text-xs tabular-nums tracking-widest text-sand-300/70">
+          <span className="text-xs tabular-nums tracking-widest text-sand-100/85">
             {String(index + 1).padStart(2, "0")} / {String(chapters.length).padStart(2, "0")}
           </span>
           <button

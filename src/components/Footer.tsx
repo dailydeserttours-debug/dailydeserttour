@@ -32,7 +32,7 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
             {topDestinations.slice(0, 4).map((destination, i) => (
               <span key={destination.slug}>
                 {i > 0 && (i === Math.min(3, topDestinations.length - 1) ? t.footer.and : ", ")}
-                <Link href={loc(`/destinations/${destination.slug}`)} className="font-semibold text-white hover:text-terracotta-300">
+                <Link href={loc(`/destinations/${destination.slug}`)} className="inline-block py-1 font-semibold text-white hover:text-terracotta-300">
                   {destination.city}
                 </Link>
               </span>
@@ -64,18 +64,18 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
           <ul className="mt-4 space-y-2.5 text-sm text-sand-200/90">
             {featuredTours.map((tour) => (
               <li key={tour.slug}>
-                <Link href={loc(`/trip/${tour.slug}`)} className="block truncate hover:text-white">
+                <Link href={loc(`/trip/${tour.slug}`)} className="block truncate py-1 hover:text-white">
                   {tour.title}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href={loc("/trip")} className="font-semibold text-terracotta-400 hover:text-terracotta-300">
+              <Link href={loc("/trip")} className="inline-block py-1 font-semibold text-terracotta-400 hover:text-terracotta-300">
                 {t.footer.allTours}
               </Link>
             </li>
             <li>
-              <Link href={loc("/contact")} className="hover:text-white">
+              <Link href={loc("/contact")} className="inline-block py-1 hover:text-white">
                 {t.footer.fullyCustomItinerary}
               </Link>
             </li>
@@ -87,13 +87,13 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
           <ul className="mt-4 space-y-2.5 text-sm text-sand-200/90">
             {topDestinations.map((destination) => (
               <li key={destination.slug}>
-                <Link href={loc(`/destinations/${destination.slug}`)} className="hover:text-white">
+                <Link href={loc(`/destinations/${destination.slug}`)} className="inline-block py-1 hover:text-white">
                   {destination.city}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href={loc("/destinations")} className="font-semibold text-terracotta-400 hover:text-terracotta-300">
+              <Link href={loc("/destinations")} className="inline-block py-1 font-semibold text-terracotta-400 hover:text-terracotta-300">
                 {t.footer.allDestinations}
               </Link>
             </li>
@@ -104,23 +104,23 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
           <p className="text-sm font-semibold text-white">{t.footer.company}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-sand-200/90">
             <li>
-              <Link href={loc("/about")} className="hover:text-white">
+              <Link href={loc("/about")} className="inline-block py-1 hover:text-white">
                 {t.nav.about}
               </Link>
             </li>
             <li>
-              <Link href={loc("/blog")} className="hover:text-white">
+              <Link href={loc("/blog")} className="inline-block py-1 hover:text-white">
                 {t.nav.blog}
               </Link>
             </li>
             <li>
-              <Link href={loc("/contact")} className="hover:text-white">
+              <Link href={loc("/contact")} className="inline-block py-1 hover:text-white">
                 {t.nav.contact}
               </Link>
             </li>
             {footerLinks.map((link) => (
               <li key={link.key}>
-                <Link href={loc(link.href)} className="hover:text-white">
+                <Link href={loc(link.href)} className="inline-block py-1 hover:text-white">
                   {t.footerLinks[link.key]}
                 </Link>
               </li>
@@ -132,11 +132,11 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-sand-200/90">
-            <a href={contactInfo.whatsappHref} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 hover:text-white">
+            <a href={contactInfo.whatsappHref} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 py-1 hover:text-white">
               <MessageCircle className="h-4 w-4 text-terracotta-400" />
               {contactInfo.whatsapp}
             </a>
-            <a href={`mailto:${contactInfo.email}`} className="flex items-center gap-2 hover:text-white">
+            <a href={`mailto:${contactInfo.email}`} className="flex items-center gap-2 py-1 hover:text-white">
               <Mail className="h-4 w-4 text-terracotta-400" />
               {contactInfo.email}
             </a>
