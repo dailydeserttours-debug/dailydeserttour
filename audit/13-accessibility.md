@@ -25,7 +25,7 @@ Run against `next start` on localhost at mobile 390x844 and desktop 1366x800. 25
 - Observations, not changed: the floating WhatsApp button covers part of the text at the bottom right while scrolling on mobile; the tour-page breadcrumb wraps with a stray chevron at the start of line 2; the desktop skip link overlaps the logo when focused (normal for skip links).
 
 ## Not covered
-Screen reader (NVDA/VoiceOver) testing, full WCAG contrast measurement over photos, an axe-core run, and the Italian pages. Pages other than those listed were not opened in the browser.
+Screen reader (NVDA/VoiceOver) testing and full WCAG contrast measurement over photos. (axe-core and the Italian pages were covered later: see the axe update below.)
 
 ## Update: axe-core run
 axe-core 4.10 (wcag2a/aa, wcag21a/aa, wcag22aa, best-practice) on 20 pages (EN and IT: home, trip list, tour pages, destinations, blog list and post, about, contact, terms, 404) at mobile and desktop widths.

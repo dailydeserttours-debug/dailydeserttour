@@ -17,7 +17,7 @@ Data: `02-url-inventory.csv` (142 prerendered pages).
 | Sitemap | excludes noindex pages; omits lastmod deliberately (no real per-page dates) | OK |
 | robots.txt | allow all + sitemap; no AI-crawler rules | unchanged; a policy change needs approval |
 | Orphans | every tour is reachable from its city page and /trip (derived data); not crawl-tested | NOT FULLY VERIFIED |
-| HTTPS / www / trailing slash / X-Robots-Tag on the live site | live crawl not run | NEEDS ACCESS |
+| HTTPS / www / trailing slash on the live site | crawled: http and apex 308 to https://www, trailing slash 308 (see update below) | CONFIRMED ok |
 | Slug issue | `3-days-desert-tour-from-fes-to-merzouga` vs title "to Marrakech via Merzouga" | OWNER APPROVAL REQUIRED |
 
 ## Update: live-site crawl (read-only, 2026-11-16)
