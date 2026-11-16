@@ -307,7 +307,7 @@ export const toursIt: Tour[] = [
   },
   {
     slug: "6-days-desert-tour-from-agadir",
-    title: "Tour del Deserto di 6 Giorni da Agadir a Merzouga e Marrakech",
+    title: "Tour del Deserto di 6 Giorni da Agadir via Marrakech e Merzouga",
     departureCity: "Agadir",
     days: 6,
     nights: 5,

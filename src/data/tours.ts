@@ -329,7 +329,7 @@ export const tours: Tour[] = [
   },
   {
     slug: "6-days-desert-tour-from-agadir",
-    title: "6-Day Desert Tour from Agadir to Merzouga and Marrakech",
+    title: "6-Day Desert Tour from Agadir via Marrakech and Merzouga",
     departureCity: "Agadir",
     days: 6,
     nights: 5,
