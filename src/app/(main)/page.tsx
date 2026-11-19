@@ -33,7 +33,7 @@ export default function HomePage() {
 
   return (
     <>
-      <HeroSlideshow chapters={heroChapters} />
+      <HeroSlideshow chapters={heroChapters} title="Private Morocco & Sahara desert tours" />
 
       {/* Features */}
       <section className="bg-sand-50 py-20">

@@ -5,5 +5,5 @@ Implementation (`HeroSlideshow.tsx`): 4 chapters in a client component. The firs
 Not done:
 - No redesign (identity preserved) and no screenshot or visual review.
 - `public/images/hero` has hero-1 to hero-3 only; whether the 4th chapter reuses another image was not checked.
-- H1: recommend a stable, descriptive H1 (for example "Private Morocco & Sahara desert tours") with the slide copy as non-heading text. This is an OWNER decision because it affects brand tone.
+- H1: DONE 2026-11-19 (owner-chosen): stable H1 "Private Morocco & Sahara desert tours" (IT: "Tour privati in Marocco e nel Sahara", my translation, needs owner check). Slide headlines are now `<p>`; per-slide kicker no longer rendered (location line remains).
 - Mobile LCP is above target; see `09-core-web-vitals.md`.

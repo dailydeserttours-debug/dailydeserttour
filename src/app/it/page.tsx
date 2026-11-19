@@ -34,7 +34,7 @@ export default function ItHomePage() {
 
   return (
     <>
-      <HeroSlideshow chapters={heroChaptersIt} />
+      <HeroSlideshow chapters={heroChaptersIt} title="Tour privati in Marocco e nel Sahara" />
 
       {/* Features */}
       <section className="bg-sand-50 py-20">

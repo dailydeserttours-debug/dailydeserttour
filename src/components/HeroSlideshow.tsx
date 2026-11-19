@@ -33,7 +33,7 @@ function getReducedMotionServerSnapshot() {
   return false;
 }
 
-export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
+export function HeroSlideshow({ chapters, title }: { chapters: Chapter[]; title: string }) {
   const [index, setIndex] = useState(0);
   // WCAG 2.2.2: auto-advancing content must be pausable. Hover/focus also hold the current chapter.
   const [userPaused, setUserPaused] = useState(false);
@@ -107,12 +107,13 @@ export function HeroSlideshow({ chapters }: { chapters: Chapter[] }) {
           <p className="text-xs font-medium uppercase tracking-[0.25em] text-sand-100/95">{active.location}</p>
 
           <div className="mx-auto mt-6 max-w-2xl">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-terracotta-400">{active.kicker}</p>
-            <h1 className="mt-3 font-display text-4xl font-medium leading-[1.1] text-white sm:text-5xl lg:text-[3.4rem]">
+            {/* Stable page H1; the rotating slide copy below is decorative, not a heading. */}
+            <h1 className="text-sm font-medium uppercase tracking-[0.2em] text-terracotta-400 sm:text-base">{title}</h1>
+            <p className="mt-3 font-display text-4xl font-medium leading-[1.1] text-white sm:text-5xl lg:text-[3.4rem]">
               {active.headline[0]}
               <br />
               <span className="italic text-sand-100">{active.headline[1]}</span>
-            </h1>
+            </p>
             <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-sand-100/85">{active.body}</p>
 
             <Link
