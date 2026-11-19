@@ -57,6 +57,8 @@ export const blogPostsIt: BlogPost[] = [
   {
     slug: "15-things-to-do-in-marrakech-and-around",
     title: "15 Cose da Fare a Marrakech e Dintorni",
+    seoDescription:
+      "Stai organizzando Marrakech? I consigli delle nostre guide locali: medina, Jardin Majorelle, Palazzo della Bahia, hammam e gite a Ourika, Agafay e Aït Ben Haddou.",
     excerpt:
       "Marrakech, una delle città più vivaci e ricche di storia del Marocco, offre abbastanza nella sua medina e nei dintorni da riempire una settimana.",
     date: "2023-12-12",

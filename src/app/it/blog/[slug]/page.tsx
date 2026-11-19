@@ -29,7 +29,7 @@ export async function generateMetadata({
   const image = post.image;
   return {
     title: post.title,
-    description: post.excerpt,
+    description: post.seoDescription ?? post.excerpt,
     alternates: {
       canonical: `/it/blog/${post.slug}`,
       languages: { en: `/blog/${post.slug}`, it: `/it/blog/${post.slug}` },
@@ -37,7 +37,7 @@ export async function generateMetadata({
     openGraph: {
       type: "article",
       title: post.title,
-      description: post.excerpt,
+      description: post.seoDescription ?? post.excerpt,
       url: `${siteConfig.url}/it/blog/${post.slug}`,
       publishedTime: post.date,
       images: [{ url: image, width: 1200, height: 800, alt: post.title }],
@@ -45,7 +45,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: post.title,
-      description: post.excerpt,
+      description: post.seoDescription ?? post.excerpt,
       images: [image],
     },
   };

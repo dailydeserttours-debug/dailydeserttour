@@ -55,6 +55,11 @@ const nextConfig: NextConfig = {
       { source: "/search-result", destination: "/trip", permanent: true },
       { source: "/activities", destination: "/trip", permanent: true },
       { source: "/activities-2", destination: "/trip", permanent: true },
+      // Legacy WP Travel Engine taxonomy sub-pages (e.g. /trip-types/tour-from-ouarzazate) — Search Console
+      // still lists these as 404s / indexed. `:path+` needs at least one segment, so the exact rules above still apply.
+      { source: "/trip-types/:path+", destination: "/trip", permanent: true },
+      { source: "/activities/:path+", destination: "/trip", permanent: true },
+      { source: "/destination/:path+", destination: "/destinations", permanent: true },
 
       { source: "/travellers-information", destination: "/about", permanent: true },
       { source: "/travellers-information-2", destination: "/about", permanent: true },

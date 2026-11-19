@@ -14,6 +14,8 @@ export interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
+  /** Optional search-snippet text (meta/OG description); falls back to `excerpt`. */
+  seoDescription?: string;
   date: string;
   /** Set only when the post body was substantively revised after its original `date`. */
   updated?: string;
@@ -89,6 +91,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "15-things-to-do-in-marrakech-and-around",
     title: "15 Things to Do in Marrakech and Around",
+    seoDescription:
+      "Planning Marrakech? Our local-guide picks: the medina, Majorelle Garden, Bahia Palace, hammams and day trips to Ourika, Agafay and Aït Ben Haddou, with practical tips.",
     excerpt:
       "Marrakech, one of the most vibrant and historically rich cities in Morocco, has enough packed into its medina and surroundings to fill a week.",
     date: "2023-12-12",
