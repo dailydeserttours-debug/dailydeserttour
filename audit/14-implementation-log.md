@@ -11,3 +11,8 @@ Each: lint + build + check:build-output + validate:tours passed after change.
 9. Fes tours: meetingPoint -> hotel/riad; label "Pickup". Owner-confirmed via question.
 10. /trip title+description shortened (EN+IT).
 After each: lint, build, check:build-output, validate:tours (0 errors, 0 warnings) passed.
+
+## 2026-11-19 (Search Console follow-up)
+11. next.config.ts: 308 redirects for legacy sub-paths /trip-types/*, /activities/*, /destination/* (to /trip or /destinations). Evidence: /trip-types/tour-from-ouarzazate/ still indexed/404 in GSC. Verified live: 308 to /trip. Rollback: git revert.
+12. BlogPost.seoDescription (optional, falls back to excerpt) used for meta/OG/Twitter in EN+IT blog pages; custom EN+IT description for the Marrakech post (0.03% CTR at pos ~9). Verified live in HTML. Rollback: git revert.
+Commit 84c913a. Build, validate:tours (0 errors) and check:build-output (0 issues, 144 files) passed.
