@@ -11,7 +11,7 @@ import { featureListIt, heroChaptersIt, processStepsIt, homeFaqsIt } from "@/dat
 import { socialLinks } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Tour del Deserto del Marocco | Viaggi Privati nel Sahara",
+  title: { absolute: "Tour Deserto Marocco | Viaggi Privati nel Sahara" },
   description:
     "Tour privati in Marocco e nel Sahara da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia — trekking in cammello, campi nel deserto, antiche kasbah e itinerari su misura con una guida-autista locale.",
   alternates: { canonical: "/it", languages: { en: "/", it: "/it" } },

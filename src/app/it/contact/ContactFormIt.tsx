@@ -90,7 +90,7 @@ export function ContactFormIt() {
     e.preventDefault();
 
     // Honeypot — bots that autofill every field trip this hidden one; fake success, skip sending.
-    const company = (new FormData(e.currentTarget).get("company") as string) ?? "";
+    const company = (new FormData(e.currentTarget).get("contact_ref") as string) ?? "";
     if (company.trim()) {
       setStatus("success");
       setValues(initialValues);
@@ -124,7 +124,7 @@ export function ContactFormIt() {
         }),
       });
       const result = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
-      if (!res.ok || result?.success === "false" || result?.success === false) {
+      if (!res.ok || (result?.success !== true && result?.success !== "true")) {
         throw new Error("Request failed");
       }
       setStatus("success");
@@ -161,8 +161,8 @@ export function ContactFormIt() {
 
       {/* Honeypot — hidden from real visitors, left blank; bots that autofill every field trip it. */}
       <div className="hidden" aria-hidden="true">
-        <label htmlFor="company">Company</label>
-        <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="contact_ref">Leave this field empty</label>
+        <input id="contact_ref" name="contact_ref" type="text" tabIndex={-1} autoComplete="off" />
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">

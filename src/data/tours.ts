@@ -7,6 +7,8 @@ export interface ItineraryDay {
 export interface Tour {
   slug: string;
   title: string;
+  /** Optional shorter search-result title (≤60 chars); falls back to `title`. */
+  seoTitle?: string;
   departureCity: string;
   days: number;
   nights: number;
@@ -846,6 +848,7 @@ export const tours: Tour[] = [
   {
     slug: "5-days-tour-from-fes-to-marrakech",
     title: "5-Day Sahara Desert Tour from Fes to Marrakech via Dades & Todra Gorges",
+    seoTitle: "5-Day Fes to Marrakech Sahara Tour via Dades & Todra",
     departureCity: "Fes",
     days: 5,
     nights: 4,
@@ -922,6 +925,7 @@ export const tours: Tour[] = [
   {
     slug: "4-days-desert-tour-from-marrakech-to-fes",
     title: "4-Day Desert Tour from Marrakech to Fes with a Free Day in Merzouga",
+    seoTitle: "4-Day Desert Tour from Marrakech to Fes via Merzouga",
     departureCity: "Marrakech",
     days: 4,
     nights: 3,
@@ -1026,6 +1030,7 @@ export const tours: Tour[] = [
   {
     slug: "5-days-morocco-tour-from-marrakech-to-fes",
     title: "5-Day Morocco Desert Tour from Marrakech to Fes via Dades & Todra Gorges",
+    seoTitle: "5-Day Marrakech to Fes Desert Tour via Dades & Todra",
     departureCity: "Marrakech",
     days: 5,
     nights: 4,
@@ -1130,6 +1135,7 @@ export const tours: Tour[] = [
   {
     slug: "the-ultimate-10-day-morocco-tour-explore-ancient-medinas-timeless-landscapes",
     title: "10-Day Morocco Imperial Cities & Sahara Desert Tour from Casablanca",
+    seoTitle: "10-Day Imperial Cities & Sahara Tour from Casablanca",
     departureCity: "Casablanca",
     days: 10,
     nights: 9,
@@ -1226,6 +1232,7 @@ export const tours: Tour[] = [
   {
     slug: "immerse-yourself-in-morocco-9-days-of-history-culture-and-adventure",
     title: "9-Day Morocco Imperial Cities & Sahara Desert Tour from Casablanca",
+    seoTitle: "9-Day Imperial Cities & Sahara Tour from Casablanca",
     departureCity: "Casablanca",
     days: 9,
     nights: 8,

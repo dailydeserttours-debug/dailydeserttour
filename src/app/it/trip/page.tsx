@@ -5,7 +5,7 @@ import { toursIt, departureCitiesIt } from "@/data/tours.it";
 import { tripFaqsIt } from "@/data/site.it";
 
 export const metadata: Metadata = {
-  title: "Tour in Marocco e nel Sahara (3–12 giorni)",
+  title: "Tour Marocco e Sahara (3–12 giorni)",
   description:
     "Tour privati di 3-12 giorni in Marocco e nel Sahara da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia, personalizzabili sulle tue date.",
   alternates: { canonical: "/it/trip", languages: { en: "/trip", it: "/it/trip" } },

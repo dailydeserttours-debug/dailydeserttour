@@ -36,7 +36,8 @@ export async function generateMetadata({
   const description = metaDescription(tour);
   const image = `/images/tours/${tour.slug}/hero.jpg`;
   // Drop the " | brand" suffix when the tour name alone is already near the ~60-char display limit.
-  const seoTitle = tour.title.length > 40 ? { absolute: tour.title } : tour.title;
+  const seoName = tour.seoTitle ?? tour.title;
+  const seoTitle = seoName.length > 40 ? { absolute: seoName } : seoName;
   return {
     title: seoTitle,
     description,

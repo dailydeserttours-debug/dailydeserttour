@@ -127,6 +127,7 @@ export const toursIt: Tour[] = [
   {
     slug: "erg-chebbi-desert-tour-from-errachidia",
     title: "Tour del Deserto di 3 Giorni Andata e Ritorno dall'Aeroporto di Errachidia",
+    seoTitle: "Tour Deserto 3 Giorni da Errachidia a Erg Chebbi",
     departureCity: "Errachidia",
     days: 3,
     nights: 2,
@@ -223,6 +224,7 @@ export const toursIt: Tour[] = [
   {
     slug: "4-days-desert-tour-from-ouarzazate",
     title: "Tour del Deserto di 4 Giorni da Ouarzazate con Giornata Intera a Merzouga",
+    seoTitle: "Tour Deserto 4 Giorni da Ouarzazate a Merzouga",
     departureCity: "Ouarzazate",
     days: 4,
     nights: 3,
@@ -340,6 +342,7 @@ export const toursIt: Tour[] = [
   {
     slug: "3-days-tour-from-ouarzazate-to-merzouga",
     title: "Tour del Deserto di 3 Giorni Andata e Ritorno da Ouarzazate a Merzouga",
+    seoTitle: "Tour Deserto 3 Giorni da Ouarzazate a Merzouga",
     departureCity: "Ouarzazate",
     days: 3,
     nights: 2,
@@ -824,6 +827,7 @@ export const toursIt: Tour[] = [
   {
     slug: "5-days-tour-from-fes-to-marrakech",
     title: "Tour del Deserto del Sahara di 5 Giorni da Fes a Marrakech via le Gole di Dades e Todra",
+    seoTitle: "Tour Sahara 5 Giorni da Fes a Marrakech via Dades",
     departureCity: "Fes",
     days: 5,
     nights: 4,
@@ -900,6 +904,7 @@ export const toursIt: Tour[] = [
   {
     slug: "4-days-desert-tour-from-marrakech-to-fes",
     title: "Tour del Deserto di 4 Giorni da Marrakech a Fes con Giorno Libero a Merzouga",
+    seoTitle: "Tour Deserto 4 Giorni da Marrakech a Fes via Merzouga",
     departureCity: "Marrakech",
     days: 4,
     nights: 3,
@@ -966,6 +971,7 @@ export const toursIt: Tour[] = [
   {
     slug: "8-days-tour-from-marrakech",
     title: "Tour del Deserto del Sahara di 8 Giorni da Marrakech a Fes e Chefchaouen",
+    seoTitle: "Tour 8 Giorni da Marrakech a Fes e Chefchaouen",
     departureCity: "Marrakech",
     days: 8,
     nights: 7,
@@ -1004,6 +1010,7 @@ export const toursIt: Tour[] = [
   {
     slug: "5-days-morocco-tour-from-marrakech-to-fes",
     title: "Tour del Deserto Marocchino di 5 Giorni da Marrakech a Fes via le Gole di Dades e Todra",
+    seoTitle: "Tour Deserto 5 Giorni da Marrakech a Fes via Dades",
     departureCity: "Marrakech",
     days: 5,
     nights: 4,
@@ -1038,6 +1045,7 @@ export const toursIt: Tour[] = [
   {
     slug: "3-days-private-desert-tour-from-marrakech-to-fes",
     title: "Tour Privato del Deserto di 3 Giorni da Marrakech a Fes via Merzouga",
+    seoTitle: "Tour Privato Deserto 3 Giorni da Marrakech a Fes",
     departureCity: "Marrakech",
     days: 3,
     nights: 2,
@@ -1074,6 +1082,7 @@ export const toursIt: Tour[] = [
   {
     slug: "3-days-desert-tour-from-marrakech-to-merzouga",
     title: "Tour del Deserto di 3 Giorni Andata e Ritorno da Marrakech a Merzouga",
+    seoTitle: "Tour Deserto 3 Giorni da Marrakech a Merzouga",
     departureCity: "Marrakech",
     days: 3,
     nights: 2,
@@ -1108,6 +1117,7 @@ export const toursIt: Tour[] = [
   {
     slug: "the-ultimate-10-day-morocco-tour-explore-ancient-medinas-timeless-landscapes",
     title: "Tour di 10 Giorni tra Città Imperiali Marocchine e Deserto del Sahara da Casablanca",
+    seoTitle: "Tour 10 Giorni Città Imperiali e Sahara da Casablanca",
     departureCity: "Casablanca",
     days: 10,
     nights: 9,
@@ -1155,6 +1165,7 @@ export const toursIt: Tour[] = [
   {
     slug: "the-ultimate-moroccan-adventure-sea-mountains-deserts-in-10-days",
     title: "Tour di 10 Giorni tra Montagne dell'Atlante e Deserto del Sahara da Casablanca",
+    seoTitle: "Tour 10 Giorni Atlante e Sahara da Casablanca",
     departureCity: "Casablanca",
     days: 10,
     nights: 9,
@@ -1204,6 +1215,7 @@ export const toursIt: Tour[] = [
   {
     slug: "immerse-yourself-in-morocco-9-days-of-history-culture-and-adventure",
     title: "Tour di 9 Giorni tra Città Imperiali Marocchine e Deserto del Sahara da Casablanca",
+    seoTitle: "Tour 9 Giorni Città Imperiali e Sahara da Casablanca",
     departureCity: "Casablanca",
     days: 9,
     nights: 8,
@@ -1252,6 +1264,7 @@ export const toursIt: Tour[] = [
   {
     slug: "10-day-morocco-desert-adventure-from-marrakech-to-casablanca",
     title: "Tour del Deserto Marocchino di 10 Giorni da Marrakech a Casablanca",
+    seoTitle: "Tour Deserto 10 Giorni da Marrakech a Casablanca",
     departureCity: "Marrakech",
     days: 10,
     nights: 9,
@@ -1299,6 +1312,7 @@ export const toursIt: Tour[] = [
   {
     slug: "in-9-days-taste-see-and-experience-morocco-a-sensory-travel-experience",
     title: "Tour del Deserto Marocchino Enogastronomico e Culturale di 9 Giorni da Casablanca",
+    seoTitle: "Tour 9 Giorni Gastronomia e Cultura da Casablanca",
     departureCity: "Casablanca",
     days: 9,
     nights: 8,

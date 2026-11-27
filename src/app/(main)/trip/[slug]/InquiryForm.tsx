@@ -38,7 +38,7 @@ export function InquiryForm({ tripName }: { tripName: string }) {
         }),
       });
       const result = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
-      if (!res.ok || result?.success === "false" || result?.success === false) {
+      if (!res.ok || (result?.success !== true && result?.success !== "true")) {
         throw new Error("Request failed");
       }
       setStatus("success");
