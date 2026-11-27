@@ -115,6 +115,7 @@ export function ContactFormIt() {
           _subject: `Nuova richiesta dal sito da ${values.firstName} ${values.lastName}`,
           Nome: values.firstName,
           Cognome: values.lastName,
+          _replyto: values.email,
           Email: values.email,
           "Tour di interesse": values.tourInterest,
           "Dimensione gruppo": values.groupSize,
@@ -274,7 +275,7 @@ export function ContactFormIt() {
           value={values.travelDates}
           onChange={handleChange}
           className={`${baseInputClass} ${validInputClass}`}
-          placeholder="es. 15–22 marzo 2026"
+          placeholder="es. 15–22 marzo 2027"
         />
       </div>
 

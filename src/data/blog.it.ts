@@ -89,6 +89,12 @@ export const blogPostsIt: BlogPost[] = [
           "La Valle dell'Ourika è la più semplice, una breve gita alle pendici dell'Atlante che offre un cambio di paesaggio e aria più fresca per una mezza giornata. Più lontano, la [kasbah di Aït Ben Haddou, patrimonio UNESCO](https://whc.unesco.org/en/list/444/), è una gita di un'intera giornata, oppure una tappa naturale se si prosegue verso il deserto invece di tornare indietro. Più vicino alla città, le pianure rocciose del Deserto di Agafay offrono una facile escursione al tramonto senza l'impegno di più giorni del Sahara. La maggior parte di queste tappe rientra facilmente in una sosta a Marrakech durante un itinerario nel deserto più lungo — chiedici di inserire una o due giornate in città in uno dei nostri [tour nel sud del Marocco](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga).",
         ],
       },
+      {
+        heading: "Vuoi Vedere il Sahara Dopo Marrakech?",
+        body: [
+          "Se la medina è solo il primo capitolo, i nostri tour nel deserto in piccoli gruppi o privati partono direttamente da Marrakech: il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) attraversa l'Alto Atlante e termina con una notte in un campo nel Sahara, il [tour di 4 giorni da Marrakech a Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) aggiunge un giorno libero a Merzouga e il [tour di 8 giorni da Marrakech](/trip/8-days-tour-from-marrakech) include anche le città imperiali. Indicaci le date e le costruiremo intorno ai tuoi giorni in città: [invia una richiesta](/contact) o scrivici su WhatsApp.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1183,6 +1189,246 @@ export const blogPostsIt: BlogPost[] = [
       },
     ],
   },
+    {
+      "slug": "planning-a-morocco-desert-tour-in-2027",
+      "title": "Organizzare un Tour nel Deserto in Marocco nel 2027: Come Scegliere l'Itinerario",
+      "seoDescription": "Pianifichi il Sahara per il 2027? Come scegliere tra partenze da Marrakech, Fes e Casablanca, quanti giorni servono e quando iniziare a prenotare.",
+      "excerpt": "Parti dal numero di giorni a disposizione e dalla città in cui atterri: l'itinerario giusto ne consegue.",
+      "date": "2026-11-27",
+      "image": "/images/tours/3-days-desert-tour-from-marrakech-to-merzouga/hero.jpg",
+      "content": [
+        {
+          "heading": "Da Dove Dovrebbe Partire un Tour nel Deserto del 2027?",
+          "body": [
+            "Parti dalla città in cui atterra il tuo volo, perché un viaggio nel deserto inizia e finisce con lunghi trasferimenti e i percorsi migliori evitano di tornare sui propri passi. Marrakech è adatta a chi vuole prima l'Alto Atlante e le kasbah del sud, ad esempio con il nostro [tour di 4 giorni da Marrakech con ritorno](/trip/4-days-round-trip-desert-tour-from-marrakech). Fes è la grande città più vicina alle dune di Merzouga, e Casablanca funziona bene se vuoi vedere Rabat e Fes lungo la strada, come nel nostro [tour di 4 giorni da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech)."
+          ]
+        },
+        {
+          "heading": "Quanti Giorni Servono?",
+          "body": [
+            "Tre giorni sono il minimo per raggiungere le dune e tornare, con un programma ricco di spostamenti: il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) è pensato per questo. Quattro o cinque giorni aggiungono una giornata più lenta nel deserto o soste come Skoura, Khamlia e la kasbah di Telouet, e per molti viaggiatori è più comodo. Se le città contano quanto il Sahara, un itinerario più lungo con Fes e le città imperiali dà a ogni luogo più tempo."
+          ]
+        },
+        {
+          "heading": "Quando Iniziare a Prenotare?",
+          "body": [
+            "Quando voli e date sono definiti, e prima per le vacanze scolastiche, i ponti e i mesi di primavera e autunno, quando molti preferiscono un clima più mite. Poiché ogni tour qui è privato e modificabile, una richiesta anticipata ci permette di confermare itinerario, ritmo e alloggi intorno alle tue date."
+          ]
+        },
+        {
+          "heading": "Cosa Dirci Quando Ci Scrivi?",
+          "body": [
+            "Città di arrivo e partenza, date, numero di persone e il tuo stile di viaggio: giornate rilassate o piene, riad o campi, città o grandi spazi. Con questi dati possiamo proporre uno dei nostri itinerari o adattarlo e risponderti con un piano chiaro. Puoi [inviare una richiesta](/contact) o scriverci su WhatsApp."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "I tour sono privati?",
+          "answer": "Sì. Ogni itinerario su questo sito è privato, con veicolo e autista-guida dedicati."
+        },
+        {
+          "question": "Si può modificare un itinerario in base alle mie date?",
+          "answer": "Sì. Tappe, ritmo e città di partenza si possono adattare; inviaci date e idee."
+        },
+        {
+          "question": "Quale itinerario è il migliore per una prima visita?",
+          "answer": "Un itinerario di quattro o cinque giorni come il [tour di 5 giorni di kasbah e Sahara da Marrakech](/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) bilancia guida e tempo nel deserto."
+        }
+      ]
+    },
+    {
+      "slug": "how-many-days-do-you-need-for-a-sahara-desert-tour",
+      "title": "Quanti Giorni Servono per un Tour nel Sahara in Marocco?",
+      "seoDescription": "Tre, quattro o cinque giorni? Come cambia un tour nel Sahara marocchino a ogni durata, cosa si guadagna con ogni giorno in più e quali itinerari considerare.",
+      "excerpt": "Tre giorni bastano per raggiungere le dune; quattro o cinque permettono di godersele. Ecco cosa offre ogni durata.",
+      "date": "2026-11-27",
+      "image": "/images/tours/4-days-desert-tour-from-marrakech-to-fes/hero.jpg",
+      "content": [
+        {
+          "heading": "Cosa Si Può Vedere in Tre Giorni?",
+          "body": [
+            "Tre giorni permettono di raggiungere le dune di Erg Chebbi a Merzouga e tornare, con una notte in un campo nel deserto e molto tempo in strada. Il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) include in questo programma Ait Ben Haddou, la Valle del Dadès, la Gola di Todra e un trekking in cammello al tramonto, ed è ideale se hai poco tempo e non ti pesa viaggiare molto."
+          ]
+        },
+        {
+          "heading": "Cosa Si Guadagna con un Quarto Giorno?",
+          "body": [
+            "Un quarto giorno regala soprattutto tempo più che nuovi luoghi. Nel nostro [tour di 4 giorni da Marrakech con ritorno](/trip/4-days-round-trip-desert-tour-from-marrakech) il giorno in più si trascorre a Merzouga, con l'alba tra le dune, i musicisti Gnawa di Khamlia e un pranzo con una famiglia berbera, prima del ritorno per la Valle del Draa."
+          ]
+        },
+        {
+          "heading": "Valgono la Pena Cinque Giorni?",
+          "body": [
+            "Con cinque giorni l'itinerario respira a entrambe le estremità. Il [tour di 5 giorni di kasbah e Sahara da Marrakech](/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) aggiunge il palmeto di Skoura all'andata e gli studi di Ouarzazate e la kasbah di Telouet al ritorno, così i lunghi trasferimenti sono spezzati da soste vere."
+          ]
+        },
+        {
+          "heading": "Come Decidere?",
+          "body": [
+            "Conta le notti che puoi dedicare, poi decidi se preferisci vedere più luoghi o fermarti più a lungo in ciascuno. Se hai dubbi, indicaci le date e ti suggeriremo una durata e adatteremo il ritmo."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Tre giorni sono troppo di corsa?",
+          "answer": "Il programma è ricco di spostamenti, ma funziona bene se hai poco tempo e non temi le lunghe giornate in strada."
+        },
+        {
+          "question": "Dormo in un campo nel deserto ogni notte?",
+          "answer": "Gli itinerari variano; le notti in campo sono indicate nella pagina di ogni tour."
+        },
+        {
+          "question": "Posso aggiungere giorni a un tour?",
+          "answer": "Sì. Invia una richiesta e possiamo allungare l'itinerario o aggiungere tempo in città."
+        }
+      ]
+    },
+    {
+      "slug": "from-casablanca-to-the-sahara-itinerary-options",
+      "title": "Da Casablanca al Sahara: Opzioni di Itinerario per il Tuo Viaggio",
+      "seoDescription": "Atterri a Casablanca? Confronta gli itinerari da Casablanca al Sahara via Rabat e Fes, compresi tour di 4, 5 e più giorni che terminano a Marrakech.",
+      "excerpt": "Casablanca è un comodo punto di arrivo per il Sahara se pianifichi il percorso attraverso Rabat e Fes.",
+      "date": "2026-11-27",
+      "image": "/images/tours/5-days-tour-from-casablanca/hero.jpg",
+      "content": [
+        {
+          "heading": "Casablanca È un Buon Punto di Partenza per un Tour nel Deserto?",
+          "body": [
+            "Sì, se accetti che le dune siano lontane dalla costa e pianifichi il viaggio come un percorso e non come una linea retta. Molti voli internazionali atterrano a Casablanca, e la strada verso il Sahara passa per Rabat e Fes, che meritano una visita a sé."
+          ]
+        },
+        {
+          "heading": "Qual È l'Itinerario Più Breve?",
+          "body": [
+            "Il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech) va da Casablanca a Rabat e Fes il primo giorno, alle dune di Merzouga il secondo, alla Gola di Todra e alla Valle del Dadès il terzo, poi a Ouarzazate, Ait Ben Haddou e Marrakech il quarto."
+          ]
+        },
+        {
+          "heading": "E Se Vuoi Più Tempo?",
+          "body": [
+            "Il [tour di 5 giorni da Casablanca via Fes](/trip/5-days-tour-from-casablanca) distribuisce lo stesso viaggio su un giorno in più, e i nostri itinerari più lunghi da Casablanca aggiungono altre città e regioni. Dicci quanto tempo hai e adatteremo il ritmo."
+          ]
+        },
+        {
+          "heading": "E Se Preferisci le Città al Deserto?",
+          "body": [
+            "Il nostro [tour delle città imperiali di 5 giorni da Casablanca](/trip/5-days-imperial-cities-tour-from-casablanca) salta il Sahara per Rabat, Meknes, Volubilis, Fes e Chefchaouen, con rientro a Casablanca."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quanto è lungo il viaggio da Casablanca alle dune?",
+          "answer": "Nei nostri itinerari è un viaggio di più giorni; la sola tratta da Fes a Merzouga è di circa 470 km, circa 7-8 ore con le soste."
+        },
+        {
+          "question": "Posso terminare a Marrakech?",
+          "answer": "Sì. Diversi itinerari partono da Casablanca e finiscono a Marrakech."
+        },
+        {
+          "question": "È disponibile il ritiro in aeroporto?",
+          "answer": "Chiedicelo quando scrivi e confermeremo l'organizzazione per il tuo arrivo."
+        }
+      ]
+    },
+    {
+      "slug": "what-to-pack-for-a-sahara-desert-camp-night",
+      "title": "Cosa Mettere in Valigia per una Notte in un Campo nel Sahara",
+      "seoDescription": "Una lista pratica per un tour nel deserto in Marocco: strati di abbigliamento, protezione da sole e sabbia e cosa lasciare nel bagaglio principale.",
+      "excerpt": "Viaggia leggero, a strati, e tieni una piccola borsa per la notte in campo.",
+      "date": "2026-11-27",
+      "image": "/images/tours/3-days-tour-from-ouarzazate-to-merzouga/hero.jpg",
+      "content": [
+        {
+          "heading": "Che Abiti Portare?",
+          "body": [
+            "Porta strati leggeri e traspiranti: le giornate nel deserto possono essere calde e le notti sensibilmente più fresche, soprattutto fuori dall'estate. Aggiungi uno strato caldo per sera e mattina, scarpe chiuse adatte alla sabbia e abiti sobri per le visite a villaggi e città."
+          ]
+        },
+        {
+          "heading": "Cosa Serve contro Sole e Sabbia?",
+          "body": [
+            "Cappello o foulard, occhiali da sole e crema solare sono essenziali, e un foulard aiuta anche quando il vento solleva la sabbia. Porta una borraccia riutilizzabile e un burrocacao, e proteggi fotocamera e telefono dalla polvere."
+          ]
+        },
+        {
+          "heading": "Come Preparare la Notte in Campo?",
+          "body": [
+            "Molti campi si raggiungono in cammello: prepara una piccola borsa con l'essenziale, come articoli da bagno, una torcia o la luce del telefono, uno strato caldo ed eventuali medicinali, e lascia il resto dei bagagli nel veicolo. Chiedici se hai dubbi sui servizi di un campo specifico."
+          ]
+        },
+        {
+          "heading": "Altro Che Vale la Pena Portare?",
+          "body": [
+            "Un po' di contanti per mance e soste ai mercati, un power bank, il passaporto e i dettagli della prenotazione. Ingressi e spese personali non sono inclusi nei nostri tour, quindi tieni dei contanti a portata di mano."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Serve un sacco a pelo?",
+          "answer": "Di norma la biancheria è fornita nei campi; confermalo con noi per le tue date quando scrivi."
+        },
+        {
+          "question": "Avrò segnale telefonico?",
+          "answer": "La copertura è limitata nelle zone remote, quindi scarica mappe e prenotazioni in anticipo."
+        },
+        {
+          "question": "Posso lasciare i bagagli nel veicolo?",
+          "answer": "In genere sì; porta solo una piccola borsa per la notte in campo."
+        }
+      ]
+    },
+    {
+      "slug": "imperial-cities-of-morocco-rabat-meknes-fes-itinerary",
+      "title": "Le Città Imperiali del Marocco: Rabat, Meknes e Fes in 5 Giorni",
+      "seoDescription": "Come organizzare cinque giorni tra le città imperiali del Marocco da Casablanca: Rabat, Meknes, Volubilis, Fes e Chefchaouen, con consigli sul ritmo.",
+      "excerpt": "Rabat, Meknes e Fes formano un anello naturale da Casablanca, con Volubilis e Chefchaouen come facili aggiunte.",
+      "date": "2026-11-27",
+      "image": "/images/tours/10-days-tour-from-casablanca/hero.jpg",
+      "content": [
+        {
+          "heading": "Quali Sono le Città Imperiali del Marocco?",
+          "body": [
+            "Rabat, Meknes, Fes e Marrakech sono state capitali imperiali in epoche diverse. Rabat, Meknes e Fes si trovano comodamente lungo un unico percorso da Casablanca, ed è per questo che si combinano bene in un breve viaggio dedicato alle città."
+          ]
+        },
+        {
+          "heading": "Come Funzionano Cinque Giorni?",
+          "body": [
+            "Nel nostro [tour delle città imperiali di 5 giorni da Casablanca](/trip/5-days-imperial-cities-tour-from-casablanca) il primo giorno copre la Moschea Hassan II e Rabat, il secondo Meknes e le rovine romane di Volubilis verso Fes, il terzo una giornata intera nella medina di Fes, il quarto Chefchaouen e il quinto il rientro a Casablanca via Rabat."
+          ]
+        },
+        {
+          "heading": "Perché Dedicare a Fes una Giornata Intera?",
+          "body": [
+            "Fes el Bali è una vasta medina pedonale in cui suq, concerie e Università Al-Qarawiyyin richiedono davvero tempo. Una guida aiuta a orientarsi, e un'ora libera per girovagare da soli è spesso uno dei momenti migliori."
+          ]
+        },
+        {
+          "heading": "Vuoi Aggiungere il Sahara?",
+          "body": [
+            "Se vuoi anche il deserto, guarda il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech), oppure chiedici di combinare città e dune in un itinerario più lungo dalla nostra [pagina contatti](/contact)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Volubilis è inclusa?",
+          "answer": "Sì, il secondo giorno tra Meknes e Fes."
+        },
+        {
+          "question": "Questo tour è privato?",
+          "answer": "Sì, con veicolo e autista-guida dedicati."
+        },
+        {
+          "question": "Posso estenderlo fino a Marrakech?",
+          "answer": "Sì. Invia una richiesta e possiamo adattare l'itinerario."
+        }
+      ]
+    },
 ];
 
 export function getBlogPostBySlugIt(slug: string): BlogPost | undefined {

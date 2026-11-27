@@ -28,6 +28,7 @@ export function InquiryFormIt({ tripName }: { tripName: string }) {
           _subject: `Nuova richiesta di viaggio: ${data.trip || "Generale"} — ${data.subject || ""}`,
           Viaggio: data.trip || "Non specificato",
           Nome: data.name,
+          _replyto: data.email,
           Email: data.email,
           Paese: data.country || "Non specificato",
           Telefono: data.phone || "Non specificato",

@@ -1328,6 +1328,187 @@ export const toursIt: Tour[] = [
     included: standardIncludedIt(),
     excluded: genericExcludedIt,
   },
+    {
+      "slug": "4-days-sahara-desert-tour-from-casablanca-to-marrakech",
+      "title": "Tour del Deserto del Sahara di 4 Giorni da Casablanca a Marrakech",
+      "departureCity": "Casablanca",
+      "days": 4,
+      "nights": 3,
+      "summary": "Il modo più breve per passare una notte nel Sahara partendo da Casablanca: Rabat, Fes e l'Atlante, trekking in cammello e campo a Merzouga, poi la Gola di Todra, Ouarzazate e Ait Ben Haddou fino a Marrakech.",
+      "highlights": [
+        "L'eredità reale e il fascino costiero di Rabat",
+        "La medina di Fes, le concerie e l'Università Al-Qarawiyyin",
+        "Foreste di cedri e macachi di Barberia vicino ad Azrou",
+        "Trekking in cammello e notte in un campo nel deserto di Merzouga",
+        "Le pareti della Gola di Todra",
+        "Gli studi cinematografici di Ouarzazate e la kasbah di Ait Ben Haddou",
+        "Il passo del Tizi n'Tichka verso Marrakech"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Casablanca – Rabat – Fes",
+          "description": "Partenza da Casablanca verso Rabat (circa 90 km, circa un'ora) per vedere i suoi luoghi reali e costieri, poi proseguimento per Fes per una serata nella vecchia medina e la notte in un riad tradizionale."
+        },
+        {
+          "day": 2,
+          "title": "Fes – Azrou – Midelt – Erfoud – Merzouga",
+          "description": "Attraversamento del Medio Atlante tra le foreste di cedri di Azrou, poi la Valle dello Ziz attraverso Midelt ed Erfoud fino a Merzouga. È il tragitto più lungo del viaggio, con soste rilassate. La sera, in cammello tra le dune di Erg Chebbi per la cena e la notte in un campo berbero."
+        },
+        {
+          "day": 3,
+          "title": "Merzouga – Rissani – Gola di Todra – Valle del Dadès",
+          "description": "Alba sulle dune e rientro in cammello a Merzouga, poi il mercato di Rissani e una passeggiata nella Gola di Todra prima di proseguire per la Valle del Dadès, dove si pernotta."
+        },
+        {
+          "day": 4,
+          "title": "Valle del Dadès – Ouarzazate – Ait Ben Haddou – Marrakech",
+          "description": "Lungo la Strada delle Mille Kasbah fino a Ouarzazate e ai suoi studi cinematografici, visita della kasbah di Ait Ben Haddou, patrimonio UNESCO, poi il passo del Tizi n'Tichka fino a Marrakech, dove termina il tour."
+        }
+      ],
+      "included": standardIncludedIt(),
+      "excluded": genericExcludedIt,
+      "meetingPoint": "Casablanca"
+    },
+    {
+      "slug": "5-days-imperial-cities-tour-from-casablanca",
+      "title": "Tour delle Città Imperiali di 5 Giorni da Casablanca",
+      "departureCity": "Casablanca",
+      "days": 5,
+      "nights": 4,
+      "summary": "Un itinerario senza deserto per chi vuole le città del Marocco: la Moschea Hassan II, Rabat, Meknes, le rovine romane di Volubilis, una giornata intera a Fes e le strade blu di Chefchaouen, con rientro a Casablanca.",
+      "highlights": [
+        "La Moschea Hassan II a Casablanca",
+        "La Kasbah degli Udayas a Rabat",
+        "Meknes e le rovine romane di Volubilis",
+        "Fes el Bali, la più grande area urbana pedonale del Marocco",
+        "Le concerie e l'Università Al-Qarawiyyin",
+        "La città vecchia blu di Chefchaouen",
+        "Un percorso rilassato senza lunghi trasferimenti nel deserto"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Casablanca – Rabat",
+          "description": "Si parte dalla Moschea Hassan II a Casablanca, poi si guida fino a Rabat (circa 90 km, circa un'ora) per la Kasbah degli Udayas e i luoghi reali della città. Pernottamento a Rabat."
+        },
+        {
+          "day": 2,
+          "title": "Rabat – Meknes – Volubilis – Fes",
+          "description": "Verso l'interno fino a Meknes per una passeggiata nella città imperiale, visita delle vicine rovine romane di Volubilis, poi Fes per la notte in un riad."
+        },
+        {
+          "day": 3,
+          "title": "La Medina di Fes",
+          "description": "Una giornata intera a Fes el Bali con una guida locale: i suq, le concerie, l'Università Al-Qarawiyyin e il Mausoleo di Idriss, con tempo libero per esplorare da soli."
+        },
+        {
+          "day": 4,
+          "title": "Fes – Chefchaouen",
+          "description": "Verso nord attraverso le pendici del Rif fino a Chefchaouen, con pomeriggio e serata nella sua città vecchia dipinta di blu."
+        },
+        {
+          "day": 5,
+          "title": "Chefchaouen – Rabat – Casablanca",
+          "description": "Rientro a sud passando per Rabat fino a Casablanca, dove termina il tour."
+        }
+      ],
+      "included": [
+        "Trasporto privato (minivan o auto) con autista-guida che parla inglese",
+        "Alloggio come specificato nell'itinerario (hotel e riad)",
+        "Passeggiate guidate nelle medine come indicato nell'itinerario"
+      ],
+      "excluded": genericExcludedIt,
+      "meetingPoint": "Casablanca"
+    },
+    {
+      "slug": "4-days-round-trip-desert-tour-from-marrakech",
+      "title": "Tour del Deserto di 4 Giorni con Partenza e Ritorno a Marrakech",
+      "departureCity": "Marrakech",
+      "days": 4,
+      "nights": 3,
+      "summary": "Un viaggio di andata e ritorno da Marrakech con tempo per respirare: Ait Ben Haddou, la Valle del Dadès e la Gola di Todra, trekking in cammello e campo a Merzouga, una giornata intera tra le dune e il ritorno per la Valle del Draa.",
+      "highlights": [
+        "L'attraversamento dell'Alto Atlante dal passo del Tizi n'Tichka",
+        "La kasbah di Ait Ben Haddou, patrimonio UNESCO",
+        "Le pareti della Gola di Todra",
+        "Trekking in cammello e notte in un campo nel deserto di Merzouga",
+        "Una giornata intera a Merzouga con i musicisti Gnawa di Khamlia",
+        "L'oasi di palme della Valle del Draa al ritorno"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Marrakech – Ait Ben Haddou – Valle del Dadès",
+          "description": "Partenza presto da Marrakech e salita sull'Alto Atlante con sosta ad Ait Ben Haddou, poi la Strada delle Mille Kasbah fino alla Valle del Dadès per la notte."
+        },
+        {
+          "day": 2,
+          "title": "Valle del Dadès – Gola di Todra – Merzouga",
+          "description": "Passeggiata nella Gola di Todra, proseguimento tra i palmeti verso Erfoud e arrivo a Merzouga per il trekking in cammello al tramonto tra le dune di Erg Chebbi e la notte in un campo nel deserto."
+        },
+        {
+          "day": 3,
+          "title": "Il Deserto di Merzouga",
+          "description": "Una giornata più lenta nel Sahara: alba dalle dune, visita al villaggio di Khamlia per la musica Gnawa e pranzo con una famiglia berbera, tempo libero tra le dune e seconda notte a Merzouga."
+        },
+        {
+          "day": 4,
+          "title": "Merzouga – Valle del Draa – Ouarzazate – Marrakech",
+          "description": "Rientro per Rissani, Alnif e la Valle del Draa costellata di palme, sosta a Ouarzazate e arrivo a Marrakech in serata."
+        }
+      ],
+      "included": standardIncludedIt(),
+      "excluded": genericExcludedIt,
+      "meetingPoint": "Marrakech"
+    },
+    {
+      "slug": "5-days-kasbahs-and-sahara-tour-from-marrakech",
+      "title": "Tour delle Kasbah e del Sahara di 5 Giorni da Marrakech",
+      "departureCity": "Marrakech",
+      "days": 5,
+      "nights": 4,
+      "summary": "Un anello di cinque giorni da Marrakech attraverso Ait Ben Haddou, Skoura e la Valle del Dadès fino a un campo a Merzouga, poi il ritorno per la Valle del Draa, gli studi cinematografici di Ouarzazate e la kasbah di Telouet.",
+      "highlights": [
+        "Ait Ben Haddou e il palmeto di Skoura",
+        "La Gola di Todra e la Valle del Dadès",
+        "I laboratori di fossili di Erfoud",
+        "Trekking in cammello e notte in un campo nel deserto di Merzouga",
+        "Il villaggio di Khamlia e un pranzo con una famiglia berbera",
+        "Gli studi cinematografici di Ouarzazate",
+        "La kasbah di Telouet e il passo del Tizi n'Tichka"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Marrakech – Ait Ben Haddou – Skoura – Valle del Dadès",
+          "description": "Attraversamento dell'Alto Atlante, visita di Ait Ben Haddou, passaggio per il palmeto di Skoura e proseguimento lungo la Strada delle Mille Kasbah fino alla Valle del Dadès."
+        },
+        {
+          "day": 2,
+          "title": "Valle del Dadès – Gola di Todra – Erfoud – Merzouga",
+          "description": "Passeggiata nella Gola di Todra, visita di un laboratorio di fossili a Erfoud e arrivo a Merzouga per il trekking in cammello al tramonto e la notte in un campo nel deserto."
+        },
+        {
+          "day": 3,
+          "title": "Il Deserto di Merzouga",
+          "description": "Visita al villaggio di Khamlia per la musica Gnawa e pranzo con una famiglia berbera, con tempo libero tra le dune e seconda notte a Merzouga."
+        },
+        {
+          "day": 4,
+          "title": "Merzouga – Rissani – Valle del Draa – Ouarzazate",
+          "description": "Attraverso Rissani e la Valle del Draa fino a Ouarzazate, con tempo agli studi cinematografici prima del pernottamento."
+        },
+        {
+          "day": 5,
+          "title": "Ouarzazate – Telouet – Marrakech",
+          "description": "Percorso panoramico fino alla kasbah di Telouet, poi il passo del Tizi n'Tichka fino a Marrakech, dove termina il tour."
+        }
+      ],
+      "included": standardIncludedIt(),
+      "excluded": genericExcludedIt,
+      "meetingPoint": "Marrakech"
+    },
 ];
 
 export function getTourBySlugIt(slug: string): Tour | undefined {

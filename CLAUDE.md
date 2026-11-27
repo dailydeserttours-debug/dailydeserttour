@@ -46,6 +46,10 @@ Routes of note:
 - `ContactForm.tsx`/`InquiryForm.tsx` (and the Italian `ContactFormIt.tsx`/`InquiryFormIt.tsx`) submit directly from the browser to FormSubmit's AJAX endpoint (`https://formsubmit.co/ajax/<email>`, email from `contactInfo.email`) — there's no backend API route for these. This was deliberate: FormSubmit's AJAX endpoint rejects requests proxied through Vercel's serverless functions (works fine from a real browser, fails server-to-server from Vercel's IPs), so delivery must happen client-side. FormSubmit also requires a one-time manual "Activate Form" click (link emailed to the destination address) before the first real submission will deliver.
 - Structured data: `src/lib/schema.ts` builds JSON-LD objects (`organizationSchema`, `breadcrumbSchema`, `faqSchema`; page files also inline one-off schemas like `TouristDestination`/`TouristTrip`), rendered via the `src/components/JsonLd.tsx` `<script>` wrapper. Only feed it trusted, statically-typed site data — never user input — since it injects via `dangerouslySetInnerHTML`.
 
+Redirects and audit docs:
+- `next.config.ts` `redirects()` holds permanent redirects for legacy WordPress-era URLs (old blog slugs, `/trip-types/*`, `/activities/*`, `/destination/*`, `/terms-and-conditions`, etc.) so Search Console 404s resolve. When removing or renaming a route or slug, add a redirect here rather than leaving a 404.
+- `audit/` holds the numbered SEO/CWV/accessibility audit reports and `14-implementation-log.md` (changes made, owner approvals, deploy/rollback notes). Check it before re-litigating a past SEO or content decision, and log significant changes there.
+
 Styling: Tailwind CSS v4 (CSS-first config, no `tailwind.config.js`). The custom palette (`sand-*`, `terracotta-*`, `night-*`) and font variables (`--font-body`, `--font-display`, mapped from the Geist-replacement fonts loaded in `src/app/layout.tsx` via `next/font/google`) are defined in `src/app/globals.css` using `@theme inline`. Use these existing tokens rather than introducing new ad hoc colors.
 
 Path alias: `@/*` maps to `src/*` (see `tsconfig.json`).

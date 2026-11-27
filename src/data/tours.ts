@@ -1350,6 +1350,187 @@ export const tours: Tour[] = [
     included: standardIncluded(),
     excluded: genericExcluded,
   },
+    {
+      "slug": "4-days-sahara-desert-tour-from-casablanca-to-marrakech",
+      "title": "4-Day Sahara Desert Tour from Casablanca to Marrakech",
+      "departureCity": "Casablanca",
+      "days": 4,
+      "nights": 3,
+      "summary": "The shortest way from Casablanca to a night in the Sahara: Rabat, Fes and the Atlas Mountains, a camel trek and camp at Merzouga, then Todra Gorge, Ouarzazate and Ait Ben Haddou on the way to Marrakech.",
+      "highlights": [
+        "Rabat's royal heritage and coastal charm",
+        "Fes medina, tanneries and Al-Qarawiyyin University",
+        "Cedar forests and Barbary macaques near Azrou",
+        "Camel trek and overnight in a Merzouga desert camp",
+        "Todra Gorge's canyon walls",
+        "Ouarzazate's film studios and the Ait Ben Haddou kasbah",
+        "The Tizi n'Tichka pass to Marrakech"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Casablanca – Rabat – Fes",
+          "description": "Leave Casablanca for Rabat (about 90 km, roughly an hour) to see its royal and coastal landmarks, then continue to Fes for an evening in the old medina and a night in a traditional riad."
+        },
+        {
+          "day": 2,
+          "title": "Fes – Azrou – Midelt – Erfoud – Merzouga",
+          "description": "Cross the Middle Atlas through the cedar forests of Azrou, then follow the Ziz Valley through Midelt and Erfoud to Merzouga. It is the longest drive of the trip, so the day has relaxed stops. In the evening, ride camels into the Erg Chebbi dunes for dinner and a night in a Berber desert camp."
+        },
+        {
+          "day": 3,
+          "title": "Merzouga – Rissani – Todra Gorge – Dades Valley",
+          "description": "Watch the sunrise over the dunes and ride back to Merzouga, then pass through Rissani's market and walk into Todra Gorge before continuing to the Dades Valley for the night."
+        },
+        {
+          "day": 4,
+          "title": "Dades Valley – Ouarzazate – Ait Ben Haddou – Marrakech",
+          "description": "Follow the Road of a Thousand Kasbahs to Ouarzazate and its film studios, visit the UNESCO-listed kasbah of Ait Ben Haddou, then cross the Tizi n'Tichka pass to Marrakech, where the tour ends."
+        }
+      ],
+      "included": standardIncluded(),
+      "excluded": genericExcluded,
+      "meetingPoint": "Casablanca"
+    },
+    {
+      "slug": "5-days-imperial-cities-tour-from-casablanca",
+      "title": "5-Day Imperial Cities Tour from Casablanca",
+      "departureCity": "Casablanca",
+      "days": 5,
+      "nights": 4,
+      "summary": "A no-desert route for travelers who want Morocco's cities: the Hassan II Mosque, Rabat, Meknes, the Roman ruins of Volubilis, a full day in Fes and the blue streets of Chefchaouen, finishing back in Casablanca.",
+      "highlights": [
+        "The Hassan II Mosque in Casablanca",
+        "Rabat's Kasbah of the Udayas",
+        "Meknes and the Roman ruins of Volubilis",
+        "Fes el Bali, Morocco's largest car-free urban area",
+        "Tanneries and Al-Qarawiyyin University",
+        "Chefchaouen's blue-washed old town",
+        "A relaxed loop with no long desert drives"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Casablanca – Rabat",
+          "description": "Start at the Hassan II Mosque in Casablanca, then drive to Rabat (about 90 km, roughly an hour) for the Kasbah of the Udayas and the city's royal landmarks. Overnight in Rabat."
+        },
+        {
+          "day": 2,
+          "title": "Rabat – Meknes – Volubilis – Fes",
+          "description": "Drive inland to Meknes for a walk through its imperial old town, visit the Roman ruins of Volubilis nearby, then continue to Fes for the night in a riad."
+        },
+        {
+          "day": 3,
+          "title": "Fes Medina",
+          "description": "A full day in Fes el Bali with a local guide: the souks, the tanneries, Al-Qarawiyyin University and the Mausoleum of Idriss, with time to wander on your own."
+        },
+        {
+          "day": 4,
+          "title": "Fes – Chefchaouen",
+          "description": "Travel north through the Rif foothills to Chefchaouen and spend the afternoon and evening in its blue-washed old town."
+        },
+        {
+          "day": 5,
+          "title": "Chefchaouen – Rabat – Casablanca",
+          "description": "Return south via Rabat to Casablanca, where the tour ends."
+        }
+      ],
+      "included": [
+        "Private transport (minivan or car) with an English-speaking driver-guide",
+        "Accommodation as specified in the itinerary (hotels and riads)",
+        "Guided medina walks as mentioned in the itinerary"
+      ],
+      "excluded": genericExcluded,
+      "meetingPoint": "Casablanca"
+    },
+    {
+      "slug": "4-days-round-trip-desert-tour-from-marrakech",
+      "title": "4-Day Round-Trip Desert Tour from Marrakech",
+      "departureCity": "Marrakech",
+      "days": 4,
+      "nights": 3,
+      "summary": "A round trip from Marrakech with room to breathe: Ait Ben Haddou, the Dades Valley and Todra Gorge, a camel trek and camp at Merzouga, plus a full day in the dunes before returning through the Draa Valley.",
+      "highlights": [
+        "Crossing the High Atlas via the Tizi n'Tichka pass",
+        "The UNESCO-listed Ait Ben Haddou kasbah",
+        "Todra Gorge's canyon walls",
+        "Camel trek and overnight in a Merzouga desert camp",
+        "A full day in Merzouga with Khamlia's Gnawa musicians",
+        "The Draa Valley palm oasis on the way back"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Marrakech – Ait Ben Haddou – Dades Valley",
+          "description": "Leave Marrakech early and climb the High Atlas, stopping at Ait Ben Haddou, then follow the Road of a Thousand Kasbahs to the Dades Valley for the night."
+        },
+        {
+          "day": 2,
+          "title": "Dades Valley – Todra Gorge – Merzouga",
+          "description": "Walk into Todra Gorge, continue through the palm groves toward Erfoud and arrive in Merzouga for a sunset camel trek into the Erg Chebbi dunes and a night in a desert camp."
+        },
+        {
+          "day": 3,
+          "title": "Merzouga Desert",
+          "description": "A slower day in the Sahara: sunrise from the dunes, a visit to Khamlia village for Gnawa music and lunch with a Berber family, and free time in the dunes before a second night in Merzouga."
+        },
+        {
+          "day": 4,
+          "title": "Merzouga – Draa Valley – Ouarzazate – Marrakech",
+          "description": "Drive back through Rissani, Alnif and the palm-lined Draa Valley, stop in Ouarzazate, and arrive in Marrakech in the evening."
+        }
+      ],
+      "included": standardIncluded(),
+      "excluded": genericExcluded,
+      "meetingPoint": "Marrakech"
+    },
+    {
+      "slug": "5-days-kasbahs-and-sahara-tour-from-marrakech",
+      "title": "5-Day Kasbahs & Sahara Desert Tour from Marrakech",
+      "departureCity": "Marrakech",
+      "days": 5,
+      "nights": 4,
+      "summary": "A five-day loop from Marrakech through Ait Ben Haddou, Skoura and the Dades Valley to a camp in Merzouga, then back via the Draa Valley, Ouarzazate's film studios and the Telouet kasbah.",
+      "highlights": [
+        "Ait Ben Haddou and the Skoura palm grove",
+        "Todra Gorge and the Dades Valley",
+        "Fossil workshops in Erfoud",
+        "Camel trek and overnight in a Merzouga desert camp",
+        "Khamlia village and a Berber family lunch",
+        "Film studios in Ouarzazate",
+        "The Telouet kasbah and the Tizi n'Tichka pass"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Marrakech – Ait Ben Haddou – Skoura – Dades Valley",
+          "description": "Cross the High Atlas, visit Ait Ben Haddou, pass through the Skoura palm grove and continue along the Road of a Thousand Kasbahs to the Dades Valley."
+        },
+        {
+          "day": 2,
+          "title": "Dades Valley – Todra Gorge – Erfoud – Merzouga",
+          "description": "Walk Todra Gorge, visit a fossil workshop in Erfoud and arrive in Merzouga for a sunset camel trek and a night in a desert camp."
+        },
+        {
+          "day": 3,
+          "title": "Merzouga Desert",
+          "description": "Visit Khamlia village for Gnawa music and share lunch with a Berber family, with free time in the dunes and a second night in Merzouga."
+        },
+        {
+          "day": 4,
+          "title": "Merzouga – Rissani – Draa Valley – Ouarzazate",
+          "description": "Drive through Rissani and the Draa Valley to Ouarzazate, with time at the film studios before an overnight stay."
+        },
+        {
+          "day": 5,
+          "title": "Ouarzazate – Telouet – Marrakech",
+          "description": "Take the scenic route to the Telouet kasbah, then cross the Tizi n'Tichka pass to Marrakech, where the tour ends."
+        }
+      ],
+      "included": standardIncluded(),
+      "excluded": genericExcluded,
+      "meetingPoint": "Marrakech"
+    },
 ];
 
 export function getTourBySlug(slug: string): Tour | undefined {

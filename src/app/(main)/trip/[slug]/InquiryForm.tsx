@@ -28,6 +28,7 @@ export function InquiryForm({ tripName }: { tripName: string }) {
           _subject: `New trip inquiry: ${data.trip || "General"} — ${data.subject || ""}`,
           Trip: data.trip || "Not specified",
           Name: data.name,
+          _replyto: data.email,
           Email: data.email,
           Country: data.country || "Not specified",
           Phone: data.phone || "Not specified",

@@ -115,6 +115,7 @@ export function ContactForm() {
           _subject: `New website inquiry from ${values.firstName} ${values.lastName}`,
           "First name": values.firstName,
           "Last name": values.lastName,
+          _replyto: values.email,
           Email: values.email,
           "Tour interest": values.tourInterest,
           "Group size": values.groupSize,
@@ -274,7 +275,7 @@ export function ContactForm() {
           value={values.travelDates}
           onChange={handleChange}
           className={`${baseInputClass} ${validInputClass}`}
-          placeholder="e.g. March 15–22, 2026"
+          placeholder="e.g. March 15–22, 2027"
         />
       </div>
 
