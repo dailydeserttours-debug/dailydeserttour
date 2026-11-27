@@ -101,6 +101,7 @@ export function ContactFormIt() {
     const fieldErrors = validateAll(values);
     if (Object.keys(fieldErrors).length > 0) {
       setErrors(fieldErrors);
+      document.getElementById(Object.keys(fieldErrors)[0])?.focus();
       return;
     }
 
@@ -142,7 +143,7 @@ export function ContactFormIt() {
         <CheckCircle2 className="h-10 w-10 text-terracotta-600" />
         <p className="font-display text-lg font-semibold text-night-800">Messaggio inviato</p>
         <p className="text-sm text-night-600">
-          Grazie per averci contattato. Ti risponderemo via email — se non ricevi risposta, scrivici su WhatsApp.
+          Grazie per averci contattato. Ti risponderemo via email — se non ricevi risposta, scrivici su <a href={contactInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="font-medium underline">WhatsApp</a>.
         </p>
         <button
           type="button"
@@ -156,7 +157,7 @@ export function ContactFormIt() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-5 rounded-2xl border border-sand-200 bg-white p-6 sm:p-8">
+    <form action={FORMSUBMIT_ENDPOINT.replace("/ajax/", "/")} method="post" onSubmit={handleSubmit} noValidate className="space-y-5 rounded-2xl border border-sand-200 bg-white p-6 sm:p-8">
       <h2 className="font-display text-2xl font-semibold text-night-800">Invia una Richiesta</h2>
 
       {/* Honeypot — hidden from real visitors, left blank; bots that autofill every field trip it. */}

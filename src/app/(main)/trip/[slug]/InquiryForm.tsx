@@ -59,7 +59,7 @@ export function InquiryForm({ tripName }: { tripName: string }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-3 rounded-2xl border border-sand-200 bg-white p-5">
+    <form action={FORMSUBMIT_ENDPOINT.replace("/ajax/", "/")} method="post" onSubmit={handleSubmit} className="space-y-3 rounded-2xl border border-sand-200 bg-white p-5">
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
       <input type="hidden" name="trip" value={tripName} />
       <div>
@@ -83,7 +83,7 @@ export function InquiryForm({ tripName }: { tripName: string }) {
         </div>
         <div>
           <label htmlFor="inq-phone" className={labelClass}>Contact Number</label>
-          <input id="inq-phone" name="phone" required className={inputClass} />
+          <input id="inq-phone" name="phone" type="tel" autoComplete="tel" required className={inputClass} />
         </div>
       </div>
       <div className="grid grid-cols-2 gap-3">
@@ -105,7 +105,7 @@ export function InquiryForm({ tripName }: { tripName: string }) {
         <textarea id="inq-message" name="message" required rows={4} className={inputClass} placeholder="Preferred dates, group size, any special requests..." />
       </div>
 
-      {status === "error" && <p className="text-sm text-red-600">Something went wrong. Please try again.</p>}
+      <div aria-live="assertive">{status === "error" && (<p role="alert" className="text-sm text-red-600">Something went wrong. Please try again, email us at <a href={`mailto:${contactInfo.email}`} className="font-medium underline">{contactInfo.email}</a> or message us on <a href={contactInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="font-medium underline">WhatsApp</a>.</p>)}</div>
 
       <button
         type="submit"
