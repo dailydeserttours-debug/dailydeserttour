@@ -107,10 +107,9 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: [
-          // Report-only first: violations show in the browser console without blocking anything.
-          // Promote to "Content-Security-Policy" once real pages (home, tour, contact form) show no violations.
+          // Enforced. Allowed third parties: FormSubmit (contact/inquiry forms), Vercel vitals, Google Maps embed on /contact.
           {
-            key: "Content-Security-Policy-Report-Only",
+            key: "Content-Security-Policy",
             value: [
               "default-src 'self'",
               "script-src 'self' 'unsafe-inline'",
@@ -118,6 +117,7 @@ const nextConfig: NextConfig = {
               "img-src 'self' data: blob:",
               "font-src 'self'",
               "connect-src 'self' https://formsubmit.co https://vitals.vercel-insights.com",
+              "frame-src https://www.google.com https://maps.google.com",
               "form-action 'self' https://formsubmit.co",
               "frame-ancestors 'none'",
               "base-uri 'self'",
