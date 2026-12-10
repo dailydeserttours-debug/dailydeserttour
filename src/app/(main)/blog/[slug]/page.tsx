@@ -86,7 +86,8 @@ export default async function BlogPostPage({
     url: `${siteConfig.url}/blog/${post.slug}`,
     author: { "@id": `${siteConfig.url}/#organization` },
     publisher: { "@id": `${siteConfig.url}/#organization` },
-    mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
+    inLanguage: "en",
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${siteConfig.url}/blog/${post.slug}` },
   };
 
   return (

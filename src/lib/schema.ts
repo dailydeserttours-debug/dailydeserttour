@@ -7,10 +7,10 @@ export function organizationSchema() {
     "@id": `${siteConfig.url}/#organization`,
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/images/logo.png`,
+    logo: { "@type": "ImageObject", url: `${siteConfig.url}/images/logo.png` },
     image: `${siteConfig.url}/images/hero/hero-1.jpg`,
     description: siteConfig.description,
-    telephone: contactInfo.phone,
+    telephone: contactInfo.phoneHref.replace("tel:", ""), // E.164, no spaces/dashes
     email: contactInfo.email,
     address: {
       "@type": "PostalAddress",
@@ -27,7 +27,8 @@ export function organizationSchema() {
       closes: spec.closes,
     })),
     // Entity profiles only — the Google short link is a redirect, not a profile URL.
-    sameAs: socialLinks.filter((link) => link.name !== "Google").map((link) => link.href),
+    // Tracking query strings (e.g. Facebook's ?mibextid=) are stripped from the profile URLs.
+    sameAs: socialLinks.filter((link) => link.name !== "Google").map((link) => link.href.split("?")[0]),
   };
 }
 

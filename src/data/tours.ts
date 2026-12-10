@@ -1608,7 +1608,7 @@ export function getTourFaqs(tour: Tour): TourFaq[] {
     },
     {
       question: "What's included in this tour?",
-      answer: `${tour.included.slice(0, 3).join(", ")}, plus everything else listed in the full inclusions below.`,
+      answer: `${tour.included.slice(0, 3).join("; ")}, plus everything else listed in the full inclusions below.`,
     },
     {
       question: "Where does the tour start and end?",

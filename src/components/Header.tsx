@@ -47,7 +47,7 @@ export function Header({ lang = "en" }: { lang?: Locale }) {
             width={1600}
             height={206}
             sizes="(min-width: 640px) 280px, 250px"
-            preload
+            loading="eager"
             className="h-8 w-auto sm:h-9"
           />
         </Link>

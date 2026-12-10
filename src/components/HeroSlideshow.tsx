@@ -87,7 +87,8 @@ export function HeroSlideshow({ chapters, title }: { chapters: Chapter[]; title:
             alt={chapter.alt}
             fill
             preload={i === 0}
-            quality={90}
+            fetchPriority={i === 0 ? "high" : undefined}
+            quality={80}
             sizes="100vw"
             className={`object-cover ${
               !reducedMotion && i === index ? "animate-[kenburns_9s_ease-out_forwards]" : ""

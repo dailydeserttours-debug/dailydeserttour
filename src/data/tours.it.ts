@@ -1586,7 +1586,7 @@ export function getTourFaqsIt(tour: Tour): TourFaq[] {
     },
     {
       question: "Cosa è incluso in questo tour?",
-      answer: `${tour.included.slice(0, 3).join(", ")}, oltre a tutto il resto elencato nelle inclusioni complete qui sotto.`,
+      answer: `${tour.included.slice(0, 3).join("; ")}, oltre a tutto il resto elencato nelle inclusioni complete qui sotto.`,
     },
     {
       question: "Dove inizia e finisce il tour?",

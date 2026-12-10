@@ -89,6 +89,7 @@ export default async function TourDetailPage({
   const tripSchema = {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
+    "@id": `${siteConfig.url}/trip/${tour.slug}#trip`,
     inLanguage: "en",
     name: tour.title,
     description: tour.summary,

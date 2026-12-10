@@ -107,6 +107,23 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: [
+          // Report-only first: violations show in the browser console without blocking anything.
+          // Promote to "Content-Security-Policy" once real pages (home, tour, contact form) show no violations.
+          {
+            key: "Content-Security-Policy-Report-Only",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline'",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: blob:",
+              "font-src 'self'",
+              "connect-src 'self' https://formsubmit.co https://vitals.vercel-insights.com",
+              "form-action 'self' https://formsubmit.co",
+              "frame-ancestors 'none'",
+              "base-uri 'self'",
+              "object-src 'none'",
+            ].join("; "),
+          },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "DENY" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
