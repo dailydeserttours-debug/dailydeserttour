@@ -4,7 +4,7 @@ import { MessageCircle, Mail, ArrowRight, Star, MapPin } from "lucide-react";
 import { FacebookIcon, TwitterIcon, InstagramIcon, PinterestIcon } from "@/components/SocialIcons";
 import { contactInfo, socialLinks, footerLinks, siteConfig } from "@/data/site";
 import { destinations, getFeaturedTours } from "@/data/tours";
-import { uiText, localizeHref, type Locale } from "@/data/i18n";
+import { uiText, localizeHref, type Locale, cityLabel } from "@/data/i18n";
 
 const socialIcons: Record<string, ComponentType<{ className?: string }>> = {
   Facebook: FacebookIcon,
@@ -33,7 +33,7 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
               <span key={destination.slug}>
                 {i > 0 && (i === Math.min(3, topDestinations.length - 1) ? t.footer.and : ", ")}
                 <Link href={loc(`/destinations/${destination.slug}`)} className="inline-block py-1 font-semibold text-white hover:text-terracotta-300">
-                  {destination.city}
+                  {cityLabel(destination.city, lang)}
                 </Link>
               </span>
             ))}
@@ -88,7 +88,7 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
             {topDestinations.map((destination) => (
               <li key={destination.slug}>
                 <Link href={loc(`/destinations/${destination.slug}`)} className="inline-block py-1 hover:text-white">
-                  {destination.city}
+                  {cityLabel(destination.city, lang)}
                 </Link>
               </li>
             ))}

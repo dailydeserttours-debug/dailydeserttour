@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cityLabel } from "@/data/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 }
 
 function metaDescription(tour: { summary: string; departureCity: string; days: number; nights: number }) {
-  const prefix = `Tour privato di ${tour.days} giorni da ${tour.departureCity}: `;
+  const prefix = `Tour privato di ${tour.days} giorni da ${cityLabel(tour.departureCity, "it")}: `;
   const budget = 155 - prefix.length;
   const body = tour.summary.length > budget ? `${tour.summary.slice(0, budget - 1).trimEnd()}…` : tour.summary;
   return `${prefix}${body}`;
@@ -133,7 +134,7 @@ export default async function ItTourDetailPage({
             </span>
             <span className="flex items-center gap-1.5">
               <MapPin className="h-4 w-4" />
-              Parte da {tour.departureCity}
+              Parte da {cityLabel(tour.departureCity, "it")}
             </span>
           </div>
           <h1 className="mt-4 max-w-3xl font-display text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
@@ -249,13 +250,13 @@ export default async function ItTourDetailPage({
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <h2 className="font-display text-2xl font-semibold text-night-800">
-                Altri tour da {tour.departureCity}
+                Altri tour da {cityLabel(tour.departureCity, "it")}
               </h2>
               <Link
                 href={`/it/destinations/${tour.departureCity.toLowerCase().replace(/\s+/g, "-")}`}
                 className="inline-block py-1.5 text-sm font-semibold text-terracotta-600 hover:text-terracotta-700"
               >
-                Tutti i tour e le info su {tour.departureCity}
+                Tutti i tour e le info su {cityLabel(tour.departureCity, "it")}
               </Link>
             </div>
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

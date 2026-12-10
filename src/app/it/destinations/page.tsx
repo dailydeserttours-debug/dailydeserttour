@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cityLabel } from "@/data/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import { destinationsIt } from "@/data/tours.it";
@@ -47,7 +48,7 @@ export default function ItDestinationsIndexPage() {
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <h2 className="font-display text-lg font-semibold text-night-800 group-hover:text-terracotta-700">
-                  {destination.city}
+                  {cityLabel(destination.city, "it")}
                 </h2>
                 <p className="mt-1 text-xs font-medium text-terracotta-600">{destination.tagline}</p>
                 <p className="mt-2 text-sm text-night-500">

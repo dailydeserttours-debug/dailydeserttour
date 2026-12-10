@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Want to See the Sahara After Marrakech?",
         body: [
-          "If the medina is only the first chapter, our private desert tours leave straight from Marrakech: the [3-day Marrakech to Merzouga tour](/trip/3-days-desert-tour-from-marrakech-to-merzouga) crosses the High Atlas and ends with a night in a Sahara camp, the [4-day desert tour from Marrakech to Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) adds a free day in Merzouga, and the [8-day tour from Marrakech](/trip/8-days-tour-from-marrakech) takes in the imperial cities as well. Tell us your dates and we'll build them around your days in the city: [send an enquiry](/contact) or message us on WhatsApp.",
+          "If the medina is only the first chapter, our private desert tours leave straight from Marrakech: the [3-day Marrakech to Merzouga tour](/trip/3-days-desert-tour-from-marrakech-to-merzouga) crosses the High Atlas and ends with a night in a Sahara camp, the [4-day desert tour from Marrakech to Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) adds a free day in Merzouga, and the [8-day tour from Marrakech](/trip/8-days-tour-from-marrakech) takes in the imperial cities as well. Tell us your dates and we'll build them around your days in the city: [send an enquiry](/contact) or message us on WhatsApp. For a more cultural side of the trip, see [unique cultural experiences in Morocco](/blog/unique-cultural-experiences-in-morocco).",
         ],
       },
     ],
@@ -398,7 +398,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Should You Know About Ramadan as a Visitor?",
         body: [
-          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of. Read more [about Daily Desert Tours](/about).",
+          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of. Read more [about Daily Desert Tours](/about). For more on local encounters, read [unique cultural experiences in Morocco](/blog/unique-cultural-experiences-in-morocco).",
         ],
       },
     ],
@@ -818,7 +818,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Do You Fit Volubilis Into a Morocco Itinerary?",
         body: [
-          "It sits close to Meknes, which makes it a natural stop rather than a special detour on itineraries running between Chefchaouen or Rabat and Fes. Mornings and shoulder-season months (spring and fall) are the most comfortable time to walk the site, since there's little shade once you're out among the ruins and summer midday heat can make an hour of walking feel much longer. It's included on several of our [northern Morocco routes](/trip), typically paired with a stop in Meknes the same day, since the two sites sit close enough together to visit back-to-back without adding a full extra day to the itinerary. Volubilis is also on the [10-day Morocco desert grand tour from Marrakech](/trip/10-days-grand-tour-from-marrakech); see all [departures from Fes](/destinations/fes).",
+          "It sits close to Meknes, which makes it a natural stop rather than a special detour on itineraries running between Chefchaouen or Rabat and Fes. Mornings and shoulder-season months (spring and fall) are the most comfortable time to walk the site, since there's little shade once you're out among the ruins and summer midday heat can make an hour of walking feel much longer. It's included on several of our [northern Morocco routes](/trip), typically paired with a stop in Meknes the same day, since the two sites sit close enough together to visit back-to-back without adding a full extra day to the itinerary. Volubilis is also on the [10-day Morocco desert grand tour from Marrakech](/trip/10-days-grand-tour-from-marrakech); see all [departures from Fes](/destinations/fes). For more local encounters, read [unique cultural experiences in Morocco](/blog/unique-cultural-experiences-in-morocco).",
         ],
       },
     ],

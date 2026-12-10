@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cityLabel } from "@/data/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Compass, ShieldCheck, Sparkles, Leaf, CalendarClock, SlidersHorizontal, Star } from "lucide-react";
@@ -94,7 +95,7 @@ export default function ItHomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-night-900/90 via-night-900/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4">
-                  <p className="font-display text-lg font-semibold text-white">{destination.city}</p>
+                  <p className="font-display text-lg font-semibold text-white">{cityLabel(destination.city, "it")}</p>
                   <p className="text-xs text-sand-200/90">
                     {destination.tourCount} {destination.tourCount === 1 ? "itinerario" : "itinerari"}
                   </p>

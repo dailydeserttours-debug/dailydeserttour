@@ -121,3 +121,10 @@ export function localizeHref(href: string, lang: Locale): string {
   if (href === "/") return "/it";
   return `/it${href}`;
 }
+
+// Display names for departure cities in Italian. `departureCity` values themselves must stay identical
+// to the English source (they drive routing/filtering) — only use this when rendering text.
+const cityNamesIt: Record<string, string> = { Tangier: "Tangeri" };
+export function cityLabel(city: string, lang: Locale): string {
+  return lang === "it" ? (cityNamesIt[city] ?? city) : city;
+}

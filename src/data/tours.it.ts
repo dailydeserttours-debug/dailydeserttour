@@ -1,4 +1,6 @@
 import type { Tour, TourFaq, Destination, DestinationFaq } from "./tours";
+// Italian display name for a departure city (the departureCity value itself must stay identical to English). Mirrors cityLabel() in i18n.ts, which can't be imported here because scripts/validate-tours.mts loads this file directly.
+const cityLabel = (city: string, _lang: "it") => (city === "Tangier" ? "Tangeri" : city);
 
 // Italian translation of src/data/tours.ts — slugs and departureCity values are kept
 // byte-identical to the English source since they drive /it/trip/:slug and
@@ -631,7 +633,7 @@ export const toursIt: Tour[] = [
     ],
     included: standardIncludedIt(),
     excluded: genericExcludedIt,
-    meetingPoint: "Tangier",
+    meetingPoint: "Tangeri",
   },
   {
     slug: "6-days-tour-from-tangier",
@@ -661,7 +663,7 @@ export const toursIt: Tour[] = [
     ],
     included: standardIncludedIt(),
     excluded: genericExcludedIt,
-    meetingPoint: "Tangier",
+    meetingPoint: "Tangeri",
   },
   {
     slug: "8-days-tour-from-tangier",
@@ -696,7 +698,7 @@ export const toursIt: Tour[] = [
       "Tutte le attività e le visite guidate indicate nell'itinerario",
     ],
     excluded: genericExcludedIt,
-    meetingPoint: "Tangier",
+    meetingPoint: "Tangeri",
   },
   {
     slug: "8-days-tour-from-fes",
@@ -1572,7 +1574,7 @@ export function getTourFaqsIt(tour: Tour): TourFaq[] {
   return [
     {
       question: `Quanto dura il tour ${tour.title}?`,
-      answer: `Questo itinerario dura ${tour.days} giorni e ${tour.nights} notti, con partenza da ${tour.departureCity}.`,
+      answer: `Questo itinerario dura ${tour.days} giorni e ${tour.nights} notti, con partenza da ${cityLabel(tour.departureCity, "it")}.`,
     },
     {
       question: "È un tour privato o di gruppo?",
@@ -1586,13 +1588,16 @@ export function getTourFaqsIt(tour: Tour): TourFaq[] {
     },
     {
       question: "Cosa è incluso in questo tour?",
-      answer: `${tour.included.slice(0, 3).join("; ")}, oltre a tutto il resto elencato nelle inclusioni complete qui sotto.`,
+      answer:
+        tour.included.length > 3
+          ? `${tour.included.slice(0, 3).join("; ")}, oltre a tutto il resto elencato nelle inclusioni complete qui sotto.`
+          : `${tour.included.join("; ")}. L'elenco completo è nelle inclusioni qui sotto; scrivici se hai bisogno di una conferma.`,
     },
     {
       question: "Dove inizia e finisce il tour?",
       answer: tour.meetingPoint
         ? `Il ritiro avviene da ${tour.meetingPoint}. Comunicateci i dettagli del volo o dell'hotel e confermeremo l'orario esatto dell'incontro.`
-        : `Questo tour inizia a ${tour.departureCity} — comunicateci i dettagli del volo o dell'hotel e confermeremo il punto e l'orario esatti del ritiro.`,
+        : `Questo tour inizia a ${cityLabel(tour.departureCity, "it")} — comunicateci i dettagli del volo o dell'hotel e confermeremo il punto e l'orario esatti del ritiro.`,
     },
   ];
 }
@@ -1650,7 +1655,7 @@ export const destinationsIt: Destination[] = departureCitiesIt
     const hero = cityTours.find((tour) => tour.featured) ?? cityTours[0];
     const content = destinationContentIt[city] ?? {
       tagline: "Un punto di partenza privato per il vostro tour in Marocco",
-      intro: `Ogni itinerario in partenza da ${city} è privato e può essere adattato alle vostre date e ai vostri interessi.`,
+      intro: `Ogni itinerario in partenza da ${cityLabel(city, "it")} è privato e può essere adattato alle vostre date e ai vostri interessi.`,
       highlights: [],
     };
     return {
@@ -1670,11 +1675,11 @@ export function getDestinationBySlugIt(slug: string): Destination | undefined {
 export function getDestinationFaqsIt(destination: Destination): DestinationFaq[] {
   return [
     {
-      question: `Quanti tour partono da ${destination.city}?`,
-      answer: `${destination.tourCount} ${destination.tourCount === 1 ? "itinerario privato parte" : "itinerari privati partono"} da ${destination.city} su questo sito, da brevi circuiti nel deserto a grand tour più lunghi.`,
+      question: `Quanti tour partono da ${cityLabel(destination.city, "it")}?`,
+      answer: `${destination.tourCount} ${destination.tourCount === 1 ? "itinerario privato parte" : "itinerari privati partono"} da ${cityLabel(destination.city, "it")} su questo sito, da brevi circuiti nel deserto a grand tour più lunghi.`,
     },
     {
-      question: `Quanto dista ${destination.city} dal Deserto del Sahara?`,
+      question: `Quanto dista ${cityLabel(destination.city, "it")} dal Deserto del Sahara?`,
       answer:
         "Il tempo di percorrenza varia in base al percorso, ma la maggior parte dei nostri itinerari da questa città raggiunge le prime dune entro uno o due giorni dalla partenza — consultate l'itinerario giorno per giorno di ciascun tour per i percorsi e i tempi di guida esatti.",
     },

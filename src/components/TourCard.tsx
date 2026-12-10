@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Clock, MapPin, ArrowUpRight } from "lucide-react";
 import type { TourSummary } from "@/data/tours";
-import { uiText, localizeHref, type Locale } from "@/data/i18n";
+import { uiText, localizeHref, type Locale, cityLabel } from "@/data/i18n";
 
 export function TourCard({ tour, lang = "en" }: { tour: TourSummary; lang?: Locale }) {
   const t = uiText[lang].tourCard;
@@ -28,7 +28,7 @@ export function TourCard({ tour, lang = "en" }: { tour: TourSummary; lang?: Loca
           </span>
           <span className="flex items-center gap-1 text-night-500">
             <MapPin className="h-3.5 w-3.5" />
-            {tour.departureCity}
+            {cityLabel(tour.departureCity, lang)}
           </span>
         </div>
         <h3 className="mt-2 font-display text-lg font-semibold leading-snug text-night-800 group-hover:text-terracotta-700">

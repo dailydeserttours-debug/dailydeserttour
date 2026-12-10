@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { TourCard } from "@/components/TourCard";
 import type { TourSummary } from "@/data/tours";
-import { uiText, type Locale } from "@/data/i18n";
+import { uiText, type Locale, cityLabel } from "@/data/i18n";
 
 const durationTests = [() => true, (d: number) => d <= 4, (d: number) => d >= 5 && d <= 7, (d: number) => d >= 8];
 
@@ -55,7 +55,7 @@ export function TripExplorer({
         >
           <option>{t.allCities}</option>
           {cities.map((c) => (
-            <option key={c}>{c}</option>
+            <option key={c} value={c}>{cityLabel(c, lang)}</option>
           ))}
         </select>
         <select

@@ -108,6 +108,11 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // Unhashed files in public/ otherwise get max-age=0 and browsers revalidate every image on every visit.
+      {
+        source: "/images/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
+      },
       {
         source: "/:path*",
         headers: [

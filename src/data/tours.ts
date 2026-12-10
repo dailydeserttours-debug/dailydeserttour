@@ -1608,7 +1608,10 @@ export function getTourFaqs(tour: Tour): TourFaq[] {
     },
     {
       question: "What's included in this tour?",
-      answer: `${tour.included.slice(0, 3).join("; ")}, plus everything else listed in the full inclusions below.`,
+      answer:
+        tour.included.length > 3
+          ? `${tour.included.slice(0, 3).join("; ")}, plus everything else listed in the full inclusions below.`
+          : `${tour.included.join("; ")}. The full list is in the inclusions below; ask us if you need anything confirmed.`,
     },
     {
       question: "Where does the tour start and end?",
