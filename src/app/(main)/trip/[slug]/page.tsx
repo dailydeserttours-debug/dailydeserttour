@@ -21,7 +21,9 @@ export function generateStaticParams() {
 function metaDescription(tour: { summary: string; departureCity: string; days: number; nights: number }) {
   const prefix = `${tour.days}-day private tour from ${tour.departureCity}: `;
   const budget = 155 - prefix.length;
-  const body = tour.summary.length > budget ? `${tour.summary.slice(0, budget - 1).trimEnd()}…` : tour.summary;
+  const clipped = tour.summary.slice(0, budget - 1);
+  // Cut at a word boundary so the snippet never ends mid-word.
+  const body = tour.summary.length > budget ? `${clipped.slice(0, Math.max(clipped.lastIndexOf(" "), 0) || clipped.length).replace(/[\s,;:.\-–—]+$/, "")}…` : tour.summary;
   return `${prefix}${body}`;
 }
 

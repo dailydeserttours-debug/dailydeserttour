@@ -1573,7 +1573,7 @@ export function getRelatedToursIt(tour: Tour, limit = 3): Tour[] {
 export function getTourFaqsIt(tour: Tour): TourFaq[] {
   return [
     {
-      question: `Quanto dura il tour ${tour.title}?`,
+      question: `Quanto dura "${tour.title}"?`,
       answer: `Questo itinerario dura ${tour.days} giorni e ${tour.nights} notti, con partenza da ${cityLabel(tour.departureCity, "it")}.`,
     },
     {
@@ -1596,7 +1596,7 @@ export function getTourFaqsIt(tour: Tour): TourFaq[] {
     {
       question: "Dove inizia e finisce il tour?",
       answer: tour.meetingPoint
-        ? `Il ritiro avviene da ${tour.meetingPoint}. Comunicateci i dettagli del volo o dell'hotel e confermeremo l'orario esatto dell'incontro.`
+        ? `Il ritiro avviene presso ${tour.meetingPoint}. Comunicateci i dettagli del volo o dell'hotel e confermeremo l'orario esatto dell'incontro.`
         : `Questo tour inizia a ${cityLabel(tour.departureCity, "it")} — comunicateci i dettagli del volo o dell'hotel e confermeremo il punto e l'orario esatti del ritiro.`,
     },
   ];
@@ -1673,15 +1673,17 @@ export function getDestinationBySlugIt(slug: string): Destination | undefined {
 }
 
 export function getDestinationFaqsIt(destination: Destination): DestinationFaq[] {
+  const lengths = toursIt.filter((t) => t.departureCity === destination.city).map((t) => t.days);
+  const range = Math.min(...lengths) === Math.max(...lengths) ? `da ${lengths[0]}` : `da ${Math.min(...lengths)} a ${Math.max(...lengths)}`;
   return [
     {
       question: `Quanti tour partono da ${cityLabel(destination.city, "it")}?`,
-      answer: `${destination.tourCount} ${destination.tourCount === 1 ? "itinerario privato parte" : "itinerari privati partono"} da ${cityLabel(destination.city, "it")} su questo sito, da brevi circuiti nel deserto a grand tour più lunghi.`,
+      answer: `${destination.tourCount} ${destination.tourCount === 1 ? "itinerario privato parte" : "itinerari privati partono"} da ${cityLabel(destination.city, "it")} su questo sito, tutti ${range} giorni.`,
     },
     {
       question: `Quanto dista ${cityLabel(destination.city, "it")} dal Deserto del Sahara?`,
       answer:
-        "Il tempo di percorrenza varia in base al percorso, ma la maggior parte dei nostri itinerari da questa città raggiunge le prime dune entro uno o due giorni dalla partenza — consultate l'itinerario giorno per giorno di ciascun tour per i percorsi e i tempi di guida esatti.",
+        "Dipende dal percorso. Ogni itinerario da questa città ha un programma giorno per giorno nella pagina del tour, con le tappe tra la partenza e le dune; inviateci una richiesta e confermeremo i tempi di guida per le vostre date.",
     },
     {
       question: "Posso iniziare in una città e finire in un'altra?",

@@ -1708,15 +1708,19 @@ export interface DestinationFaq {
 }
 
 export function getDestinationFaqs(destination: Destination): DestinationFaq[] {
+  const lengths = tours.filter((t) => t.departureCity === destination.city).map((t) => t.days);
+  const min = Math.min(...lengths);
+  const max = Math.max(...lengths);
+  const range = min === max ? `${min}-day` : `${min}- to ${max}-day`;
   return [
     {
       question: `How many tours depart from ${destination.city}?`,
-      answer: `${destination.tourCount} private ${destination.tourCount === 1 ? "itinerary departs" : "itineraries depart"} from ${destination.city} on this site, ranging from short desert loops to longer grand tours.`,
+      answer: `${destination.tourCount} private ${destination.tourCount === 1 ? "itinerary departs" : "itineraries depart"} from ${destination.city} on this site, all ${range} trips.`,
     },
     {
       question: `How far is ${destination.city} from the Sahara desert?`,
       answer:
-        "Driving time varies by route, but most of our itineraries from this city reach the first dunes within a day or two of departure — check each tour's day-by-day itinerary for exact routing and driving times.",
+        "It depends on the route. Each itinerary from this city has a day-by-day plan on its tour page showing the stops between the start and the dunes; send an inquiry and we'll confirm driving times for your dates.",
     },
     {
       question: "Can I start in one city and end in another?",

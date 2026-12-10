@@ -398,7 +398,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Should You Know About Ramadan as a Visitor?",
         body: [
-          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of. Read more [about Daily Desert Tours](/about). For more on local encounters, read [unique cultural experiences in Morocco](/blog/unique-cultural-experiences-in-morocco).",
+          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of. Read more [about Daily Desert Tours](/about). For more on local encounters, read [unique cultural experiences in Morocco](/blog/unique-cultural-experiences-in-morocco). If you are travelling solo, see [is Morocco safe for solo female travelers](/blog/solo-female-travel-morocco).",
         ],
       },
     ],
@@ -1226,7 +1226,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Should You Decide Between Private and Group?",
         body: [
-          "Choose private if flexibility, pace, and privacy matter more to you than price — every itinerary on this site is [built that way](/trip) by default, with a dedicated driver-guide rather than a fixed group. Choose group if budget is the priority and you don't mind a set schedule. Traveling as a couple or family narrows the decision further, since the cost gap shrinks enough that private often makes sense either way — ask us for a quote and compare it against what a group tour would actually cost per person. There's no wrong choice here, only a better or worse fit for the kind of trip you actually want.",
+          "Choose private if flexibility, pace, and privacy matter more to you than price — every itinerary on this site is [built that way](/trip) by default, with a dedicated driver-guide rather than a fixed group. Choose group if budget is the priority and you don't mind a set schedule. Traveling as a couple or family narrows the decision further, since the cost gap shrinks enough that private often makes sense either way — ask us for a quote and compare it against what a group tour would actually cost per person. There's no wrong choice here, only a better or worse fit for the kind of trip you actually want. Travelling alone? Read [is Morocco safe for solo female travelers](/blog/solo-female-travel-morocco).",
         ],
       },
     ],
@@ -1277,7 +1277,7 @@ export const blogPosts: BlogPost[] = [
         {
           "heading": "What Should You Tell Us When You Enquire?",
           "body": [
-            "Your arrival and departure cities, travel dates, group size, and how you like to travel: relaxed or full days, riads or camps, cities or open landscapes. With that, we can suggest one of our existing routes or adjust one, and reply with a clear plan. You can [send an enquiry](/contact) or message us on WhatsApp."
+            "Your arrival and departure cities, travel dates, group size, and how you like to travel: relaxed or full days, riads or camps, cities or open landscapes. With that, we can suggest one of our existing routes or adjust one, and reply with a clear plan. You can [send an enquiry](/contact) or message us on WhatsApp. For route options from the coast, see [Casablanca to the Sahara: itinerary options](/blog/from-casablanca-to-the-sahara-itinerary-options); for timing, read [the best time to visit Morocco](/blog/best-time-to-visit-morocco) and our [packing list for a desert tour](/blog/morocco-desert-tour-packing-list)."
           ]
         }
       ],
@@ -1326,7 +1326,7 @@ export const blogPosts: BlogPost[] = [
         {
           "heading": "How Do You Decide?",
           "body": [
-            "Count the nights you can spare, then decide whether you would rather see more places or spend longer in each. If you are unsure, tell us your dates and we will suggest a length and adjust the pacing."
+            "Count the nights you can spare, then decide whether you would rather see more places or spend longer in each. If you are unsure, tell us your dates and we will suggest a length and adjust the pacing. For more ideas on matching a route to your trip, see [top tours for every type of traveler](/blog/explore-the-best-of-morocco-top-tours-for-every-type-of-traveler) and [the best time to visit Morocco](/blog/best-time-to-visit-morocco)."
           ]
         }
       ],
@@ -1424,7 +1424,7 @@ export const blogPosts: BlogPost[] = [
         {
           "heading": "Anything Else Worth Bringing?",
           "body": [
-            "Small cash for tips and market stops, a power bank, and your passport and booking details. Entrance fees and personal expenses are not included on our tours, so keep some cash handy."
+            "Small cash for tips and market stops, a power bank, and your passport and booking details. Entrance fees and personal expenses are not included on our tours, so keep some cash handy. For the full trip, see our [Morocco desert tour packing list](/blog/morocco-desert-tour-packing-list)."
           ]
         }
       ],
@@ -1473,7 +1473,7 @@ export const blogPosts: BlogPost[] = [
         {
           "heading": "Want to Add the Sahara?",
           "body": [
-            "If you would like desert time as well, see our [4-day Sahara tour from Casablanca to Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech), or ask us to combine cities and dunes in a longer route through our [contact page](/contact)."
+            "If you would like desert time as well, see our [4-day Sahara tour from Casablanca to Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech), or ask us to combine cities and dunes in a longer route through our [contact page](/contact). If you are arriving in Casablanca, see [itinerary options from Casablanca to the Sahara](/blog/from-casablanca-to-the-sahara-itinerary-options); for Marrakech, read [15 things to do in Marrakech and around](/blog/15-things-to-do-in-marrakech-and-around)."
           ]
         }
       ],
