@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: {
+    // Two root layouts (EN + IT) mean there is no single layout to compose the 404 for unmatched URLs from.
+    globalNotFound: true,
+  },
   turbopack: {
     root: path.join(__dirname),
   },
