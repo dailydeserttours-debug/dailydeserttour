@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
     root: path.join(__dirname),
   },
   images: {
-    qualities: [75, 90],
+    qualities: [75, 80, 90],
+    // Optimized images otherwise get max-age=0; the source files only change on deploy.
+    minimumCacheTTL: 60 * 60 * 24 * 30,
     formats: ["image/avif", "image/webp"],
   },
   async redirects() {

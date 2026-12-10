@@ -120,7 +120,8 @@ export function Footer({ lang = "en" }: { lang?: Locale }) {
             </li>
             {footerLinks.map((link) => (
               <li key={link.key}>
-                <Link href={loc(link.href)} className="inline-block py-1 hover:text-white">
+                {/* /privacy and /terms have no Italian route yet — link the (noindex) English pages for both locales. */}
+                <Link href={link.href} className="inline-block py-1 hover:text-white">
                   {t.footerLinks[link.key]}
                 </Link>
               </li>

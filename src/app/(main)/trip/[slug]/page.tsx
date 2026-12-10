@@ -118,7 +118,7 @@ export default async function TourDetailPage({
             alt=""
             fill
             preload
-            quality={90}
+            quality={80}
             sizes="100vw"
             className="object-cover opacity-60"
           />

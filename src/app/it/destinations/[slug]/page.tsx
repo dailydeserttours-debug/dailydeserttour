@@ -23,7 +23,10 @@ export async function generateMetadata({
   const destination = getDestinationBySlugIt(slug);
   if (!destination) return {};
   const title = `Tour Privati nel Deserto da ${destination.city}`;
-  const description = `${destination.tagline}. ${destination.intro}`.slice(0, 160);
+  const fullDescription = `${destination.tagline}. ${destination.intro}`;
+  // Cut at a word boundary so snippets don't end mid-word.
+  const description =
+    fullDescription.length <= 160 ? fullDescription : `${fullDescription.slice(0, 159).replace(/\s+\S*$/, "")}…`;
   const image = `/images/tours/${destination.heroSlug}/hero.jpg`;
   return {
     title,

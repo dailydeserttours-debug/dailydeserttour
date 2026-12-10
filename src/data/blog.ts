@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What's the Best Way to Experience Moroccan Culture as a Traveler?",
         body: [
-          "The best way is to leave room in your schedule for the unplanned — the extra glass of tea, the detour into someone's family workshop, the conversation that runs longer than expected. Whichever region you explore, Morocco consistently rewards travelers who treat culture as something to encounter rather than check off a list. That's the kind of experience no itinerary can fully script; it can only make space for it, which is exactly what a private, flexible route is built to do compared with a fixed group schedule that has no time to spare for a detour. If there's one thing worth building into any Morocco itinerary, it's slack — an afternoon with nothing scheduled, so the unplanned conversation has somewhere to happen.",
+          "The best way is to leave room in your schedule for the unplanned — the extra glass of tea, the detour into someone's family workshop, the conversation that runs longer than expected. Whichever region you explore, Morocco consistently rewards travelers who treat culture as something to encounter rather than check off a list. That's the kind of experience no itinerary can fully script; it can only make space for it, which is exactly what a private, flexible route is built to do compared with a fixed group schedule that has no time to spare for a detour. If there's one thing worth building into any Morocco itinerary, it's slack — an afternoon with nothing scheduled, so the unplanned conversation has somewhere to happen. Many of these experiences are part of our [private desert tours](/trip); read more [about us](/about).",
         ],
       },
     ],
@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Want to See the Sahara After Marrakech?",
         body: [
-          "If the medina is only the first chapter, our small-group and private desert tours leave straight from Marrakech: the [3-day Marrakech to Merzouga tour](/trip/3-days-desert-tour-from-marrakech-to-merzouga) crosses the High Atlas and ends with a night in a Sahara camp, the [4-day desert tour from Marrakech to Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) adds a free day in Merzouga, and the [8-day tour from Marrakech](/trip/8-days-tour-from-marrakech) takes in the imperial cities as well. Tell us your dates and we'll build them around your days in the city: [send an enquiry](/contact) or message us on WhatsApp.",
+          "If the medina is only the first chapter, our private desert tours leave straight from Marrakech: the [3-day Marrakech to Merzouga tour](/trip/3-days-desert-tour-from-marrakech-to-merzouga) crosses the High Atlas and ends with a night in a Sahara camp, the [4-day desert tour from Marrakech to Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) adds a free day in Merzouga, and the [8-day tour from Marrakech](/trip/8-days-tour-from-marrakech) takes in the imperial cities as well. Tell us your dates and we'll build them around your days in the city: [send an enquiry](/contact) or message us on WhatsApp.",
         ],
       },
     ],
@@ -240,7 +240,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What's Morocco Like in Winter (December–February)?",
         body: [
-          "Winter is Morocco's quiet season: mild and pleasant in Marrakech and along the coast, but genuinely cold at night in the desert and the Atlas passes. Daytime temperatures in the cities still sit comfortably in the high teens to low twenties Celsius, which makes winter a legitimate option for a culture-heavy trip even if the Sahara isn't the main draw. It's a good time for smaller crowds at sites like [Aït Ben Haddou](/blog/ait-ben-haddou-guide), as long as you pack for nighttime temperatures near freezing in the dunes rather than assuming Morocco's reputation for heat applies year-round. High Atlas passes like Tizi n'Tichka can also see occasional snow closures in January and February, so it's worth building flexibility into a winter itinerary that crosses the mountains.",
+          "Winter is Morocco's quiet season: mild and pleasant in Marrakech and along the coast, but genuinely cold at night in the desert and the Atlas passes. Daytime temperatures in the cities still sit comfortably in the high teens to low twenties Celsius, which makes winter a legitimate option for a culture-heavy trip even if the Sahara isn't the main draw. It's a good time for smaller crowds at sites like [Aït Ben Haddou](/blog/ait-ben-haddou-guide), as long as you pack for nighttime temperatures near freezing in the dunes rather than assuming Morocco's reputation for heat applies year-round. High Atlas passes like Tizi n'Tichka can also see occasional snow closures in January and February, so it's worth building flexibility into a winter itinerary that crosses the mountains. Ready to choose a route? Browse our [departure cities](/destinations) or all [Morocco desert tours](/trip).",
         ],
       },
     ],
@@ -294,7 +294,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Happens the Next Morning at a Desert Camp?",
         body: [
-          "Mornings start early, usually before sunrise, for the walk or camel ride back to meet your vehicle as the dunes turn pink and then gold in the first light. It's a short night by most trip standards — guests are typically up again within eight hours of arriving at camp — but the compressed timeline is part of what makes it feel intense rather than routine. Breakfast is usually back at a hotel or riad after the transfer out of the dunes, so the desert-camp portion of the day ends well before midday. Most of our [Sahara itineraries](/trip) include at least one camp night — check individual tour pages for which type of camp is included.",
+          "Mornings start early, usually before sunrise, for the walk or camel ride back to meet your vehicle as the dunes turn pink and then gold in the first light. It's a short night by most trip standards — guests are typically up again within eight hours of arriving at camp — but the compressed timeline is part of what makes it feel intense rather than routine. Breakfast is usually back at a hotel or riad after the transfer out of the dunes, so the desert-camp portion of the day ends well before midday. Most of our [Sahara itineraries](/trip) include at least one camp night — check individual tour pages for which type of camp is included. A night in a desert camp is included in, for example, the [3-day tour from Errachidia to Fes](/trip/3-day-desert-tour-from-errachidia-to-fes) and the [8-day tour from Fes to Marrakech](/trip/8-days-tour-from-fes).",
         ],
       },
     ],
@@ -346,7 +346,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Which City Should You Visit First, Fes or Marrakech?",
         body: [
-          "If you only have time for one, choose Fes for depth and craftsmanship, or Marrakech for ease and as a springboard into the desert — there's no wrong answer, just a different kind of trip depending on what you're actually looking for. Travelers who prioritize photography, architecture, and traditional craft tend to prefer starting in Fes; those who want nightlife, a wider dining scene, and quick desert access tend to prefer Marrakech. With more time, our [Fes to Marrakech](/trip/4-days-tour-from-fes-to-marrakech) and [Marrakech to Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) itineraries are both built to let you do both without backtracking, so the choice matters less than it might seem once a few extra days are on the table.",
+          "If you only have time for one, choose Fes for depth and craftsmanship, or Marrakech for ease and as a springboard into the desert — there's no wrong answer, just a different kind of trip depending on what you're actually looking for. Travelers who prioritize photography, architecture, and traditional craft tend to prefer starting in Fes; those who want nightlife, a wider dining scene, and quick desert access tend to prefer Marrakech. With more time, our [Fes to Marrakech](/trip/4-days-tour-from-fes-to-marrakech) and [Marrakech to Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) itineraries are both built to let you do both without backtracking, so the choice matters less than it might seem once a few extra days are on the table. To see both cities on one trip, the [8-day tour from Fes to Marrakech](/trip/8-days-tour-from-fes) gives each a full guided day.",
         ],
       },
     ],
@@ -398,7 +398,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Should You Know About Ramadan as a Visitor?",
         body: [
-          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of.",
+          "During Ramadan, many restaurants outside tourist hotels close during daylight hours, and it's considerate to avoid eating, drinking, or smoking visibly in public even if you're not fasting yourself. Hotels and riads generally still serve non-fasting guests, and evenings during Ramadan are actually livelier than usual, with families and friends gathering for iftar once the sun sets, so it's not a month to avoid entirely if your dates happen to overlap. Outside of Ramadan, hospitality runs in the other direction entirely — being invited for tea by a Berber family, as many of our [desert tours](/trip) make room for, is a genuine gesture worth accepting rather than a transaction to be wary of. Read more [about Daily Desert Tours](/about).",
         ],
       },
     ],
@@ -451,7 +451,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Extras Are Worth Packing for a Desert Tour?",
         body: [
-          "A portable battery pack matters more than it sounds, since charging isn't reliable at desert camps, along with a dust-proof bag or case for cameras and phones and a reusable water bottle — hydration matters more than most people expect in dry desert air. Wet wipes and hand sanitizer earn their space too, since running water can be limited at camp, and a small daypack is more useful than a full suitcase for the camel-and-4x4 legs of the day. If you're joining a [multi-day desert tour](/trip), your driver-guide can also tell you exactly what a given itinerary's camp setup includes before you pack.",
+          "A portable battery pack matters more than it sounds, since charging isn't reliable at desert camps, along with a dust-proof bag or case for cameras and phones and a reusable water bottle — hydration matters more than most people expect in dry desert air. Wet wipes and hand sanitizer earn their space too, since running water can be limited at camp, and a small daypack is more useful than a full suitcase for the camel-and-4x4 legs of the day. If you're joining a [multi-day desert tour](/trip), your driver-guide can also tell you exactly what a given itinerary's camp setup includes before you pack. Not sure where to start? Browse our [departure cities](/destinations).",
         ],
       },
     ],
@@ -503,7 +503,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where Does Aït Ben Haddou Fit on a Morocco Itinerary?",
         body: [
-          "It sits directly on the route between Ouarzazate and Marrakech via the Tizi n'Tichka pass, which makes it a natural stop rather than a special detour on most southern Morocco itineraries. Because it's so close to Ouarzazate itself, many routes pair the two in the same half-day, combining the kasbah with a visit to the Atlas Studios film sets before continuing over the pass. It's built into our [Ouarzazate to Merzouga](/trip/3-days-tour-from-ouarzazate-to-merzouga) route the same way, as part of the same driving day rather than requiring extra time. Travelers heading the opposite direction, from Marrakech toward the desert, pass through just as naturally on the way down from the High Atlas.",
+          "It sits directly on the route between Ouarzazate and Marrakech via the Tizi n'Tichka pass, which makes it a natural stop rather than a special detour on most southern Morocco itineraries. Because it's so close to Ouarzazate itself, many routes pair the two in the same half-day, combining the kasbah with a visit to the Atlas Studios film sets before continuing over the pass. It's built into our [Ouarzazate to Merzouga](/trip/3-days-tour-from-ouarzazate-to-merzouga) route the same way, as part of the same driving day rather than requiring extra time. Travelers heading the opposite direction, from Marrakech toward the desert, pass through just as naturally on the way down from the High Atlas. Aït Ben Haddou is visited on the [5-day tour from Ouarzazate to Marrakech](/trip/5-days-tour-from-ouarzazate-to-marrakech), which also stops at Atlas Studios and the Telouet Kasbah.",
         ],
       },
     ],
@@ -555,7 +555,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What If I Can't or Don't Want to Ride a Camel?",
         body: [
-          "You can still reach the desert camp — most of our [desert camps](/trip) can also be reached by 4x4, so the camel trek is a highlight rather than a requirement for experiencing a night in the dunes. This matters for travelers with back problems, pregnancy, young children who can't safely ride alone, or general motion sensitivity, none of which need to rule out a Sahara trip entirely. The 4x4 route also covers more ground faster, which some travelers actually prefer if they'd rather spend the extra time exploring the dunes on foot once they arrive. If mobility, back problems, or motion sensitivity make riding difficult, it's worth mentioning when you inquire about a specific itinerary so the right vehicle access can be arranged in advance.",
+          "You can still reach the desert camp — most of our [desert camps](/trip) can also be reached by 4x4, so the camel trek is a highlight rather than a requirement for experiencing a night in the dunes. This matters for travelers with back problems, pregnancy, young children who can't safely ride alone, or general motion sensitivity, none of which need to rule out a Sahara trip entirely. The 4x4 route also covers more ground faster, which some travelers actually prefer if they'd rather spend the extra time exploring the dunes on foot once they arrive. If mobility, back problems, or motion sensitivity make riding difficult, it's worth mentioning when you inquire about a specific itinerary so the right vehicle access can be arranged in advance. Camel treks at Erg Chebbi are part of the [3-day round-trip desert tour from Errachidia Airport](/trip/erg-chebbi-desert-tour-from-errachidia) and the [10-day Morocco desert grand tour from Marrakech](/trip/10-days-grand-tour-from-marrakech).",
         ],
       },
     ],
@@ -607,7 +607,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Do You Fit Chefchaouen Into a Morocco Itinerary?",
         body: [
-          "It pairs naturally with Tangier or a northern Morocco route rather than a desert-focused trip, given how far it sits from Merzouga and the southern kasbah routes — combining Chefchaouen with the Sahara in one trip usually means a longer, more ambitious itinerary that treats the north and south as two separate legs. Our [6-Day Morocco Desert Tour from Tangier](/trip/6-days-tour-from-tangier) routes through Chefchaouen on the way south, so it doesn't have to be a separate trip. Travelers arriving by ferry from Spain in particular often start here before heading south, since it sits close to that entry point already.",
+          "It pairs naturally with Tangier or a northern Morocco route rather than a desert-focused trip, given how far it sits from Merzouga and the southern kasbah routes — combining Chefchaouen with the Sahara in one trip usually means a longer, more ambitious itinerary that treats the north and south as two separate legs. Our [6-Day Morocco Desert Tour from Tangier](/trip/6-days-tour-from-tangier) routes through Chefchaouen on the way south, so it doesn't have to be a separate trip. Travelers arriving by ferry from Spain in particular often start here before heading south, since it sits close to that entry point already. Chefchaouen is a stop on the [10-day Morocco desert grand tour from Marrakech](/trip/10-days-grand-tour-from-marrakech).",
         ],
       },
     ],
@@ -818,7 +818,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Do You Fit Volubilis Into a Morocco Itinerary?",
         body: [
-          "It sits close to Meknes, which makes it a natural stop rather than a special detour on itineraries running between Chefchaouen or Rabat and Fes. Mornings and shoulder-season months (spring and fall) are the most comfortable time to walk the site, since there's little shade once you're out among the ruins and summer midday heat can make an hour of walking feel much longer. It's included on several of our [northern Morocco routes](/trip), typically paired with a stop in Meknes the same day, since the two sites sit close enough together to visit back-to-back without adding a full extra day to the itinerary.",
+          "It sits close to Meknes, which makes it a natural stop rather than a special detour on itineraries running between Chefchaouen or Rabat and Fes. Mornings and shoulder-season months (spring and fall) are the most comfortable time to walk the site, since there's little shade once you're out among the ruins and summer midday heat can make an hour of walking feel much longer. It's included on several of our [northern Morocco routes](/trip), typically paired with a stop in Meknes the same day, since the two sites sit close enough together to visit back-to-back without adding a full extra day to the itinerary. Volubilis is also on the [10-day Morocco desert grand tour from Marrakech](/trip/10-days-grand-tour-from-marrakech); see all [departures from Fes](/destinations/fes).",
         ],
       },
     ],
@@ -869,7 +869,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where Does Todra Gorge Fit on a Morocco Itinerary?",
         body: [
-          "It sits between Tinghir and the Dades Valley, directly on the route most southern Morocco itineraries already follow between Merzouga and Ouarzazate, usually as a stop on the same day that also covers the Dades Valley's rose gardens or the Road of a Thousand Kasbahs. That positioning is exactly why it shows up on nearly every multi-day desert loop rather than only on itineraries built specifically around hiking or climbing. It's built into several of our [multi-day desert tours](/trip) as a stop along that route rather than a separate excursion requiring extra travel time, so seeing it doesn't require rearranging the rest of your itinerary around it.",
+          "It sits between Tinghir and the Dades Valley, directly on the route most southern Morocco itineraries already follow between Merzouga and Ouarzazate, usually as a stop on the same day that also covers the Dades Valley's rose gardens or the Road of a Thousand Kasbahs. That positioning is exactly why it shows up on nearly every multi-day desert loop rather than only on itineraries built specifically around hiking or climbing. It's built into several of our [multi-day desert tours](/trip) as a stop along that route rather than a separate excursion requiring extra travel time, so seeing it doesn't require rearranging the rest of your itinerary around it. Todra Gorge is a stop on both the [3-day tour from Ouarzazate to Merzouga](/trip/3-days-tour-from-ouarzazate-to-merzouga) and the [5-day tour from Ouarzazate to Marrakech](/trip/5-days-tour-from-ouarzazate-to-marrakech); see all [departures from Ouarzazate](/destinations/ouarzazate).",
         ],
       },
     ],
@@ -1174,7 +1174,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Does a Guided Tour Make Solo Travel Easier?",
         body: [
-          "Yes — booking a private, guided tour removes most of the logistical friction that makes solo travel in Morocco feel harder than it needs to be. Navigating unfamiliar medinas, arranging transport, and fielding touts are all handled by your driver-guide, which leaves more energy for actually enjoying the trip rather than managing logistics at the end of a long travel day. It also means never negotiating a late-night taxi alone or working out an unfamiliar bus schedule solo, since transport is arranged before you arrive. If you're traveling solo and want that extra layer of ease, mention it when you [inquire](/contact) and we'll factor it into your itinerary.",
+          "Yes — booking a private, guided tour removes most of the logistical friction that makes solo travel in Morocco feel harder than it needs to be. Navigating unfamiliar medinas, arranging transport, and fielding touts are all handled by your driver-guide, which leaves more energy for actually enjoying the trip rather than managing logistics at the end of a long travel day. It also means never negotiating a late-night taxi alone or working out an unfamiliar bus schedule solo, since transport is arranged before you arrive. If you're traveling solo and want that extra layer of ease, mention it when you [inquire](/contact) and we'll factor it into your itinerary. Our tours are private, so you travel with your own driver-guide: see all [Morocco desert tours](/trip) or [contact us](/contact) with any questions.",
         ],
       },
     ],

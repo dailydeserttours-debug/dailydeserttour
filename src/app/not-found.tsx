@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { contactInfo } from "@/data/site";
 
+
+export const metadata: Metadata = {
+  title: "Page not found",
+  description: "This page could not be found. Browse our private Morocco desert tours or get in touch.",
+};
 
 export default function NotFound() {
   return (

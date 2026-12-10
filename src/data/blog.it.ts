@@ -33,7 +33,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Qual È il Modo Migliore per Vivere la Cultura Marocchina da Viaggiatore?",
         body: [
-          "Il modo migliore è lasciare spazio nell'agenda per l'imprevisto — il bicchiere di tè in più, la deviazione nella bottega di famiglia di qualcuno, la conversazione che si allunga più del previsto. Qualunque regione si esplori, il Marocco premia costantemente i viaggiatori che trattano la cultura come qualcosa da incontrare piuttosto che da spuntare da una lista. È il tipo di esperienza che nessun itinerario può scrivere fino in fondo; può solo lasciarle spazio, ed è esattamente ciò per cui è pensato un percorso privato e flessibile rispetto a un programma di gruppo fisso che non ha tempo da dedicare a una deviazione. Se c'è una cosa che vale la pena inserire in qualsiasi itinerario in Marocco, è del tempo libero — un pomeriggio senza programma, così la conversazione imprevista ha dove accadere.",
+          "Il modo migliore è lasciare spazio nell'agenda per l'imprevisto — il bicchiere di tè in più, la deviazione nella bottega di famiglia di qualcuno, la conversazione che si allunga più del previsto. Qualunque regione si esplori, il Marocco premia costantemente i viaggiatori che trattano la cultura come qualcosa da incontrare piuttosto che da spuntare da una lista. È il tipo di esperienza che nessun itinerario può scrivere fino in fondo; può solo lasciarle spazio, ed è esattamente ciò per cui è pensato un percorso privato e flessibile rispetto a un programma di gruppo fisso che non ha tempo da dedicare a una deviazione. Se c'è una cosa che vale la pena inserire in qualsiasi itinerario in Marocco, è del tempo libero — un pomeriggio senza programma, così la conversazione imprevista ha dove accadere. Molte di queste esperienze fanno parte dei nostri [tour privati nel deserto](/it/trip); scopri di più [su di noi](/it/about).",
         ],
       },
     ],
@@ -93,7 +93,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Vuoi Vedere il Sahara Dopo Marrakech?",
         body: [
-          "Se la medina è solo il primo capitolo, i nostri tour nel deserto in piccoli gruppi o privati partono direttamente da Marrakech: il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) attraversa l'Alto Atlante e termina con una notte in un campo nel Sahara, il [tour di 4 giorni da Marrakech a Fes](/trip/4-days-desert-tour-from-marrakech-to-fes) aggiunge un giorno libero a Merzouga e il [tour di 8 giorni da Marrakech](/trip/8-days-tour-from-marrakech) include anche le città imperiali. Indicaci le date e le costruiremo intorno ai tuoi giorni in città: [invia una richiesta](/contact) o scrivici su WhatsApp.",
+          "Se la medina è solo il primo capitolo, i nostri tour privati nel deserto partono direttamente da Marrakech: il [tour di 3 giorni da Marrakech a Merzouga](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga) attraversa l'Alto Atlante e termina con una notte in un campo nel Sahara, il [tour di 4 giorni da Marrakech a Fes](/it/trip/4-days-desert-tour-from-marrakech-to-fes) aggiunge un giorno libero a Merzouga e il [tour di 8 giorni da Marrakech](/it/trip/8-days-tour-from-marrakech) include anche le città imperiali. Indicaci le date e le costruiremo intorno ai tuoi giorni in città: [invia una richiesta](/it/contact) o scrivici su WhatsApp.",
         ],
       },
     ],
@@ -205,7 +205,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Com'è il Marocco in Inverno (Dicembre–Febbraio)?",
         body: [
-          "L'inverno è la stagione tranquilla del Marocco: mite e piacevole a Marrakech e lungo la costa, ma genuinamente freddo di notte nel deserto e sui valichi dell'Atlante. Le temperature diurne in città restano comodamente tra i quindici e i venti gradi, il che rende l'inverno un'opzione legittima per un viaggio incentrato sulla cultura anche se il Sahara non è l'attrazione principale. È un buon momento per trovare meno folla in siti come [Aït Ben Haddou](/it/blog/ait-ben-haddou-guide), purché ci si prepari a temperature notturne vicine allo zero tra le dune invece di presumere che la fama del Marocco per il caldo valga tutto l'anno. I valichi dell'Alto Atlante come il Tizi n'Tichka possono anche subire occasionali chiusure per neve a gennaio e febbraio, quindi conviene inserire flessibilità in un itinerario invernale che attraversa le montagne.",
+          "L'inverno è la stagione tranquilla del Marocco: mite e piacevole a Marrakech e lungo la costa, ma genuinamente freddo di notte nel deserto e sui valichi dell'Atlante. Le temperature diurne in città restano comodamente tra i quindici e i venti gradi, il che rende l'inverno un'opzione legittima per un viaggio incentrato sulla cultura anche se il Sahara non è l'attrazione principale. È un buon momento per trovare meno folla in siti come [Aït Ben Haddou](/it/blog/ait-ben-haddou-guide), purché ci si prepari a temperature notturne vicine allo zero tra le dune invece di presumere che la fama del Marocco per il caldo valga tutto l'anno. I valichi dell'Alto Atlante come il Tizi n'Tichka possono anche subire occasionali chiusure per neve a gennaio e febbraio, quindi conviene inserire flessibilità in un itinerario invernale che attraversa le montagne. Pronto a scegliere un itinerario? Scopri le nostre [città di partenza](/it/destinations) o tutti i [tour nel deserto del Marocco](/it/trip).",
         ],
       },
     ],
@@ -259,7 +259,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Cosa Succede la Mattina Dopo in un Campo nel Deserto?",
         body: [
-          "Le mattine iniziano presto, di solito prima dell'alba, per la camminata o il tragitto in cammello di ritorno verso il veicolo mentre le dune diventano rosa e poi dorate con la prima luce. È una notte breve rispetto alla maggior parte dei viaggi — gli ospiti sono tipicamente di nuovo in piedi entro otto ore dall'arrivo al campo — ma è proprio questa tempistica compressa a renderla intensa invece che ordinaria. La colazione si fa di solito di nuovo in hotel o riad dopo il trasferimento fuori dalle dune, quindi la parte della giornata dedicata al campo nel deserto finisce ben prima di mezzogiorno. La maggior parte dei nostri [itinerari nel Sahara](/it/trip) include almeno una notte in campo — controlla le singole pagine dei tour per sapere quale tipo di campo è incluso.",
+          "Le mattine iniziano presto, di solito prima dell'alba, per la camminata o il tragitto in cammello di ritorno verso il veicolo mentre le dune diventano rosa e poi dorate con la prima luce. È una notte breve rispetto alla maggior parte dei viaggi — gli ospiti sono tipicamente di nuovo in piedi entro otto ore dall'arrivo al campo — ma è proprio questa tempistica compressa a renderla intensa invece che ordinaria. La colazione si fa di solito di nuovo in hotel o riad dopo il trasferimento fuori dalle dune, quindi la parte della giornata dedicata al campo nel deserto finisce ben prima di mezzogiorno. La maggior parte dei nostri [itinerari nel Sahara](/it/trip) include almeno una notte in campo — controlla le singole pagine dei tour per sapere quale tipo di campo è incluso. Una notte in un campo nel deserto è inclusa, ad esempio, nel [tour di 3 giorni da Errachidia a Fes](/it/trip/3-day-desert-tour-from-errachidia-to-fes) e nel [tour di 8 giorni da Fes a Marrakech](/it/trip/8-days-tour-from-fes).",
         ],
       },
     ],
@@ -312,7 +312,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Quale Città Visitare per Prima, Fes o Marrakech?",
         body: [
-          "Se hai tempo solo per una, scegli Fes per profondità e artigianato, o Marrakech per praticità e come trampolino verso il deserto — non c'è una risposta sbagliata, solo un tipo di viaggio diverso a seconda di ciò che stai davvero cercando. I viaggiatori che danno priorità a fotografia, architettura e artigianato tradizionale tendono a preferire Fes come partenza; chi vuole vita notturna, un'offerta gastronomica più ampia e un accesso rapido al deserto tende a preferire Marrakech. Con più tempo a disposizione, i nostri itinerari [Fes-Marrakech](/it/trip/4-days-tour-from-fes-to-marrakech) e [Marrakech-Merzouga](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga) sono entrambi pensati per farti vivere entrambe senza tornare sui tuoi passi, quindi la scelta conta meno di quanto sembri una volta che ci sono alcuni giorni in più a disposizione.",
+          "Se hai tempo solo per una, scegli Fes per profondità e artigianato, o Marrakech per praticità e come trampolino verso il deserto — non c'è una risposta sbagliata, solo un tipo di viaggio diverso a seconda di ciò che stai davvero cercando. I viaggiatori che danno priorità a fotografia, architettura e artigianato tradizionale tendono a preferire Fes come partenza; chi vuole vita notturna, un'offerta gastronomica più ampia e un accesso rapido al deserto tende a preferire Marrakech. Con più tempo a disposizione, i nostri itinerari [Fes-Marrakech](/it/trip/4-days-tour-from-fes-to-marrakech) e [Marrakech-Merzouga](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga) sono entrambi pensati per farti vivere entrambe senza tornare sui tuoi passi, quindi la scelta conta meno di quanto sembri una volta che ci sono alcuni giorni in più a disposizione. Per vedere entrambe le città in un solo viaggio, il [tour di 8 giorni da Fes a Marrakech](/it/trip/8-days-tour-from-fes) dedica a ciascuna una giornata intera con guida.",
         ],
       },
     ],
@@ -365,7 +365,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Cosa Dovresti Sapere sul Ramadan da Visitatore?",
         body: [
-          "Durante il Ramadan, molti ristoranti fuori dagli hotel turistici chiudono durante le ore diurne, ed è buona educazione evitare di mangiare, bere o fumare in modo visibile in pubblico anche se non stai digiunando. Gli hotel e i riad continuano generalmente a servire gli ospiti che non digiunano, e le serate durante il Ramadan sono in realtà più vivaci del solito, con famiglie e amici che si riuniscono per l'iftar al tramonto, quindi non è un mese da evitare del tutto se le tue date dovessero sovrapporsi. Fuori dal Ramadan, l'ospitalità va esattamente nella direzione opposta — essere invitati a bere il tè da una famiglia berbera, come prevedono molti dei nostri [tour nel deserto](/it/trip), è un gesto autentico da accettare, non una transazione di cui diffidare.",
+          "Durante il Ramadan, molti ristoranti fuori dagli hotel turistici chiudono durante le ore diurne, ed è buona educazione evitare di mangiare, bere o fumare in modo visibile in pubblico anche se non stai digiunando. Gli hotel e i riad continuano generalmente a servire gli ospiti che non digiunano, e le serate durante il Ramadan sono in realtà più vivaci del solito, con famiglie e amici che si riuniscono per l'iftar al tramonto, quindi non è un mese da evitare del tutto se le tue date dovessero sovrapporsi. Fuori dal Ramadan, l'ospitalità va esattamente nella direzione opposta — essere invitati a bere il tè da una famiglia berbera, come prevedono molti dei nostri [tour nel deserto](/it/trip), è un gesto autentico da accettare, non una transazione di cui diffidare. Scopri di più [su Daily Desert Tours](/it/about).",
         ],
       },
     ],
@@ -418,7 +418,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Quali Extra Vale la Pena Portare per un Tour nel Deserto?",
         body: [
-          "Un power bank portatile conta più di quanto sembri, dato che la ricarica non è affidabile nei campi nel deserto, insieme a una custodia o una borsa a prova di polvere per fotocamere e telefoni e una borraccia riutilizzabile — l'idratazione conta più di quanto molti si aspettino nell'aria secca del deserto. Anche salviette umidificate e gel igienizzante meritano spazio in valigia, dato che l'acqua corrente può essere limitata al campo, e uno zainetto è più utile di una valigia intera per i tratti in cammello e in fuoristrada della giornata. Se partecipi a un [tour multi-giorno nel deserto](/it/trip), la tua guida-autista può anche dirti esattamente cosa include l'allestimento del campo di un determinato itinerario prima di preparare i bagagli.",
+          "Un power bank portatile conta più di quanto sembri, dato che la ricarica non è affidabile nei campi nel deserto, insieme a una custodia o una borsa a prova di polvere per fotocamere e telefoni e una borraccia riutilizzabile — l'idratazione conta più di quanto molti si aspettino nell'aria secca del deserto. Anche salviette umidificate e gel igienizzante meritano spazio in valigia, dato che l'acqua corrente può essere limitata al campo, e uno zainetto è più utile di una valigia intera per i tratti in cammello e in fuoristrada della giornata. Se partecipi a un [tour multi-giorno nel deserto](/it/trip), la tua guida-autista può anche dirti esattamente cosa include l'allestimento del campo di un determinato itinerario prima di preparare i bagagli. Non sai ancora da dove partire? Scopri le nostre [città di partenza](/it/destinations).",
         ],
       },
     ],
@@ -470,7 +470,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Dove si Colloca Aït Ben Haddou in un Itinerario in Marocco?",
         body: [
-          "Si trova direttamente sul percorso tra Ouarzazate e Marrakech via il passo di Tizi n'Tichka, il che la rende una tappa naturale più che una deviazione speciale nella maggior parte degli itinerari del sud del Marocco. Proprio perché è così vicina a Ouarzazate, molti percorsi abbinano le due tappe nella stessa mezza giornata, combinando la kasbah con una visita agli studi cinematografici Atlas Studios prima di proseguire oltre il passo. È inserita nel nostro percorso [Ouarzazate-Merzouga](/it/trip/3-days-tour-from-ouarzazate-to-merzouga) nello stesso modo, come parte della stessa giornata di guida senza richiedere tempo extra. I viaggiatori che procedono nella direzione opposta, da Marrakech verso il deserto, la attraversano altrettanto naturalmente scendendo dall'Alto Atlante.",
+          "Si trova direttamente sul percorso tra Ouarzazate e Marrakech via il passo di Tizi n'Tichka, il che la rende una tappa naturale più che una deviazione speciale nella maggior parte degli itinerari del sud del Marocco. Proprio perché è così vicina a Ouarzazate, molti percorsi abbinano le due tappe nella stessa mezza giornata, combinando la kasbah con una visita agli studi cinematografici Atlas Studios prima di proseguire oltre il passo. È inserita nel nostro percorso [Ouarzazate-Merzouga](/it/trip/3-days-tour-from-ouarzazate-to-merzouga) nello stesso modo, come parte della stessa giornata di guida senza richiedere tempo extra. I viaggiatori che procedono nella direzione opposta, da Marrakech verso il deserto, la attraversano altrettanto naturalmente scendendo dall'Alto Atlante. Aït Ben Haddou si visita nel [tour di 5 giorni da Ouarzazate a Marrakech](/it/trip/5-days-tour-from-ouarzazate-to-marrakech), che comprende anche gli Atlas Studios e la Kasbah di Telouet.",
         ],
       },
     ],
@@ -522,7 +522,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "E Se Non Posso o Non Voglio Cavalcare un Cammello?",
         body: [
-          "Puoi comunque raggiungere il campo nel deserto — la maggior parte dei nostri [campi nel deserto](/it/trip) è raggiungibile anche in fuoristrada, quindi il trekking in cammello è un momento clou e non un requisito per vivere una notte tra le dune. Questo è importante per i viaggiatori con problemi alla schiena, in gravidanza, con bambini piccoli che non possono cavalcare da soli in sicurezza, o con sensibilità generale al movimento, nessuno dei quali deve escludere del tutto un viaggio nel Sahara. Il percorso in fuoristrada copre anche più terreno più velocemente, il che alcuni viaggiatori preferiscono davvero se vogliono dedicare il tempo extra a esplorare le dune a piedi una volta arrivati. Se la mobilità, problemi alla schiena o sensibilità al movimento rendono difficile cavalcare, vale la pena menzionarlo quando chiedi informazioni su un itinerario specifico, così da organizzare in anticipo l'accesso in veicolo più adatto.",
+          "Puoi comunque raggiungere il campo nel deserto — la maggior parte dei nostri [campi nel deserto](/it/trip) è raggiungibile anche in fuoristrada, quindi il trekking in cammello è un momento clou e non un requisito per vivere una notte tra le dune. Questo è importante per i viaggiatori con problemi alla schiena, in gravidanza, con bambini piccoli che non possono cavalcare da soli in sicurezza, o con sensibilità generale al movimento, nessuno dei quali deve escludere del tutto un viaggio nel Sahara. Il percorso in fuoristrada copre anche più terreno più velocemente, il che alcuni viaggiatori preferiscono davvero se vogliono dedicare il tempo extra a esplorare le dune a piedi una volta arrivati. Se la mobilità, problemi alla schiena o sensibilità al movimento rendono difficile cavalcare, vale la pena menzionarlo quando chiedi informazioni su un itinerario specifico, così da organizzare in anticipo l'accesso in veicolo più adatto. Il trekking in cammello nell'Erg Chebbi fa parte del [tour di 3 giorni da Errachidia](/it/trip/erg-chebbi-desert-tour-from-errachidia) e del [grande tour di 10 giorni da Marrakech](/it/trip/10-days-grand-tour-from-marrakech).",
         ],
       },
     ],
@@ -574,7 +574,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Come Inserire Chefchaouen in un Itinerario in Marocco?",
         body: [
-          "Si abbina naturalmente a Tangeri o a un percorso nel nord del Marocco più che a un viaggio incentrato sul deserto, vista la distanza da Merzouga e dalle rotte meridionali delle kasbah — combinare Chefchaouen con il Sahara in un solo viaggio significa di solito un itinerario più lungo e ambizioso che tratta nord e sud come due tappe separate. Il nostro [Tour del Deserto Marocchino di 6 Giorni da Tangeri a Marrakech](/it/trip/6-days-tour-from-tangier) attraversa Chefchaouen lungo il percorso verso sud, così non deve essere un viaggio a parte. I viaggiatori che arrivano in traghetto dalla Spagna in particolare spesso partono da qui prima di dirigersi a sud, dato che è già vicina a quel punto di ingresso.",
+          "Si abbina naturalmente a Tangeri o a un percorso nel nord del Marocco più che a un viaggio incentrato sul deserto, vista la distanza da Merzouga e dalle rotte meridionali delle kasbah — combinare Chefchaouen con il Sahara in un solo viaggio significa di solito un itinerario più lungo e ambizioso che tratta nord e sud come due tappe separate. Il nostro [Tour del Deserto Marocchino di 6 Giorni da Tangeri a Marrakech](/it/trip/6-days-tour-from-tangier) attraversa Chefchaouen lungo il percorso verso sud, così non deve essere un viaggio a parte. I viaggiatori che arrivano in traghetto dalla Spagna in particolare spesso partono da qui prima di dirigersi a sud, dato che è già vicina a quel punto di ingresso. Chefchaouen è una tappa del [grande tour di 10 giorni da Marrakech](/it/trip/10-days-grand-tour-from-marrakech).",
         ],
       },
     ],
@@ -787,7 +787,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Come Inserire Volubilis in un Itinerario in Marocco?",
         body: [
-          "Si trova vicino a Meknes, il che la rende una tappa naturale più che una deviazione speciale negli itinerari che collegano Chefchaouen o Rabat a Fes. Le mattine e i mesi di bassa stagione (primavera e autunno) sono il momento più comodo per visitare il sito a piedi, dato che c'è poca ombra una volta tra le rovine e il caldo di mezzogiorno in estate può far sembrare un'ora di cammino molto più lunga. È incluso in diversi dei nostri [percorsi nel nord del Marocco](/it/trip), di solito abbinato a una sosta a Meknes nella stessa giornata, dato che i due siti sono abbastanza vicini da poter essere visitati uno dopo l'altro senza aggiungere una giornata intera all'itinerario.",
+          "Si trova vicino a Meknes, il che la rende una tappa naturale più che una deviazione speciale negli itinerari che collegano Chefchaouen o Rabat a Fes. Le mattine e i mesi di bassa stagione (primavera e autunno) sono il momento più comodo per visitare il sito a piedi, dato che c'è poca ombra una volta tra le rovine e il caldo di mezzogiorno in estate può far sembrare un'ora di cammino molto più lunga. È incluso in diversi dei nostri [percorsi nel nord del Marocco](/it/trip), di solito abbinato a una sosta a Meknes nella stessa giornata, dato che i due siti sono abbastanza vicini da poter essere visitati uno dopo l'altro senza aggiungere una giornata intera all'itinerario. Volubilis è anche nel [grande tour di 10 giorni da Marrakech](/it/trip/10-days-grand-tour-from-marrakech); scopri tutte le [partenze da Fes](/it/destinations/fes).",
         ],
       },
     ],
@@ -839,7 +839,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Dove si Colloca la Gola di Todra in un Itinerario in Marocco?",
         body: [
-          "Si trova tra Tinghir e la Valle del Dades, direttamente sul percorso che la maggior parte degli itinerari del sud del Marocco segue già tra Merzouga e Ouarzazate, di solito come tappa nella stessa giornata che copre anche i giardini di rose della Valle del Dades o la Strada delle Mille Kasbah. Questa posizione spiega esattamente perché compaia in quasi ogni giro nel deserto multi-giorno e non solo negli itinerari costruiti appositamente per escursionismo o arrampicata. È inserita in diversi dei nostri [tour multi-giorno nel deserto](/it/trip) come tappa lungo quel percorso invece che come escursione a parte che richiede tempo di viaggio aggiuntivo, quindi vederla non richiede di riorganizzare il resto dell'itinerario.",
+          "Si trova tra Tinghir e la Valle del Dades, direttamente sul percorso che la maggior parte degli itinerari del sud del Marocco segue già tra Merzouga e Ouarzazate, di solito come tappa nella stessa giornata che copre anche i giardini di rose della Valle del Dades o la Strada delle Mille Kasbah. Questa posizione spiega esattamente perché compaia in quasi ogni giro nel deserto multi-giorno e non solo negli itinerari costruiti appositamente per escursionismo o arrampicata. È inserita in diversi dei nostri [tour multi-giorno nel deserto](/it/trip) come tappa lungo quel percorso invece che come escursione a parte che richiede tempo di viaggio aggiuntivo, quindi vederla non richiede di riorganizzare il resto dell'itinerario. La Gola del Todra è una tappa del [tour di 3 giorni da Ouarzazate a Merzouga](/it/trip/3-days-tour-from-ouarzazate-to-merzouga) e del [tour di 5 giorni da Ouarzazate a Marrakech](/it/trip/5-days-tour-from-ouarzazate-to-marrakech); scopri tutte le [partenze da Ouarzazate](/it/destinations/ouarzazate).",
         ],
       },
     ],
@@ -1148,7 +1148,7 @@ export const blogPostsIt: BlogPost[] = [
       {
         heading: "Un Tour Guidato Rende Più Facile Viaggiare da Sole?",
         body: [
-          "Sì — prenotare un tour privato e guidato elimina la maggior parte dell'attrito logistico che rende il viaggio da soli in Marocco più difficile del necessario. Orientarsi in medine sconosciute, organizzare i trasporti e gestire i venditori insistenti sono tutti compiti della tua guida-autista, il che lascia più energie per godersi davvero il viaggio invece di gestire la logistica alla fine di una lunga giornata di spostamenti. Significa anche non dover mai contrattare un taxi da sola a tarda notte o capire da sola un orario degli autobus sconosciuto, dato che i trasporti sono organizzati prima del tuo arrivo. Se viaggi da sola e vuoi quel livello extra di tranquillità, menzionalo quando [richiedi informazioni](/it/contact) e ne terremo conto nel tuo itinerario.",
+          "Sì — prenotare un tour privato e guidato elimina la maggior parte dell'attrito logistico che rende il viaggio da soli in Marocco più difficile del necessario. Orientarsi in medine sconosciute, organizzare i trasporti e gestire i venditori insistenti sono tutti compiti della tua guida-autista, il che lascia più energie per godersi davvero il viaggio invece di gestire la logistica alla fine di una lunga giornata di spostamenti. Significa anche non dover mai contrattare un taxi da sola a tarda notte o capire da sola un orario degli autobus sconosciuto, dato che i trasporti sono organizzati prima del tuo arrivo. Se viaggi da sola e vuoi quel livello extra di tranquillità, menzionalo quando [richiedi informazioni](/it/contact) e ne terremo conto nel tuo itinerario. I nostri tour sono privati: si viaggia con la propria guida-autista. Scopri tutti i [tour nel deserto del Marocco](/it/trip) o [scrivici](/it/contact) per qualsiasi domanda.",
         ],
       },
     ],
@@ -1233,13 +1233,13 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Da Dove Dovrebbe Partire un Tour nel Deserto del 2027?",
           "body": [
-            "Parti dalla città in cui atterra il tuo volo, perché un viaggio nel deserto inizia e finisce con lunghi trasferimenti e i percorsi migliori evitano di tornare sui propri passi. Marrakech è adatta a chi vuole prima l'Alto Atlante e le kasbah del sud, ad esempio con il nostro [tour di 4 giorni da Marrakech con ritorno](/trip/4-days-round-trip-desert-tour-from-marrakech). Fes è la grande città più vicina alle dune di Merzouga, e Casablanca funziona bene se vuoi vedere Rabat e Fes lungo la strada, come nel nostro [tour di 4 giorni da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech)."
+            "Parti dalla città in cui atterra il tuo volo, perché un viaggio nel deserto inizia e finisce con lunghi trasferimenti e i percorsi migliori evitano di tornare sui propri passi. Marrakech è adatta a chi vuole prima l'Alto Atlante e le kasbah del sud, ad esempio con il nostro [tour di 4 giorni da Marrakech con ritorno](/it/trip/4-days-round-trip-desert-tour-from-marrakech). Fes è la grande città più vicina alle dune di Merzouga, e Casablanca funziona bene se vuoi vedere Rabat e Fes lungo la strada, come nel nostro [tour di 4 giorni da Casablanca a Marrakech](/it/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech)."
           ]
         },
         {
           "heading": "Quanti Giorni Servono?",
           "body": [
-            "Tre giorni sono il minimo per raggiungere le dune e tornare, con un programma ricco di spostamenti: il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) è pensato per questo. Quattro o cinque giorni aggiungono una giornata più lenta nel deserto o soste come Skoura, Khamlia e la kasbah di Telouet, e per molti viaggiatori è più comodo. Se le città contano quanto il Sahara, un itinerario più lungo con Fes e le città imperiali dà a ogni luogo più tempo."
+            "Tre giorni sono il minimo per raggiungere le dune e tornare, con un programma ricco di spostamenti: il [tour di 3 giorni da Marrakech a Merzouga](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga) è pensato per questo. Quattro o cinque giorni aggiungono una giornata più lenta nel deserto o soste come Skoura, Khamlia e la kasbah di Telouet, e per molti viaggiatori è più comodo. Se le città contano quanto il Sahara, un itinerario più lungo con Fes e le città imperiali dà a ogni luogo più tempo."
           ]
         },
         {
@@ -1251,7 +1251,7 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Cosa Dirci Quando Ci Scrivi?",
           "body": [
-            "Città di arrivo e partenza, date, numero di persone e il tuo stile di viaggio: giornate rilassate o piene, riad o campi, città o grandi spazi. Con questi dati possiamo proporre uno dei nostri itinerari o adattarlo e risponderti con un piano chiaro. Puoi [inviare una richiesta](/contact) o scriverci su WhatsApp."
+            "Città di arrivo e partenza, date, numero di persone e il tuo stile di viaggio: giornate rilassate o piene, riad o campi, città o grandi spazi. Con questi dati possiamo proporre uno dei nostri itinerari o adattarlo e risponderti con un piano chiaro. Puoi [inviare una richiesta](/it/contact) o scriverci su WhatsApp."
           ]
         }
       ],
@@ -1266,7 +1266,7 @@ export const blogPostsIt: BlogPost[] = [
         },
         {
           "question": "Quale itinerario è il migliore per una prima visita?",
-          "answer": "Un itinerario di quattro o cinque giorni come il [tour di 5 giorni di kasbah e Sahara da Marrakech](/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) bilancia guida e tempo nel deserto."
+          "answer": "Un itinerario di quattro o cinque giorni come il [tour di 5 giorni di kasbah e Sahara da Marrakech](/it/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) bilancia guida e tempo nel deserto."
         }
       ]
     },
@@ -1282,19 +1282,19 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Cosa Si Può Vedere in Tre Giorni?",
           "body": [
-            "Tre giorni permettono di raggiungere le dune di Erg Chebbi a Merzouga e tornare, con una notte in un campo nel deserto e molto tempo in strada. Il [tour di 3 giorni da Marrakech a Merzouga](/trip/3-days-desert-tour-from-marrakech-to-merzouga) include in questo programma Ait Ben Haddou, la Valle del Dadès, la Gola di Todra e un trekking in cammello al tramonto, ed è ideale se hai poco tempo e non ti pesa viaggiare molto."
+            "Tre giorni permettono di raggiungere le dune di Erg Chebbi a Merzouga e tornare, con una notte in un campo nel deserto e molto tempo in strada. Il [tour di 3 giorni da Marrakech a Merzouga](/it/trip/3-days-desert-tour-from-marrakech-to-merzouga) include in questo programma Ait Ben Haddou, la Valle del Dadès, la Gola di Todra e un trekking in cammello al tramonto, ed è ideale se hai poco tempo e non ti pesa viaggiare molto."
           ]
         },
         {
           "heading": "Cosa Si Guadagna con un Quarto Giorno?",
           "body": [
-            "Un quarto giorno regala soprattutto tempo più che nuovi luoghi. Nel nostro [tour di 4 giorni da Marrakech con ritorno](/trip/4-days-round-trip-desert-tour-from-marrakech) il giorno in più si trascorre a Merzouga, con l'alba tra le dune, i musicisti Gnawa di Khamlia e un pranzo con una famiglia berbera, prima del ritorno per la Valle del Draa."
+            "Un quarto giorno regala soprattutto tempo più che nuovi luoghi. Nel nostro [tour di 4 giorni da Marrakech con ritorno](/it/trip/4-days-round-trip-desert-tour-from-marrakech) il giorno in più si trascorre a Merzouga, con l'alba tra le dune, i musicisti Gnawa di Khamlia e un pranzo con una famiglia berbera, prima del ritorno per la Valle del Draa."
           ]
         },
         {
           "heading": "Valgono la Pena Cinque Giorni?",
           "body": [
-            "Con cinque giorni l'itinerario respira a entrambe le estremità. Il [tour di 5 giorni di kasbah e Sahara da Marrakech](/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) aggiunge il palmeto di Skoura all'andata e gli studi di Ouarzazate e la kasbah di Telouet al ritorno, così i lunghi trasferimenti sono spezzati da soste vere."
+            "Con cinque giorni l'itinerario respira a entrambe le estremità. Il [tour di 5 giorni di kasbah e Sahara da Marrakech](/it/trip/5-days-kasbahs-and-sahara-tour-from-marrakech) aggiunge il palmeto di Skoura all'andata e gli studi di Ouarzazate e la kasbah di Telouet al ritorno, così i lunghi trasferimenti sono spezzati da soste vere."
           ]
         },
         {
@@ -1337,19 +1337,19 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Qual È l'Itinerario Più Breve?",
           "body": [
-            "Il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech) va da Casablanca a Rabat e Fes il primo giorno, alle dune di Merzouga il secondo, alla Gola di Todra e alla Valle del Dadès il terzo, poi a Ouarzazate, Ait Ben Haddou e Marrakech il quarto."
+            "Il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/it/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech) va da Casablanca a Rabat e Fes il primo giorno, alle dune di Merzouga il secondo, alla Gola di Todra e alla Valle del Dadès il terzo, poi a Ouarzazate, Ait Ben Haddou e Marrakech il quarto."
           ]
         },
         {
           "heading": "E Se Vuoi Più Tempo?",
           "body": [
-            "Il [tour di 5 giorni da Casablanca via Fes](/trip/5-days-tour-from-casablanca) distribuisce lo stesso viaggio su un giorno in più, e i nostri itinerari più lunghi da Casablanca aggiungono altre città e regioni. Dicci quanto tempo hai e adatteremo il ritmo."
+            "Il [tour di 5 giorni da Casablanca via Fes](/it/trip/5-days-tour-from-casablanca) distribuisce lo stesso viaggio su un giorno in più, e i nostri itinerari più lunghi da Casablanca aggiungono altre città e regioni. Dicci quanto tempo hai e adatteremo il ritmo."
           ]
         },
         {
           "heading": "E Se Preferisci le Città al Deserto?",
           "body": [
-            "Il nostro [tour delle città imperiali di 5 giorni da Casablanca](/trip/5-days-imperial-cities-tour-from-casablanca) salta il Sahara per Rabat, Meknes, Volubilis, Fes e Chefchaouen, con rientro a Casablanca."
+            "Il nostro [tour delle città imperiali di 5 giorni da Casablanca](/it/trip/5-days-imperial-cities-tour-from-casablanca) salta il Sahara per Rabat, Meknes, Volubilis, Fes e Chefchaouen, con rientro a Casablanca."
           ]
         }
       ],
@@ -1435,7 +1435,7 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Come Funzionano Cinque Giorni?",
           "body": [
-            "Nel nostro [tour delle città imperiali di 5 giorni da Casablanca](/trip/5-days-imperial-cities-tour-from-casablanca) il primo giorno copre la Moschea Hassan II e Rabat, il secondo Meknes e le rovine romane di Volubilis verso Fes, il terzo una giornata intera nella medina di Fes, il quarto Chefchaouen e il quinto il rientro a Casablanca via Rabat."
+            "Nel nostro [tour delle città imperiali di 5 giorni da Casablanca](/it/trip/5-days-imperial-cities-tour-from-casablanca) il primo giorno copre la Moschea Hassan II e Rabat, il secondo Meknes e le rovine romane di Volubilis verso Fes, il terzo una giornata intera nella medina di Fes, il quarto Chefchaouen e il quinto il rientro a Casablanca via Rabat."
           ]
         },
         {
@@ -1447,7 +1447,7 @@ export const blogPostsIt: BlogPost[] = [
         {
           "heading": "Vuoi Aggiungere il Sahara?",
           "body": [
-            "Se vuoi anche il deserto, guarda il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech), oppure chiedici di combinare città e dune in un itinerario più lungo dalla nostra [pagina contatti](/contact)."
+            "Se vuoi anche il deserto, guarda il nostro [tour di 4 giorni nel Sahara da Casablanca a Marrakech](/it/trip/4-days-sahara-desert-tour-from-casablanca-to-marrakech), oppure chiedici di combinare città e dune in un itinerario più lungo dalla nostra [pagina contatti](/it/contact)."
           ]
         }
       ],
