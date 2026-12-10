@@ -33,6 +33,10 @@ export const toursIt: Tour[] = [
     featured: true,
     summary:
       "Un'avventura nel deserto che unisce bellezza naturale nel Sahara marocchino: la Valle dello Ziz, l'autentica cultura berbera, trekking in cammello a Erg Chebbi e osservazione delle stelle nei campi del deserto, prima di attraversare il Medio Atlante verso la storica Fes.",
+    overview: [
+      "Questo itinerario inizia all'aeroporto Moulay Ali Cherif di Errachidia e termina a Fes. Il giorno 1 è un viaggio lungo la Valle dello Ziz, bordata di palme, fino a Merzouga, con check-in in hotel e una tradizionale cena marocchina. Il giorno 2 è la giornata principale nel deserto: i sistemi di irrigazione di Hassi Labied, Khamlia e la sua musica Gnawa, le miniere di minerali di M'ifis, il tè alla menta con una famiglia nomade berbera e, nel pomeriggio, un trekking in cammello con sosta al tramonto e sandboarding facoltativo prima della notte in un campo nel deserto.",
+      "Il giorno 3 si assiste all'alba, si torna a Merzouga a dorso di cammello o in 4x4 e si risale verso nord lungo la Valle dello Ziz con soste fotografiche e pranzo. Il pomeriggio attraversa il Medio Atlante: le foreste di cedri vicino ad Azrou, dove vivono i macachi di Barberia, e una pausa a Ifrane, prima di essere lasciati in tarda giornata al vostro hotel o riad a Fes.",
+    ],
     highlights: [
       "Percorso panoramico attraverso la Valle dello Ziz",
       "Visite a villaggi berberi tradizionali e famiglie nomadi",
@@ -176,6 +180,10 @@ export const toursIt: Tour[] = [
     featured: true,
     summary:
       "La via delle kasbah del Marocco meridionale in cinque giorni: Aït Benhaddou, la Valle delle Rose, la Gola di Todra e una notte tra le dune di Erg Chebbi prima del passo di Tizi n'Tichka verso Marrakech.",
+    overview: [
+      "Questo itinerario di cinque giorni parte da Ouarzazate e termina a Marrakech, e per la maggior parte segue la via delle kasbah. Il giorno 1 collega Aït Benhaddou, la Kasbah Amridil a Skoura, la Valle delle Rose e le Gole del Dadès, con pernottamento in un riad locale vicino alle Gole del Todra. Il giorno 2 si va verso est, attraverso Tinghir ed Erfoud, fino a Merzouga per il trekking in cammello e una notte in un campo nel deserto.",
+      "Il giorno 3 si resta nella zona di Merzouga, con l'alba sulle dune, le oasi vicine, Khamlia (casa dei musicisti Gnawa) e una serata con una famiglia nomade: le dune non si vedono quindi per un solo tramonto. Il giorno 4 si torna a Ouarzazate passando per Rissani, Alnif, Nkob e la Valle del Draa. Il giorno 5 si visitano gli Atlas Studios, di nuovo Aït Benhaddou e la Kasbah di Telouet, un tempo residenza della famiglia Glaoui, prima di attraversare il passo del Tizi n'Tichka verso Marrakech.",
+    ],
     highlights: [
       "Aït Benhaddou, patrimonio UNESCO, e la ben conservata Kasbah Amridil",
       "La profumata Valle delle Rose e le imponenti pareti della Gola di Dades",
@@ -348,6 +356,10 @@ export const toursIt: Tour[] = [
     nights: 2,
     summary:
       "Una fuga nel deserto coinvolgente, con paesaggi drammatici, avventure fuoristrada e una ricca cultura berbera, alla scoperta di panoramici passi di montagna, remoti villaggi berberi, antiche kasbah e le iconiche dune di Erg Chebbi.",
+    overview: [
+      "Questo è un viaggio di andata e ritorno: si parte da Ouarzazate e vi si torna il giorno 3, con il deserto a metà strada. Il giorno 1 attraversa l'oasi di Skoura, la Valle delle Rose e la Valle del Dadès fino a una guesthouse locale vicino alle Gole del Todra. Il giorno 2 comprende il canyon del Todra, Tinjdad e l'oasi del Tafilalt, con sosta ai laboratori di fossili e marmo di Erfoud e ai tradizionali canali d'acqua sotterranei, prima di raggiungere l'Erg Chebbi per il tè alla menta, il trekking in cammello e una serata con musica berbera, cena e stelle.",
+      "Il ritorno del giorno 3 è diverso dall'andata. Dopo l'alba sulle dune si percorre la strada tra gli altopiani rocciosi fino a Tazzarine, apparsa nel film Babel, si pranza a N'Kob tra antiche kasbah e si seguono le antiche piste carovaniere tra le palmeraie e i villaggi di fango della Valle del Draa fino a Ouarzazate.",
+    ],
     highlights: [
       "La Valle delle Rose e la Valle di Dades",
       "Le drammatiche Gole di Todra e i palmeti",
@@ -694,6 +706,10 @@ export const toursIt: Tour[] = [
     nights: 7,
     summary:
       "Un'esplorazione estesa del Deserto del Sahara da Fes a Marrakech: i paesaggi variegati del Marocco sud-orientale, le tradizioni dei nomadi berberi, antiche kasbah e una cultura vibrante.",
+    overview: [
+      "Questo itinerario di 8 giorni va in una sola direzione, da Fes a Marrakech, senza mai tornare sui propri passi. I giorni 1 e 2 sono dedicati a Fes: arrivo e cena il primo giorno, poi una giornata intera con guida nella medina, tra la Porta d'Oro del Palazzo Reale, il quartiere ebraico, le concerie, Al Quaraouiyine e i souk. Dal giorno 3 si attraversa il Medio Atlante passando per Ifrane e Azrou, dove la foresta di cedri è nota per i macachi di Barberia, e si segue la Valle dello Ziz fino a Merzouga.",
+      "I giorni 3 e 4 ruotano attorno a Merzouga, il che lascia un'intera giornata sulle dune dell'Erg Chebbi: visita a una famiglia nomade berbera, passeggiata nell'oasi, trekking in cammello al tramonto e una serata con musica berbera, falò e stelle. Il ritorno verso ovest tocca Rissani, Erfoud, le Gole del Todra e la Valle del Dadès, poi la Valle delle Rose, Skoura, Ouarzazate e Aït Ben Haddou, prima che il passo del Tichka porti a Marrakech, dove al giorno 7 una guida locale vi accompagna in città.",
+    ],
     highlights: [
       "Una giornata intera di esplorazione guidata della Medina di Fes, patrimonio UNESCO",
       "Il Medio Atlante con foreste di cedri e bertucce",
@@ -867,6 +883,10 @@ export const toursIt: Tour[] = [
     nights: 9,
     summary:
       "La celebre Via delle Kasbah: remoti villaggi berberi dell'Alto Atlante, le infinite dune del Sahara, antiche kasbah, siti UNESCO, città imperiali e Chefchaouen, unendo natura mozzafiato e profonda scoperta culturale.",
+    overview: [
+      "Questo circuito di 10 giorni parte e termina a Marrakech e unisce il deserto, le città imperiali e il nord. I giorni 2 e 3 seguono la via delle kasbah oltre il passo del Tizi n'Tichka fino ad Aït Ben Haddou e alla Valle del Dadès, poi le Gole del Todra e un trekking in cammello al tramonto nell'Erg Chebbi, con una notte in un campo nel deserto. Il giorno 4 si risale verso nord attraverso Rissani, la Valle dello Ziz, Midelt e le foreste di cedri vicino ad Azrou fino a Fes.",
+      "Dopo una giornata con guida a Fes, l'itinerario prosegue per Volubilis e Chefchaouen, poi Rabat e Casablanca, per la Torre Hassan, la Kasbah degli Udayas e la Moschea Hassan II. Gli ultimi giorni riportano a Marrakech e si concludono con un tour guidato della città: Moschea della Koutoubia, Palazzo Bahia, Tombe Saadiane, souk, piazza Jemaa el-Fnaa e Giardino Majorelle. Solo i primi giorni servono a raggiungere le dune; il resto del percorso tocca città, i monti del Rif e la costa.",
+    ],
     highlights: [
       "Attraversamento dell'Alto Atlante e del passo di Tizi n'Tichka",
       "Ait Ben Haddou, patrimonio dell'umanità UNESCO",
@@ -911,6 +931,10 @@ export const toursIt: Tour[] = [
     featured: true,
     summary:
       "Da Marrakech a Fes in quattro giorni attraverso il deserto, con un giorno libero a Merzouga per scegliere le proprie attività — sandboard, quad o semplicemente riposare dopo le dune — prima di dirigersi a nord.",
+    overview: [
+      "Questo itinerario attraversa il Marocco da Marrakech a Fes in quattro giorni, con il deserto nel mezzo. Il giorno 1 sale sull'Alto Atlante lungo il passo del Tizi n'Tichka fino ad Aït Ben Haddou, con pranzo a Ouarzazate, poi Skoura e la Valle delle Rose prima della notte nella Valle del Dadès. Il giorno 2 passa per Tinghir e le Gole del Todra, Erfoud e Rissani fino a Merzouga, per una carovana di cammelli sulle dune dell'Erg Chebbi e una notte in un campo nel deserto.",
+      "Ciò che lo distingue è il giorno 3, una giornata libera a Merzouga. Quad, sandboarding ed escursioni in 4x4 tra le dune sono facoltativi e pagati a parte, oppure ci si può semplicemente riposare; la notte si trascorre in un hotel o riad locale. Il giorno 4 si va verso nord attraverso la Valle dello Ziz, Midelt, le foreste di cedri del Medio Atlante e Ifrane, arrivando a Fes in prima serata.",
+    ],
     highlights: [
       "Un percorso panoramico attraverso l'Alto Atlante tramite il passo di Tizi n'Tichka",
       "Una visita guidata ad Ait Ben Haddou, patrimonio dell'umanità UNESCO",

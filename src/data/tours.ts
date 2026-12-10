@@ -13,6 +13,8 @@ export interface Tour {
   days: number;
   nights: number;
   summary: string;
+  /** Optional extra Overview paragraphs, shown under `summary`. Use only facts already in the itinerary/data. */
+  overview?: string[];
   highlights: string[];
   itinerary: ItineraryDay[];
   included: string[];
@@ -57,6 +59,10 @@ export const tours: Tour[] = [
     featured: true,
     summary:
       "A desert adventure combining natural beauty across the Moroccan Sahara: the Ziz Valley, authentic Berber culture, camel trekking at Erg Chebbi, and stargazing in desert camps, before crossing the Middle Atlas Mountains to historic Fes.",
+    overview: [
+      "This route begins at Moulay Ali Cherif Airport in Errachidia and ends in Fes. Day 1 is a drive through the palm-lined Ziz Valley to Merzouga, with hotel check-in and a traditional Moroccan dinner. Day 2 is the main desert day: the irrigation systems at Hassi Labied, Khamlia and its Gnawa music, the M'ifis mineral mines, mint tea with a nomadic Berber family, and an afternoon camel trek with a sunset pause and optional sandboarding before a night in a desert camp.",
+      "On day 3 you watch the sunrise, return to Merzouga by camel or 4x4, and drive north along the Ziz Valley with photo stops and lunch. The afternoon crosses the Middle Atlas: the cedar forests near Azrou, where wild Barbary macaques live, and a break in Ifrane, before a late-afternoon drop-off at your hotel or riad in Fes.",
+    ],
     highlights: [
       "Scenic drive through the Ziz Valley",
       "Traditional Berber village and nomadic family visits",
@@ -199,6 +205,10 @@ export const tours: Tour[] = [
     featured: true,
     summary:
       "Southern Morocco's kasbah trail in five days: Aït Benhaddou, the Rose Valley, Todra Gorge, and a night in the Erg Chebbi dunes before the Tizi n'Tichka pass into Marrakech.",
+    overview: [
+      "This five-day route starts in Ouarzazate and ends in Marrakech, and most of it follows the kasbah trail. Day 1 links Aït Benhaddou, Kasbah Amridil in Skoura, the Rose Valley and Dades Gorge, with an overnight in a local riad near Todra Gorge. Day 2 heads east through Tinghir and Erfoud to Merzouga for a camel trek and a night in a desert camp.",
+      "Day 3 stays in the Merzouga area, with sunrise over the dunes, nearby oases, Khamlia (home to Gnawa musicians) and an evening with a nomadic family, so the dunes get more than a single sunset. Day 4 returns through Rissani, Alnif, Nkob and the Draa Valley to Ouarzazate. On day 5 you visit Atlas Studios, Aït Benhaddou again and the Telouet Kasbah, once the residence of the Glaoui family, before crossing the Tizi n'Tichka Pass into Marrakech.",
+    ],
     highlights: [
       "UNESCO-listed Aït Benhaddou and the preserved Kasbah Amridil",
       "The fragrant Rose Valley and towering cliffs of Dades Gorge",
@@ -369,6 +379,10 @@ export const tours: Tour[] = [
     nights: 2,
     summary:
       "An immersive desert escape with dramatic landscapes, off-road adventures, and rich Berber culture, revealing scenic mountain passes, remote Berber villages, ancient kasbahs, and the iconic dunes of Erg Chebbi.",
+    overview: [
+      "This is a round trip: you leave from Ouarzazate and return there on day 3, with the desert at the halfway point. Day 1 crosses the Skoura Oasis, the Valley of Roses and Dades Valley to a local guesthouse near Todra Gorges. Day 2 covers the Todra Canyon, Tinjdad and the Tafilalt Oasis, with a stop at Erfoud's fossil and marble workshops and its traditional underground water channels, before you reach Erg Chebbi for mint tea, a camel trek and an evening of Berber music, dinner and stargazing.",
+      "The way back on day 3 differs from the way out. After sunrise over the dunes you take the road across the rocky plateaus to Tazzarine, which appeared in the film Babel, have lunch in N'Kob among ancient kasbahs, and follow former caravan trails through the palm groves and mud-brick villages of the Draa Valley to Ouarzazate.",
+    ],
     highlights: [
       "The Valley of Roses and Dades Valley",
       "The dramatic Todra Gorges and palm groves",
@@ -715,6 +729,10 @@ export const tours: Tour[] = [
     nights: 7,
     summary:
       "An extended exploration of the Sahara Desert from Fes to Marrakech: the diverse landscapes of southeastern Morocco, Berber nomad traditions, ancient kasbahs, and vibrant culture.",
+    overview: [
+      "This 8-day route runs one way from Fes to Marrakech, so you never backtrack. Days 1 and 2 are for Fes: arrival and dinner on day one, then a full guided day in the medina covering the Golden Gate of the Royal Palace, the Jewish quarter, the tanneries, Al Quaraouiyine and the souks. From day 3 you cross the Middle Atlas via Ifrane and Azrou, where the cedar forest is known for its Barbary macaques, and follow the Ziz Valley to Merzouga.",
+      "Days 3 and 4 are based around Merzouga, which leaves a full day on the Erg Chebbi dunes: a visit to a Berber nomadic family, an oasis walk, a sunset camel trek and an evening of Berber music, campfire and stargazing. The return west passes Rissani, Erfoud, the Todra Gorges and Dades Valley, then the Valley of Roses, Skoura, Ouarzazate and Aït Ben Haddou before the Tichka Pass leads into Marrakech, where a local guide takes you through the city on day 7.",
+    ],
     highlights: [
       "A full-day guided exploration of Fes's UNESCO-listed Medina",
       "The Middle Atlas Mountains with cedar forests and Barbary macaques",
@@ -888,6 +906,10 @@ export const tours: Tour[] = [
     nights: 9,
     summary:
       "The renowned Kasbah Trail: remote Berber villages in the High Atlas Mountains, the endless dunes of the Sahara, ancient kasbahs, UNESCO sites, imperial cities, and Chefchaouen, blending awe-inspiring nature with deep cultural discovery.",
+    overview: [
+      "This 10-day circuit starts and ends in Marrakech and links the desert, the imperial cities and the north. Days 2 and 3 follow the Kasbah Trail over the Tizi n'Tichka Pass to Aït Ben Haddou and Dades Valley, then on to the Todra Gorges and a sunset camel ride into Erg Chebbi, with a night in a desert camp. Day 4 turns north through Rissani, the Ziz Valley, Midelt and the cedar forests near Azrou to Fes.",
+      "After a guided day in Fes, the route continues to Volubilis and Chefchaouen, then to Rabat and Casablanca for the Hassan Tower, the Kasbah of the Udayas and the Hassan II Mosque. The final days return to Marrakech, ending with a guided city tour of the Koutoubia Mosque, the Bahia Palace, the Saadian Tombs, the souks, Jemaa el-Fnaa and the Majorelle Garden. Only the first days are spent reaching the dunes; the rest of the route is cities, the Rif Mountains and the coast.",
+    ],
     highlights: [
       "Crossing the High Atlas Mountains and Tizi n'Tichka Pass",
       "The UNESCO-listed Ait Ben Haddou",
@@ -932,6 +954,10 @@ export const tours: Tour[] = [
     featured: true,
     summary:
       "Marrakech to Fes in four days via the desert, with a free day in Merzouga to pick your own activities — sandboarding, quad biking, or just resting after the dunes — before heading north.",
+    overview: [
+      "This route crosses Morocco from Marrakech to Fes in four days, with the desert in the middle. Day 1 climbs the High Atlas by the Tizi n'Tichka Pass to Aït Ben Haddou, with lunch in Ouarzazate, then Skoura and the Valley of Roses before the night in Dades Valley. Day 2 passes Tinghir and Todra Gorge, Erfoud and Rissani to reach Merzouga for a camel caravan across the Erg Chebbi dunes and a night in a desert camp.",
+      "What sets it apart is day 3, a free day in Merzouga. Quad biking, sandboarding and 4x4 dune excursions are optional and paid for separately, and you can simply rest instead; that night is spent in a local hotel or riad. Day 4 heads north through the Ziz Valley, Midelt, the Middle Atlas cedar forests and Ifrane, arriving in Fes by early evening.",
+    ],
     highlights: [
       "A scenic drive through the High Atlas Mountains via Tizi n'Tichka Pass",
       "A guided visit to Ait Ben Haddou, a UNESCO World Heritage Site",

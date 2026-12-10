@@ -148,6 +148,9 @@ export default async function ItTourDetailPage({
           <div>
             <h2 className="font-display text-2xl font-semibold text-night-800">Panoramica</h2>
             <p className="mt-3 leading-relaxed text-night-600">{renderRichText(tour.summary)}</p>
+            {tour.overview?.map((paragraph) => (
+              <p key={paragraph} className="mt-4 leading-relaxed text-night-600">{renderRichText(paragraph)}</p>
+            ))}
           </div>
 
           <div>
