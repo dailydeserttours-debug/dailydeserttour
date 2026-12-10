@@ -7,10 +7,10 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 
 export const metadata: Metadata = {
-  title: "Città di Partenza e Destinazioni dei Tour in Marocco",
+  title: "Città di Partenza dei Tour in Marocco",
   description:
-    "Ogni città da cui parte Daily Desert Tours — Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia — con gli itinerari privati disponibili da ciascuna.",
-  alternates: { canonical: "/it/destinations", languages: { en: "/destinations", it: "/it/destinations" } },
+    "Ogni città da cui parte Daily Desert Tours (Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia) con gli itinerari privati disponibili.",
+  alternates: { canonical: "/it/destinations", languages: { en: "/destinations", "x-default": "/destinations", it: "/it/destinations" } },
 };
 
 export default function ItDestinationsIndexPage() {

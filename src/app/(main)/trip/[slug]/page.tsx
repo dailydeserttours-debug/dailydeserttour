@@ -43,7 +43,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/trip/${tour.slug}`,
-      languages: { en: `/trip/${tour.slug}`, it: `/it/trip/${tour.slug}` },
+      languages: { en: `/trip/${tour.slug}`, "x-default": `/trip/${tour.slug}`, it: `/it/trip/${tour.slug}` },
     },
     openGraph: {
       type: "website",

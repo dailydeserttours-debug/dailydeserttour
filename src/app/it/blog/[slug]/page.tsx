@@ -28,11 +28,11 @@ export async function generateMetadata({
   if (!post) return {};
   const image = post.image;
   return {
-    title: post.title,
+    title: post.seoTitle ?? post.title,
     description: post.seoDescription ?? post.excerpt,
     alternates: {
       canonical: `/it/blog/${post.slug}`,
-      languages: { en: `/blog/${post.slug}`, it: `/it/blog/${post.slug}` },
+      languages: { en: `/blog/${post.slug}`, "x-default": `/blog/${post.slug}`, it: `/it/blog/${post.slug}` },
     },
     openGraph: {
       type: "article",

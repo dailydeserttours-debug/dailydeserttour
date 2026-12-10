@@ -13,6 +13,8 @@ export interface BlogSection {
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Optional shorter <title> for search results (aim ≤45 chars; the site name is appended); falls back to `title`. */
+  seoTitle?: string;
   excerpt: string;
   /** Optional search-snippet text (meta/OG description); falls back to `excerpt`. */
   seoDescription?: string;
@@ -92,7 +94,7 @@ export const blogPosts: BlogPost[] = [
     slug: "15-things-to-do-in-marrakech-and-around",
     title: "15 Things to Do in Marrakech and Around",
     seoDescription:
-      "Planning Marrakech? Our local-guide picks: the medina, Majorelle Garden, Bahia Palace, hammams and day trips to Ourika, Agafay and Aït Ben Haddou, with practical tips.",
+      "Planning Marrakech? Local-guide picks: the medina, Majorelle Garden, Bahia Palace, hammams and day trips to Ourika, Agafay and Aït Ben Haddou.",
     excerpt:
       "Marrakech, one of the most vibrant and historically rich cities in Morocco, has enough packed into its medina and surroundings to fill a week.",
     date: "2023-12-12",
@@ -151,6 +153,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "explore-the-best-of-morocco-top-tours-for-every-type-of-traveler",
     title: "Explore the Best of Morocco: Top Tours for Every Type of Traveler",
+    seoTitle: "Best Morocco Tours for Every Traveler",
     excerpt:
       "Morocco is a country rich in history, culture, and natural beauty — and the right itinerary depends entirely on the kind of trip you're after.",
     date: "2023-12-12",
@@ -203,6 +206,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "best-time-to-visit-morocco",
     title: "Best Time to Visit Morocco: A Season-by-Season Guide",
+    seoTitle: "Best Time to Visit Morocco, by Season",
     excerpt:
       "Morocco rewards travelers almost any month of the year — but knowing what each season actually feels like on the ground makes it easier to time your trip.",
     date: "2024-02-14",
@@ -261,6 +265,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sahara-desert-camp-first-night-in-merzouga",
     title: "Sahara Desert Camp: What to Expect on Your First Night in Merzouga",
+    seoDescription: "What happens on your first night in a Berber desert camp, from arriving at the dunes to waking up for a Sahara sunrise.",
+    seoTitle: "Your First Night in a Sahara Desert Camp",
     excerpt:
       "A night in a Berber desert camp is the emotional center of most Morocco itineraries — here's what actually happens between arriving at the dunes and waking to a Sahara sunrise.",
     date: "2024-04-02",
@@ -312,6 +318,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "fes-vs-marrakech-which-city-first",
     title: "Fes vs Marrakech: Which Moroccan City Should You Visit First?",
+    seoTitle: "Fes vs Marrakech: Which City First?",
     excerpt:
       "Both cities anchor a Morocco itinerary, but they reward travelers differently — here's how to decide which one deserves your first days in the country.",
     date: "2024-06-18",
@@ -363,6 +370,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "moroccan-etiquette-and-customs-guide",
     title: "A First-Timer's Guide to Moroccan Etiquette and Customs",
+    seoTitle: "Moroccan Etiquette and Customs Guide",
     excerpt:
       "A little cultural awareness goes a long way in Morocco — here's what first-time visitors should know about dress, greetings, and everyday customs before they land.",
     date: "2024-08-05",
@@ -415,6 +423,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "morocco-desert-tour-packing-list",
     title: "How to Pack for a Morocco Desert Tour: Essential Packing List",
+    seoTitle: "Morocco Desert Tour Packing List",
     excerpt:
       "Desert days and desert nights ask for almost opposite wardrobes — here's what to actually pack for a multi-day Sahara tour.",
     date: "2024-10-21",
@@ -466,6 +475,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ait-ben-haddou-guide",
     title: "The Ultimate Guide to Aït Ben Haddou: Morocco's Most Filmed Kasbah",
+    seoTitle: "Aït Ben Haddou Guide: Morocco's Kasbah",
     excerpt:
       "Aït Ben Haddou has stood in for ancient Rome, Jerusalem, and Westeros — but the UNESCO-listed kasbah is worth visiting for its own sake, not just as a backdrop.",
     date: "2025-01-09",
@@ -517,6 +527,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "camel-trekking-in-the-sahara-guide",
     title: "Camel Trekking in the Sahara: Everything You Need to Know",
+    seoTitle: "Camel Trekking in the Sahara: A Guide",
     excerpt:
       "A camel trek into the Erg Chebbi dunes is the signature moment of a Sahara tour — here's what the ride actually feels like and how to prepare.",
     date: "2025-03-15",
@@ -568,6 +579,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "chefchaouen-blue-city-morocco",
     title: "Chefchaouen: Why Morocco's Blue City Belongs on Your Itinerary",
+    seoTitle: "Chefchaouen: Morocco's Blue City Guide",
     excerpt:
       "Tucked into the Rif Mountains, Chefchaouen's blue-washed medina has become one of Morocco's most photographed places — and one of its most relaxed.",
     date: "2025-05-30",
@@ -620,6 +632,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "moroccan-cuisine-dishes-to-try",
     title: "Moroccan Cuisine: Dishes to Try Beyond Tagine and Couscous",
+    seoTitle: "Moroccan Cuisine: Dishes to Try",
     excerpt:
       "Tagine and couscous get all the attention, but Moroccan food goes much further — here are the dishes worth ordering once you've had your first one of each.",
     date: "2025-07-11",
@@ -672,6 +685,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sahara-desert-safety-heat-sun-tips",
     title: "Desert Safety Tips: How to Prepare for Sahara Heat and Sun",
+    seoDescription: "The Sahara's heat and sun catch first-time travelers off guard. Here's how to stay comfortable and safe on a multi-day desert tour.",
+    seoTitle: "Sahara Heat and Sun Safety Tips",
     excerpt:
       "The Sahara's heat and sun are the two things most likely to catch first-time desert travelers off guard — here's how to stay comfortable and safe on a multi-day tour.",
     date: "2025-09-02",
@@ -724,6 +739,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "erg-chebbi-vs-erg-chigaga-sahara-dunes",
     title: "Erg Chebbi vs Erg Chigaga: Which Sahara Dunes Should You Visit?",
+    seoTitle: "Erg Chebbi vs Erg Chigaga: Which Dunes?",
     excerpt:
       "Morocco's two great dune fields reward very different trips — here's how Erg Chebbi near Merzouga actually compares to the remote Erg Chigaga near M'Hamid.",
     date: "2026-08-05",
@@ -775,6 +791,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "volubilis-roman-ruins-guide",
     title: "Is Volubilis Worth Visiting? A Guide to Morocco's Roman Ruins",
+    seoTitle: "Is Volubilis Worth Visiting? Visitor Guide",
     excerpt:
       "Morocco's best-preserved Roman city sits quietly near Meknes, and it's an easy detour on the way to Fes — here's what's actually there and why it's UNESCO-listed.",
     date: "2026-08-12",
@@ -825,6 +842,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "todra-gorge-guide",
     title: "Todra Gorge: What to Know Before You Visit Morocco's Dramatic Canyon",
+    seoTitle: "Todra Gorge: What to Know Before You Go",
     excerpt:
       "Sheer limestone walls, a river-fed oasis, and one of the most photographed stretches of road in southern Morocco — here's what to expect at Todra Gorge.",
     date: "2026-08-19",
@@ -874,6 +892,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "essaouira-atlantic-morocco-guide",
     title: "Essaouira: Morocco's Windswept Atlantic Escape",
+    seoTitle: "Essaouira: Morocco's Atlantic Escape",
     excerpt:
       "A UNESCO-listed medina, constant Atlantic wind, and a pace far slower than Marrakech — here's why Essaouira is worth the detour to the coast.",
     date: "2026-08-26",
@@ -924,6 +943,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ouarzazate-hollywood-of-africa",
     title: "Ouarzazate: Inside Morocco's \"Hollywood of Africa\"",
+    seoTitle: "Ouarzazate: Morocco's Hollywood of Africa",
     excerpt:
       "Gladiator, Game of Thrones, and Lawrence of Arabia all filmed here — here's what Ouarzazate's Atlas Studios actually looks like up close.",
     date: "2026-09-02",
@@ -974,6 +994,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "money-tipping-guide-morocco",
     title: "How Much to Tip in Morocco: A Practical Money Guide",
+    seoTitle: "How Much to Tip in Morocco: Money Guide",
     excerpt:
       "Morocco isn't a heavy-tipping culture, but a few situations come up constantly on a desert tour — here's a realistic guide to how much, and in what currency.",
     date: "2026-09-08",
@@ -1022,6 +1043,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "morocco-visa-requirements-guide",
     title: "Do You Need a Visa for Morocco? What to Check Before You Book",
+    seoTitle: "Do You Need a Visa for Morocco?",
     excerpt:
       "Entry requirements depend entirely on your nationality and change over time — here's how to figure out what you actually need before booking flights.",
     date: "2026-09-13",
@@ -1073,6 +1095,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "traveling-morocco-with-kids",
     title: "Visiting Morocco with Kids: A Family Desert Tour Guide",
+    seoTitle: "Visiting Morocco with Kids: Family Guide",
     excerpt:
       "Morocco works better with children than most first-time parents expect — here's how to plan a family trip that includes the Sahara without anyone melting down.",
     date: "2026-09-17",
@@ -1176,6 +1199,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "private-tour-vs-group-tour-morocco",
     title: "Private Tour vs Group Tour in Morocco: Which Should You Book?",
+    seoTitle: "Private vs Group Tour in Morocco",
     excerpt:
       "The price difference is real, but so is the difference in experience — here's how to decide between a private driver-guide and a fixed-group itinerary.",
     date: "2026-09-24",
@@ -1226,6 +1250,7 @@ export const blogPosts: BlogPost[] = [
     {
       "slug": "planning-a-morocco-desert-tour-in-2027",
       "title": "Planning a Morocco Desert Tour in 2027: How to Choose Your Route",
+      "seoTitle": "Planning a Morocco Desert Tour in 2027",
       "seoDescription": "Planning a Sahara trip for 2027? How to choose between Marrakech, Fes and Casablanca departures, how many days you need and when to start booking.",
       "excerpt": "Start with the number of days you have and the city you land in; the right desert route follows from those two answers.",
       "date": "2026-11-27",
@@ -1274,6 +1299,7 @@ export const blogPosts: BlogPost[] = [
     {
       "slug": "how-many-days-do-you-need-for-a-sahara-desert-tour",
       "title": "How Many Days Do You Need for a Sahara Desert Tour in Morocco?",
+      "seoTitle": "How Many Days for a Sahara Desert Tour?",
       "seoDescription": "Three, four or five days? What a Morocco Sahara tour looks like at each length, what you gain with each extra day, and which routes to consider.",
       "excerpt": "Three days reaches the dunes; four or five days let you enjoy them. Here is what each length really gives you.",
       "date": "2026-11-27",
@@ -1322,6 +1348,7 @@ export const blogPosts: BlogPost[] = [
     {
       "slug": "from-casablanca-to-the-sahara-itinerary-options",
       "title": "From Casablanca to the Sahara: Itinerary Options for Your Trip",
+      "seoTitle": "Casablanca to the Sahara: Itinerary Options",
       "seoDescription": "Landing in Casablanca? Compare routes from Casablanca to the Sahara via Rabat and Fes, including 4-, 5- and longer tours that end in Marrakech.",
       "excerpt": "Casablanca is a practical arrival point for the Sahara if you plan the route through Rabat and Fes.",
       "date": "2026-11-27",
@@ -1370,6 +1397,7 @@ export const blogPosts: BlogPost[] = [
     {
       "slug": "what-to-pack-for-a-sahara-desert-camp-night",
       "title": "What to Pack for a Night in a Sahara Desert Camp",
+      "seoTitle": "What to Pack for a Sahara Desert Camp",
       "seoDescription": "A practical packing list for a Morocco desert tour: clothing layers, sun and sand protection, and what to leave in the main luggage.",
       "excerpt": "Pack light, in layers, and keep a small overnight bag for the camp.",
       "date": "2026-11-27",
@@ -1418,6 +1446,7 @@ export const blogPosts: BlogPost[] = [
     {
       "slug": "imperial-cities-of-morocco-rabat-meknes-fes-itinerary",
       "title": "Imperial Cities of Morocco: Rabat, Meknes and Fes in 5 Days",
+      "seoTitle": "Imperial Cities of Morocco in 5 Days",
       "seoDescription": "How to plan a five-day Morocco imperial cities trip from Casablanca: Rabat, Meknes, Volubilis, Fes and Chefchaouen, with pacing tips.",
       "excerpt": "Rabat, Meknes and Fes make a natural loop from Casablanca, with Volubilis and Chefchaouen as easy additions.",
       "date": "2026-11-27",

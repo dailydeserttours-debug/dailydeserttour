@@ -63,6 +63,19 @@ const nextConfig: NextConfig = {
       { source: "/activities/:path+", destination: "/trip", permanent: true },
       { source: "/destination/:path+", destination: "/destinations", permanent: true },
 
+      // Legacy WordPress taxonomy archives and RSS feeds — Search Console lists these as "crawled, not indexed".
+      // Order matters: category/tag (incl. their /feed) first, then specific feeds, then the generic "<page>/feed".
+      { source: "/category/:path+", destination: "/blog", permanent: true },
+      { source: "/tag/:path+", destination: "/blog", permanent: true },
+      { source: "/comments/feed", destination: "/blog", permanent: true },
+      { source: "/feed", destination: "/", permanent: true },
+      { source: "/15-things-to-do-in-marrakech-and-around/feed", destination: "/blog/15-things-to-do-in-marrakech-and-around", permanent: true },
+      { source: "/trip/feed", destination: "/trip", permanent: true },
+      { source: "/blog/feed", destination: "/blog", permanent: true },
+      { source: "/author/:path+", destination: "/blog", permanent: true },
+      { source: "/trip/:slug/feed", destination: "/trip/:slug", permanent: true },
+      { source: "/blog/:slug/feed", destination: "/blog/:slug", permanent: true },
+
       { source: "/travellers-information", destination: "/about", permanent: true },
       { source: "/travellers-information-2", destination: "/about", permanent: true },
 

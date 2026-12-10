@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Privacy policy for Daily Desert Tours.",
   // Placeholder copy — keep deindexed until real, reviewed policy text replaces it.
+  alternates: { canonical: "/privacy" },
   robots: { index: false, follow: true },
 };
 

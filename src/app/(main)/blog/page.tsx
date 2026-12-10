@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Morocco Travel Blog & Trip Guides",
   description:
     "Stories, guides, and tips for traveling Morocco — Marrakech itineraries, Sahara desert culture, and advice for planning a private Morocco tour.",
-  alternates: { canonical: "/blog", languages: { en: "/blog", it: "/it/blog" } },
+  alternates: { canonical: "/blog", languages: { en: "/blog", "x-default": "/blog", it: "/it/blog" } },
 };
 
 export default function BlogIndexPage() {

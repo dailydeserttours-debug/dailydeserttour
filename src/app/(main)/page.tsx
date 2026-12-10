@@ -10,10 +10,10 @@ import { getRecentBlogPosts } from "@/data/blog";
 import { socialLinks, featureList, heroChapters, processSteps, homeFaqs } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Morocco Desert Tours | Private Sahara & Morocco Travel",
+  title: "Morocco Desert Tours | Private Sahara Travel",
   description:
-    "Private Morocco and Sahara desert tours from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir, and Errachidia — camel trekking, desert camps, ancient kasbahs, and custom itineraries with a local driver-guide.",
-  alternates: { canonical: "/", languages: { en: "/", it: "/it" } },
+    "Private Morocco and Sahara desert tours from Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir and Errachidia, with camel treks and desert camps.",
+  alternates: { canonical: "/", languages: { en: "/", "x-default": "/", it: "/it" } },
 };
 
 const featureIcons = [Sparkles, Compass, Leaf, CalendarClock, SlidersHorizontal, Star];

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Tour Marocco e Sahara (3–12 giorni)",
   description:
     "Tour privati di 3-12 giorni in Marocco e nel Sahara da Marrakech, Fes, Casablanca, Tangeri, Ouarzazate, Agadir ed Errachidia, personalizzabili sulle tue date.",
-  alternates: { canonical: "/it/trip", languages: { en: "/trip", it: "/it/trip" } },
+  alternates: { canonical: "/it/trip", languages: { en: "/trip", "x-default": "/trip", it: "/it/trip" } },
 };
 
 export default function ItTripListPage() {

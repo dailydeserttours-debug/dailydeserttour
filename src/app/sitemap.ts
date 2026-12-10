@@ -22,13 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteConfig.url}${path}`,
       changeFrequency: (path === "" || path === "/trip" ? "weekly" : "monthly") as "weekly" | "monthly",
       priority: priorities[path] ?? 0.3,
-      alternates: { languages: { en: `${siteConfig.url}${path}`, it: `${siteConfig.url}/it${path}` } },
+      alternates: { languages: { en: `${siteConfig.url}${path}`, "x-default": `${siteConfig.url}${path}`, it: `${siteConfig.url}/it${path}` } },
     },
     {
       url: `${siteConfig.url}/it${path}`,
       changeFrequency: (path === "" || path === "/trip" ? "weekly" : "monthly") as "weekly" | "monthly",
       priority: priorities[path] ?? 0.3,
-      alternates: { languages: { en: `${siteConfig.url}${path}`, it: `${siteConfig.url}/it${path}` } },
+      alternates: { languages: { en: `${siteConfig.url}${path}`, "x-default": `${siteConfig.url}${path}`, it: `${siteConfig.url}/it${path}` } },
     },
   ]);
 
@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
       alternates: {
-        languages: { en: `${siteConfig.url}/trip/${tour.slug}`, it: `${siteConfig.url}/it/trip/${tour.slug}` },
+        languages: { en: `${siteConfig.url}/trip/${tour.slug}`, "x-default": `${siteConfig.url}/trip/${tour.slug}`, it: `${siteConfig.url}/it/trip/${tour.slug}` },
       },
     },
     {
@@ -48,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
       alternates: {
-        languages: { en: `${siteConfig.url}/trip/${tour.slug}`, it: `${siteConfig.url}/it/trip/${tour.slug}` },
+        languages: { en: `${siteConfig.url}/trip/${tour.slug}`, "x-default": `${siteConfig.url}/trip/${tour.slug}`, it: `${siteConfig.url}/it/trip/${tour.slug}` },
       },
     },
   ]);
@@ -61,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: {
           en: `${siteConfig.url}/destinations/${destination.slug}`,
+          "x-default": `${siteConfig.url}/destinations/${destination.slug}`,
           it: `${siteConfig.url}/it/destinations/${destination.slug}`,
         },
       },
@@ -72,6 +73,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: {
           en: `${siteConfig.url}/destinations/${destination.slug}`,
+          "x-default": `${siteConfig.url}/destinations/${destination.slug}`,
           it: `${siteConfig.url}/it/destinations/${destination.slug}`,
         },
       },
@@ -87,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "yearly" as const,
         priority: 0.5,
         alternates: {
-          languages: { en: `${siteConfig.url}/blog/${post.slug}`, it: `${siteConfig.url}/it/blog/${post.slug}` },
+          languages: { en: `${siteConfig.url}/blog/${post.slug}`, "x-default": `${siteConfig.url}/blog/${post.slug}`, it: `${siteConfig.url}/it/blog/${post.slug}` },
         },
       },
       ...(postIt
@@ -100,6 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
               alternates: {
                 languages: {
                   en: `${siteConfig.url}/blog/${post.slug}`,
+                  "x-default": `${siteConfig.url}/blog/${post.slug}`,
                   it: `${siteConfig.url}/it/blog/${post.slug}`,
                 },
               },

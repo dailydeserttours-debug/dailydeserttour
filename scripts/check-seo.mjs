@@ -9,6 +9,8 @@ const files = [];
     if (e.isDirectory()) walk(p); else if (e.name.endsWith(".html")) files.push(p);
   }
 })(".next/server/app");
+// Titles/descriptions are HTML-escaped in the built output (apostrophe = &#x27;); measure the decoded text.
+const decode = (s) => s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const titles = new Map(), descs = new Map();
 let issues = 0;
 const flag = (m) => { console.log(m); issues++; };
@@ -26,8 +28,8 @@ for (const f of files) {
   if (!canon) flag(`NO CANONICAL ${url}`);
   else if (canon !== "https://www.dailydeserttours.com" + (url === "/" ? "" : url) && !noindex) flag(`CANONICAL MISMATCH ${url} -> ${canon}`);
   if (h1s !== 1) flag(`H1 count ${h1s} ${url}`);
-  if (title && title.length > 65) console.log(`long title (${title.length}) ${url}`);
-  if (desc && (desc.length > 165 || desc.length < 70)) console.log(`desc length ${desc.length} ${url}`);
+  if (title && decode(title).length > 65) console.log(`long title (${decode(title).length}) ${url}`);
+  if (desc && (decode(desc).length > 165 || decode(desc).length < 70)) console.log(`desc length ${decode(desc).length} ${url}`);
   if (!noindex && !/hreflang/i.test(h) && !/^\/(privacy|terms)/.test(url)) console.log(`no hreflang ${url}`);
 }
 for (const [t, u] of titles) if (u.length > 1) flag(`DUP TITLE "${t}" ${u.join(", ")}`);

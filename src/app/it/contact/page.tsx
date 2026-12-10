@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Contattaci",
   description:
     "Mettiti in contatto con Daily Desert Tours — indirizzo, telefono, WhatsApp, orari d'ufficio e un modulo di contatto per pianificare il tuo viaggio in Marocco.",
-  alternates: { canonical: "/it/contact", languages: { en: "/contact", it: "/it/contact" } },
+  alternates: { canonical: "/it/contact", languages: { en: "/contact", "x-default": "/contact", it: "/it/contact" } },
 };
 
 export default function ItContactPage() {

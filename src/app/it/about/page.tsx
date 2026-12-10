@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Chi Siamo",
   description:
     "Un'agenzia di viaggi marocchina a conduzione familiare che condivide il deserto, le montagne e le medine che ci hanno formato — scopri la nostra storia.",
-  alternates: { canonical: "/it/about", languages: { en: "/about", it: "/it/about" } },
+  alternates: { canonical: "/it/about", languages: { en: "/about", "x-default": "/about", it: "/it/about" } },
 };
 
 const values = [

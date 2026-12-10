@@ -28,7 +28,7 @@ This is a marketing/booking site for a Morocco desert tour operator, built on Ne
 - `src/data/blog.ts` — the `BlogPost[]` array (slug, excerpt, date, body paragraphs). Same static-generation pattern under `src/app/blog/[slug]/`.
 - `src/data/site.ts` — global site config: `siteConfig` (name/tagline/url, used as `metadataBase`), `contactInfo`, `navLinks`, `footerLinks`, `socialLinks`, `featureList`, `stats`.
 
-Adding or editing a tour/blog post means editing these arrays directly — there's no admin UI or content pipeline. Images for a tour live at `public/images/tours/<slug>/hero.jpg`, keyed by the `slug` field, so a new tour needs a matching image directory. Free-text content fields (tour/blog body paragraphs, FAQ answers) support an inline `[label](url)` link syntax rendered by `src/lib/richText.tsx`'s `renderRichText` — internal paths use `next/link`, `http...` URLs open in a new tab.
+Adding or editing a tour/blog post means editing these arrays directly — there's no admin UI or content pipeline. Images for a tour live at `public/images/tours/<slug>/hero.jpg`, keyed by the `slug` field, so a new tour needs a matching image directory. `public/images/` also contains many untracked raw camera files (`IMG_*.jpeg`, a `.mov`, UUID-named jpegs) that aren't tied to any tour slug — don't commit or reference them as-is; optimize/rename them into the proper `public/images/tours/<slug>/` structure first. Free-text content fields (tour/blog body paragraphs, FAQ answers) support an inline `[label](url)` link syntax rendered by `src/lib/richText.tsx`'s `renderRichText` — internal paths use `next/link`, `http...` URLs open in a new tab.
 
 ### Internationalization (English + Italian)
 

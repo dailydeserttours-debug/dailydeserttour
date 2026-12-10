@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Get in touch with Daily Desert Tours — address, phone, WhatsApp, office hours, and a contact form for planning your Morocco trip.",
-  alternates: { canonical: "/contact", languages: { en: "/contact", it: "/it/contact" } },
+  alternates: { canonical: "/contact", languages: { en: "/contact", "x-default": "/contact", it: "/it/contact" } },
 };
 
 export default function ContactPage() {

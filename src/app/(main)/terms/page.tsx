@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Terms & Conditions",
   description: "Terms and conditions for booking with Daily Desert Tours.",
   // Placeholder copy — keep deindexed until real, reviewed terms text replaces it.
+  alternates: { canonical: "/terms" },
   robots: { index: false, follow: true },
 };
 

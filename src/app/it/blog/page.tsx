@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Blog di Viaggio e Guide sul Marocco",
   description:
     "Storie, guide e consigli per viaggiare in Marocco — itinerari a Marrakech, cultura del deserto del Sahara e consigli per pianificare un tour privato in Marocco.",
-  alternates: { canonical: "/it/blog", languages: { en: "/blog", it: "/it/blog" } },
+  alternates: { canonical: "/it/blog", languages: { en: "/blog", "x-default": "/blog", it: "/it/blog" } },
 };
 
 export default function ItBlogIndexPage() {

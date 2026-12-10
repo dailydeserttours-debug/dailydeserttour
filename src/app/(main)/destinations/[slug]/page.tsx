@@ -22,7 +22,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const destination = getDestinationBySlug(slug);
   if (!destination) return {};
-  const title = `${destination.city} Desert Tours | Private Morocco Itineraries from ${destination.city}`;
+  const title = `Private Desert Tours from ${destination.city}`;
   const description = `${destination.tagline}. ${destination.intro}`.slice(0, 160);
   const image = `/images/tours/${destination.heroSlug}/hero.jpg`;
   return {
@@ -30,7 +30,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/destinations/${destination.slug}`,
-      languages: { en: `/destinations/${destination.slug}`, it: `/it/destinations/${destination.slug}` },
+      languages: { en: `/destinations/${destination.slug}`, "x-default": `/destinations/${destination.slug}`, it: `/it/destinations/${destination.slug}` },
     },
     openGraph: {
       type: "website",

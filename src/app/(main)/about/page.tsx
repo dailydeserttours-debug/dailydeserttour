@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "A family-owned Moroccan travel agency sharing the desert, mountains, and medinas that shaped us — read our story.",
-  alternates: { canonical: "/about", languages: { en: "/about", it: "/it/about" } },
+  alternates: { canonical: "/about", languages: { en: "/about", "x-default": "/about", it: "/it/about" } },
 };
 
 const values = [

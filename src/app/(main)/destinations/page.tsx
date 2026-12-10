@@ -7,10 +7,10 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection } from "@/components/FaqSection";
 
 export const metadata: Metadata = {
-  title: "Morocco Tour Departure Cities & Destinations",
+  title: "Morocco Tour Departure Cities",
   description:
-    "Every city Daily Desert Tours departs from — Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir, and Errachidia — with the private itineraries available from each.",
-  alternates: { canonical: "/destinations", languages: { en: "/destinations", it: "/it/destinations" } },
+    "Every city Daily Desert Tours departs from (Marrakech, Fes, Casablanca, Tangier, Ouarzazate, Agadir and Errachidia) with the private itineraries available from each.",
+  alternates: { canonical: "/destinations", languages: { en: "/destinations", "x-default": "/destinations", it: "/it/destinations" } },
 };
 
 export default function DestinationsIndexPage() {
